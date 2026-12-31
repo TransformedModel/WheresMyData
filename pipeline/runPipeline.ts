@@ -19,7 +19,7 @@ const EXPLICIT_CONFIRM_RX =
 
 async function run() {
   const dryRun = process.argv.includes('--dry-run');
-  console.log(`=== Where's My Data? Automated Ingestion Pipeline (${dryRun ? 'DRY RUN' : 'LIVE'}) ===`);
+  console.log(`=== Breach Watch Automated Ingestion Pipeline (${dryRun ? 'DRY RUN' : 'LIVE'}) ===`);
 
   const schemaPath = resolve(ROOT, 'data/schema.json');
   const dataPath = resolve(ROOT, 'data/breaches.json');

@@ -1,24 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" rx="14" fill="#0f766e"/>
-  <!-- Folded-corner page icon shifted upper-left so the dog-ear stays clear and the oversized ? extends boldly beyond the page -->
-  <path d="M11 10h16l10 10v24a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3Z" fill="#f8fafc"/>
-  <path d="M27 10v8a2 2 0 0 0 2 2h8L27 10Z" fill="#cbd5e1"/>
-  <path d="M13 24h11M13 30h14M13 36h10" stroke="#94a3b8" stroke-width="2.4" stroke-linecap="round"/>
-  <!-- Oversized question mark extending boldly beyond the page's right & bottom edges -->
+  <!-- Crisp security shield with subtle two-tone depth -->
   <path
-    d="M31.5 24c0-5.5 4.5-9.5 10.6-9.5 6.1 0 10.4 3.8 10.4 9.1 0 4.2-2.4 6.8-6.4 9.1-2.9 1.6-4.3 3.1-4.3 6v1.2"
-    stroke="#ffffff"
-    stroke-width="11.5"
-    stroke-linecap="round"
-    stroke-linejoin="round"
+    d="M32 9L52 16.5V31.5C52 44.2 43.2 52.8 32 56.8C20.8 52.8 12 44.2 12 31.5V16.5L32 9Z"
+    fill="#f8fafc"
   />
-  <circle cx="41.8" cy="51.2" r="6.3" fill="#ffffff"/>
   <path
-    d="M31.5 24c0-5.5 4.5-9.5 10.6-9.5 6.1 0 10.4 3.8 10.4 9.1 0 4.2-2.4 6.8-6.4 9.1-2.9 1.6-4.3 3.1-4.3 6v1.2"
-    stroke="#dc2626"
-    stroke-width="6.8"
-    stroke-linecap="round"
-    stroke-linejoin="round"
+    d="M32 9L52 16.5V31.5C52 44.2 43.2 52.8 32 56.8V9Z"
+    fill="#e2e8f0"
   />
-  <circle cx="41.8" cy="51.2" r="4.1" fill="#dc2626"/>
+  <!-- Bold watchful eye silhouette -->
+  <path
+    d="M16.5 31.5C20.6 24.4 26 21.2 32 21.2C38 21.2 43.4 24.4 47.5 31.5C43.4 38.6 38 41.8 32 41.8C26 41.8 20.6 38.6 16.5 31.5Z"
+    fill="#0f172a"
+  />
+  <!-- Crimson breach-alert iris & crisp pupil -->
+  <circle cx="32" cy="31.5" r="7.4" fill="#dc2626"/>
+  <circle cx="32" cy="31.5" r="3.4" fill="#0f172a"/>
+  <circle cx="34.8" cy="28.7" r="1.6" fill="#ffffff"/>
 </svg>

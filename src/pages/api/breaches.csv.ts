@@ -65,7 +65,7 @@ export const GET: APIRoute = () => {
   return new Response(csv, {
     headers: {
       'Content-Type': 'text/csv; charset=utf-8',
-      'Content-Disposition': 'attachment; filename="wheres-my-data-india-2026.csv"',
+      'Content-Disposition': 'attachment; filename="breach-watch-india-2026.csv"',
     },
   });
 };

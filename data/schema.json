@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://wheresmydata.in/schema/breaches.schema.json",
-  "title": "Where's My Data? — India Cybersecurity Breach Dataset",
+  "$id": "https://breachwatch.in/schema/breaches.schema.json",
+  "title": "Breach Watch — India Cybersecurity Breach Dataset",
   "description": "Strict schema for publicly documented and monitored cybersecurity breaches affecting organizations and residents in India from January 2026 onward.",
   "type": "object",
   "required": ["metadata", "breaches"],

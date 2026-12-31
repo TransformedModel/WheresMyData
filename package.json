@@ -2,7 +2,7 @@
   "name": "wheres-my-data",
   "type": "module",
   "version": "1.0.0",
-  "description": "Where's My Data? — Open-source, automated tracker of cybersecurity breaches in India (Jan 2026+)",
+  "description": "Breach Watch — Open-source, automated tracker of cybersecurity breaches in India (Jan 2026+)",
   "engines": {
     "node": ">=22.0.0"
   },
