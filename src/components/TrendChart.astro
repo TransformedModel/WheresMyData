@@ -1,0 +1,210 @@
+---
+import type { MonthlyPoint } from '../lib/data';
+import { formatMonthShort, formatInrCrore, formatIndianCompact } from '../lib/format';
+
+interface Props {
+  monthly: MonthlyPoint[];
+  peakMonth: MonthlyPoint;
+}
+
+const { monthly, peakMonth } = Astro.props;
+const maxVal = Math.max(1, ...monthly.map((m) => m.total));
+---
+
+<div class="panel trend-panel">
+  <div class="panel-header">
+    <div>
+      <h2 class="panel-title">Month-on-Month Incident Trend (2026)</h2>
+      <p class="panel-sub">
+        Confirmed disclosures and actively monitored unconfirmed claims by month reported — click any month to filter.
+      </p>
+    </div>
+    <div class="trend-legend mono">
+      <span class="legend-item"><span class="swatch swatch-confirmed"></span>Confirmed</span>
+      <span class="legend-item"><span class="swatch swatch-unconfirmed"></span>Unconfirmed Claim</span>
+      <button id="clear-month-btn" class="icon-btn hidden" type="button">Clear month filter ×</button>
+    </div>
+  </div>
+
+  <div class="chart-bars" role="list" aria-label="Monthly cybersecurity incident counts">
+    {monthly.map((m) => {
+      const confirmedPct = Math.round((m.confirmed / maxVal) * 100);
+      const unconfirmedPct = Math.round((m.unconfirmed / maxVal) * 100);
+      const tooltipParts = [
+        `${formatMonthShort(m.month)}: ${m.confirmed} confirmed`,
+        m.unconfirmed > 0 ? `${m.unconfirmed} unconfirmed claim${m.unconfirmed > 1 ? 's' : ''}` : null,
+        m.records > 0 ? `${formatIndianCompact(m.records)} records` : null,
+        m.financialLossInr > 0 ? `${formatInrCrore(m.financialLossInr)} theft` : null,
+      ].filter(Boolean).join(' · ');
+      return (
+        <button
+          type="button"
+          class="month-col"
+          data-month-filter={m.month}
+          title={tooltipParts}
+          aria-pressed="false"
+        >
+          <span class="month-val mono">{m.total > 0 ? m.total : ''}</span>
+          <div class="month-bar-well">
+            {m.unconfirmed > 0 && (
+              <div
+                class="bar-seg bar-unconfirmed"
+                style={`height: ${Math.max(unconfirmedPct, 6)}%`}
+              />
+            )}
+            {m.confirmed > 0 && (
+              <div
+                class="bar-seg bar-confirmed"
+                style={`height: ${Math.max(confirmedPct, 8)}%`}
+              />
+            )}
+          </div>
+          <span class="month-lbl mono">{formatMonthShort(m.month).split(' ')[0]}</span>
+        </button>
+      );
+    })}
+  </div>
+
+  <div class="trend-footnote mono">
+    <span>
+      Peak: <strong>{formatMonthShort(peakMonth.month)}</strong> ({peakMonth.total} tracked · {peakMonth.confirmed} confirmed
+      {peakMonth.financialLossInr > 0 ? ` · ${formatInrCrore(peakMonth.financialLossInr)} reported cyber theft` : ''})
+    </span>
+    <span id="active-month-label">Showing all months in 2026</span>
+  </div>
+</div>
+
+<style>
+  .trend-legend {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    flex-wrap: wrap;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+
+  .swatch-confirmed {
+    background: var(--danger);
+  }
+
+  .swatch-unconfirmed {
+    background: var(--warning);
+    opacity: 0.78;
+  }
+
+  .chart-bars {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 8px;
+    align-items: end;
+    padding: 10px 4px 6px;
+  }
+
+  .month-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 4px;
+    border-radius: var(--radius-sm);
+    border: 1px solid transparent;
+    background: transparent;
+    cursor: pointer;
+    transition: background 0.14s ease, border-color 0.14s ease;
+  }
+
+  .month-col:hover {
+    background: var(--surface-subtle);
+  }
+
+  .month-col.active {
+    background: var(--accent-soft);
+    border-color: var(--accent-border);
+  }
+
+  .month-val {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    min-height: 16px;
+  }
+
+  .month-bar-well {
+    width: 100%;
+    max-width: 34px;
+    height: 118px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 2px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 2px;
+  }
+
+  .bar-seg {
+    width: 100%;
+    border-radius: 3px 3px 1px 1px;
+    transition: opacity 0.15s ease, transform 0.15s ease;
+  }
+
+  .bar-confirmed {
+    background: var(--danger);
+  }
+
+  .bar-unconfirmed {
+    background: var(--warning);
+    opacity: 0.78;
+  }
+
+  .month-col:hover .bar-seg {
+    opacity: 0.92;
+  }
+
+  .month-lbl {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+
+  .month-col.active .month-lbl {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .trend-footnote {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 640px) {
+    .chart-bars {
+      gap: 3px;
+    }
+    .month-bar-well {
+      height: 86px;
+    }
+    .month-lbl {
+      font-size: 0.64rem;
+    }
+  }
+</style>

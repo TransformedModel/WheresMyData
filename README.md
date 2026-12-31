@@ -1,43 +1,32 @@
-# Astro Starter Kit: Minimal
+# Where's My Data? — India Cybersecurity Breach Tracker (2026+)
 
-```sh
-npm create astro@latest -- --template minimal
+An open-source, automated, JSON-schema-validated public tracker documenting confirmed cybersecurity breaches across India and actively monitoring unconfirmed threat-actor claims since **January 2026** (inspired by `leaklah.sg`).
+
+## Key Capabilities
+
+- **Automated Multi-Source Ingestion (`pipeline/`)**: Scheduled every 4 hours via GitHub Actions (`.github/workflows/auto-ingest.yml`) collecting:
+  - **BSE/NSE SEBI LODR Reg 30** corporate cybersecurity disclosures (`pipeline/collectors/nseBse.ts`)
+  - **Indian & Global Infosec RSS** newsrooms + targeted Google News India queries (`pipeline/collectors/newsRss.ts`)
+  - **`ransomware.live` India (`IN`)** extortion claims (`pipeline/collectors/ransomwareLive.ts`)
+- **Active Unconfirmed-Claim Monitoring & Auto-Removal (`pipeline/monitorClaims.ts`)**:
+  - Uncorroborated ransomware claims are clearly labeled **⚠ Not Yet Confirmed** with an inline disclaimer and excluded from confirmed KPI totals.
+  - Every scheduled run re-checks unconfirmed entries against exchange filings and newsrooms—automatically promoting corroborated incidents to **Confirmed** and **removing false/refuted claims** into `data/dismissed.json` (which also prevents re-ingestion).
+- **Strict Data Hygiene (`data/schema.json` + `pipeline/validate.ts`)**: Every dataset write and PR is validated against JSON Schema Draft 2020-12 via `ajv`, enforcing mandatory disclaimers on unconfirmed claims, unique IDs, coverage dates, and blocking dark-web/leak-dump URLs.
+- **Zero-Backend Static Website (`src/`)**: Pre-rendered Astro site featuring a Breach Explorer with interactive clickable 2026 trend chart, High-Level Analytics (`/analytics/`), per-breach report pages (`/breaches/<id>/`), an India Public Defense Playbook (`/tips/`), and open feeds (`/api/breaches.json`, `/api/stats.json`, `/api/breaches.csv`, `/rss.xml`).
+
+## Local Development
+
+```bash
+npm install
+npm run validate          # Validate data/breaches.json & data/dismissed.json
+npm run ingest:dry        # Dry-run live collectors + active claim monitor
+npm run dev               # Start local Astro dev server
+npm run build             # Validate & build static site to dist/
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Optional GitHub Repository Secrets
 
-## 🚀 Project Structure
+The automated pipeline works out-of-the-box with deterministic extraction and free feeds. For richer LLM-grounded summaries and higher threat-feed rate limits, add these optional Secrets in **Settings → Secrets and variables → Actions**:
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- `GEMINI_API_KEY` — Enables grounded Gemini 2.5 Flash structured extraction.
+- `RANSOMWARE_LIVE_API_KEY` — Uses the free `ransomware.live` PRO API endpoint.

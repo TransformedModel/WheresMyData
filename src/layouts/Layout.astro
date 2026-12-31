@@ -1,0 +1,134 @@
+---
+import '../styles/global.css';
+import { dataset } from '../lib/data';
+
+interface Props {
+  title: string;
+  description?: string;
+  currentPath?: string;
+}
+
+const {
+  title,
+  description = "Where's My Data? — Automated, schema-validated tracker of cybersecurity breaches across India from January 2026 onward.",
+  currentPath = '/',
+} = Astro.props;
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (path: string) => `${base}${path}`;
+
+const navItems = [
+  { label: 'Breach Explorer', path: '/' },
+  { label: 'Analytics', path: '/analytics/' },
+  { label: 'Protect Yourself', path: '/tips/' },
+  { label: 'About & Automation', path: '/about/' },
+];
+
+const isActive = (path: string) => {
+  if (path === '/') return currentPath === '/' || currentPath === '';
+  return currentPath.startsWith(path.replace(/\/$/, ''));
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={href('/favicon.svg')} />
+    <link rel="alternate" type="application/rss+xml" title="Where's My Data? — India Breach Feed" href={href('/rss.xml')} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script is:inline>
+      (function () {
+        const stored = localStorage.getItem('wmd-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = stored || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href={href('/')}>
+          <img class="brand-mark" src={href('/favicon.svg')} alt="" width="28" height="28" />
+          <span>Where's My Data?</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          {navItems.map((item) => (
+            <a
+              class:list={['nav-link', { active: isActive(item.path) }]}
+              href={href(item.path)}
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+
+        <div class="header-actions">
+          <a class="icon-btn" href={href('/rss.xml')} title="Subscribe via RSS">RSS</a>
+          <a class="icon-btn" href={href('/api/breaches.json')} title="Open JSON Dataset">JSON</a>
+          <button
+            id="theme-toggle"
+            class="icon-btn"
+            type="button"
+            aria-label="Switch between light and dark mode"
+          >
+            ☀ Light Mode
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong style="color: var(--text-primary);">Where's My Data?</strong> — India Cybersecurity Breach Tracker
+          <p style="margin: 6px 0 0; max-width: 60ch;">
+            Open-source, schema-validated public registry documenting confirmed Indian cybersecurity breaches and actively monitoring unconfirmed threat-actor claims since January 2026. Last pipeline sync: <span class="mono">{dataset.metadata.last_updated}</span>.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href={href('/analytics/')}>Analytics</a>
+          <a href={href('/tips/')}>Protect Yourself</a>
+          <a href={href('/about/')}>Methodology</a>
+          <a href={href('/api/breaches.json')}>Open JSON</a>
+          <a href={href('/api/stats.json')}>Stats API</a>
+          <a href={href('/api/breaches.csv')}>CSV Export</a>
+          <a href={href('/rss.xml')}>RSS Feed</a>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (function () {
+        const btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        const syncLabel = () => {
+          const cur = document.documentElement.getAttribute('data-theme') || 'light';
+          btn.textContent = cur === 'dark' ? '☀ Light Mode' : '☾ Dark Mode';
+        };
+        syncLabel();
+        btn.addEventListener('click', () => {
+          const cur = document.documentElement.getAttribute('data-theme') || 'light';
+          const next = cur === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          localStorage.setItem('wmd-theme', next);
+          syncLabel();
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,310 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { computeAggregates, dismissedDataset, getAllBreaches } from '../lib/data';
+import { formatDateShort, formatIndianCompact, formatIntlCompact, formatInrCrore } from '../lib/format';
+
+const breaches = getAllBreaches();
+const stats = computeAggregates(breaches);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (path: string) => `${base}${path}`;
+
+const maxSector = Math.max(1, ...stats.sectors.map((s) => s.count));
+const maxVector = Math.max(1, ...stats.vectors.map((v) => v.count));
+const maxState = Math.max(1, ...stats.states.map((s) => s.count));
+const maxCat = Math.max(1, ...stats.dataCategories.map((c) => c.count));
+---
+
+<Layout
+  title="High-Level Analytics — Where's My Data? (India 2026)"
+  description="Aggregated statistics on India's 2026 cybersecurity breaches: sectors, attack vectors, state distribution, financial cyber-theft in INR, exposed records, and refuted claims log."
+  currentPath="/analytics/"
+>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div class="hero-copy">
+          <p class="eyebrow">High-Level Aggregations · Jan – Dec 2026</p>
+          <h1>India Cybersecurity Breach Analytics</h1>
+          <p class="hero-desc">
+            Aggregated numbers computed directly from our schema-validated 2026 registry. Confirmed figures exclude unconfirmed threat-actor claims to prevent double-counting or inflated totals.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href={href('/api/stats.json')}>Download Stats JSON</a>
+          <a class="btn" href={href('/api/breaches.csv')}>Download CSV</a>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Tracked Incidents</span>
+          <span class="kpi-value">{stats.totalTracked}</span>
+          <span class="kpi-sub">{stats.confirmedCount} confirmed · {stats.unconfirmedCount} unconfirmed</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Confirmed Records</span>
+          <span class="kpi-value tone-danger">{formatIntlCompact(stats.confirmedRecordsTotal)}+</span>
+          <span class="kpi-sub">~{formatIndianCompact(stats.confirmedRecordsTotal)} across {stats.confirmedRecordsDisclosedCount} counts</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Confirmed Volume</span>
+          <span class="kpi-value tone-danger">{stats.confirmedVolumeGbTotal} GB+</span>
+          <span class="kpi-sub">Verified exfiltrated / exposed file repositories</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Reported Cyber Theft</span>
+          <span class="kpi-value tone-danger">{formatInrCrore(stats.confirmedFinancialLossInr)}+</span>
+          <span class="kpi-sub">Across {stats.financialLossIncidentCount} confirmed financial heists</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">False Claims Removed</span>
+          <span class="kpi-value tone-accent">{stats.dismissedCount}</span>
+          <span class="kpi-sub">Auto-removed & archived upon formal refutation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container stack">
+      <!-- Official 2026 National Macro Benchmarks -->
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">National Macro Context (Official 2026 Parliamentary & Regulatory Disclosures)</h2>
+            <p class="panel-sub">
+              Publicly disclosed individual incidents represent only the visible tip of India's cyber threat volume. Official macro figures provide scale context:
+            </p>
+          </div>
+          <span class="pill pill-info">Official Benchmarks</span>
+        </div>
+        <div class="kpi-grid kpi-grid-4">
+          <div class="kpi-card">
+            <span class="kpi-label">RBI-Regulated Entities (2026)</span>
+            <span class="kpi-value">384</span>
+            <span class="kpi-sub">Incidents reported Jan–21 Dec 2026 (up from 181 in 2025; Rajya Sabha reply, 29 Dec 2026)</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">RBI Financial Losses (2026)</span>
+            <span class="kpi-value tone-danger">₹419.23 Cr</span>
+            <span class="kpi-sub">Up 451% YoY from ₹76.08 Cr in 2025 (MoS Finance reply in Rajya Sabha)</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">CERT-In Total Incidents (H1 2026)</span>
+            <span class="kpi-value">10.75 Lakh</span>
+            <span class="kpi-sub">Handled in first half of 2026 (following 29.44 lakh in full-year 2025)</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Avg. India Breach Cost (2026)</span>
+            <span class="kpi-value tone-warning">₹25.5 Cr</span>
+            <span class="kpi-sub">Record high in IBM Cost of a Data Breach 2026 report (₹40.9 Cr in BFSI)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sector & Attack Vector Breakdown -->
+      <div class="two-col">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Incidents by Sector</h2>
+              <p class="panel-sub">Teal = Confirmed · Amber = Unconfirmed Claims</p>
+            </div>
+          </div>
+          <div class="stat-bars">
+            {stats.sectors.map((s) => (
+              <div class="stat-bar-row">
+                <div class="stat-bar-head">
+                  <span>{s.name}</span>
+                  <span class="mono" style="color: var(--text-muted);">
+                    <strong style="color: var(--text-primary);">{s.count}</strong> ({s.confirmedCount} conf{s.unconfirmedCount > 0 ? `, ${s.unconfirmedCount} unconf` : ''})
+                  </span>
+                </div>
+                <div class="stat-bar-track">
+                  <div class="stat-bar-confirmed" style={`width: ${(s.confirmedCount / maxSector) * 100}%`} />
+                  <div class="stat-bar-unconfirmed" style={`width: ${(s.unconfirmedCount / maxSector) * 100}%`} />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Incidents by Attack Vector</h2>
+              <p class="panel-sub">How attackers gained initial access or caused impact</p>
+            </div>
+          </div>
+          <div class="stat-bars">
+            {stats.vectors.map((v) => (
+              <div class="stat-bar-row">
+                <div class="stat-bar-head">
+                  <span>{v.name}</span>
+                  <span class="mono" style="color: var(--text-muted);">
+                    <strong style="color: var(--text-primary);">{v.count}</strong> ({v.confirmedCount} conf{v.unconfirmedCount > 0 ? `, ${v.unconfirmedCount} unconf` : ''})
+                  </span>
+                </div>
+                <div class="stat-bar-track">
+                  <div class="stat-bar-confirmed" style={`width: ${(v.confirmedCount / maxVector) * 100}%`} />
+                  <div class="stat-bar-unconfirmed" style={`width: ${(v.unconfirmedCount / maxVector) * 100}%`} />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <!-- State / UT & Exposed Data Categories -->
+      <div class="two-col">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Geographic Spread (State / UT)</h2>
+              <p class="panel-sub">Headquarters or primary jurisdiction of impacted Indian entities</p>
+            </div>
+          </div>
+          <div class="stat-bars">
+            {stats.states.map((st) => (
+              <div class="stat-bar-row">
+                <div class="stat-bar-head">
+                  <span>{st.name}</span>
+                  <span class="mono"><strong style="color: var(--text-primary);">{st.count}</strong></span>
+                </div>
+                <div class="stat-bar-track">
+                  <div class="stat-bar-confirmed" style={`width: ${(st.confirmedCount / maxState) * 100}%`} />
+                  <div class="stat-bar-unconfirmed" style={`width: ${(st.unconfirmedCount / maxState) * 100}%`} />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Exposed Data Categories</h2>
+              <p class="panel-sub">Categories impacted across tracked 2026 incidents</p>
+            </div>
+          </div>
+          <div class="stat-bars">
+            {stats.dataCategories.map((c) => (
+              <div class="stat-bar-row">
+                <div class="stat-bar-head">
+                  <span>{c.name}</span>
+                  <span class="mono"><strong style="color: var(--text-primary);">{c.count}</strong></span>
+                </div>
+                <div class="stat-bar-track">
+                  <div class="stat-bar-confirmed" style={`width: ${(c.confirmedCount / maxCat) * 100}%`} />
+                  <div class="stat-bar-unconfirmed" style={`width: ${(c.unconfirmedCount / maxCat) * 100}%`} />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <!-- Financial Theft & Largest Data Exposures Tables -->
+      <div class="two-col">
+        <div class="panel">
+          <h2 class="panel-title">Largest Confirmed Financial Cyber Heists (2026)</h2>
+          <p class="panel-sub" style="margin-bottom: 12px;">Direct reported unauthorized fund transfers across Indian banks, NBFCs, and fintechs.</p>
+          <div style="overflow-x: auto;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Organization</th>
+                  <th>Date</th>
+                  <th>Reported Theft</th>
+                </tr>
+              </thead>
+              <tbody>
+                {stats.topFinancialLosses.map((b) => (
+                  <tr>
+                    <td><a href={href(`/breaches/${b.id}/`)}>{b.organization}</a></td>
+                    <td class="mono">{formatDateShort(b.reported_date)}</td>
+                    <td class="mono" style="color: var(--danger); font-weight: 700;">
+                      {formatInrCrore(b.financial_loss_inr || 0)}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2 class="panel-title">Observed Threat Actors Targeting India (2026)</h2>
+          <p class="panel-sub" style="margin-bottom: 12px;">Attributed groups across confirmed incidents and monitored extortion claims.</p>
+          <div style="overflow-x: auto;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Threat Actor</th>
+                  <th>Confirmed</th>
+                  <th>Unconfirmed</th>
+                </tr>
+              </thead>
+              <tbody>
+                {stats.threatActors.map((a) => (
+                  <tr>
+                    <td style="font-weight: 600;">{a.name}</td>
+                    <td class="mono">{a.confirmedCount}</td>
+                    <td class="mono">{a.unconfirmedCount}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Removed / Refuted Claims Audit Log -->
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Removed / Refuted Claims Audit Log</h2>
+            <p class="panel-sub">
+              Unconfirmed claims that were formally refuted or determined false are immediately removed from active listings and recorded here so automated collectors never re-add them.
+            </p>
+          </div>
+          <span class="pill pill-confirmed">Transparency Log</span>
+        </div>
+
+        <div style="overflow-x: auto;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Organization</th>
+                <th>Claim Date</th>
+                <th>Removed</th>
+                <th>Reason & Refutation Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              {dismissedDataset.dismissed.map((item) => (
+                <tr>
+                  <td style="font-weight: 600;">{item.organization}</td>
+                  <td class="mono">{formatDateShort(item.claim_date)}</td>
+                  <td class="mono">{formatDateShort(item.removed_date)}</td>
+                  <td>
+                    <div>{item.reason}</div>
+                    <a
+                      href={item.refutation_source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mono"
+                      style="font-size: 0.76rem; display: inline-block; margin-top: 4px;"
+                    >
+                      {item.refutation_source.publisher}: {item.refutation_source.title} ↗
+                    </a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

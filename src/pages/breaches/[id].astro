@@ -1,0 +1,326 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getAllBreaches } from '../../lib/data';
+import { formatDateShort, formatInrCrore, idExposureBadge, tierLabel } from '../../lib/format';
+import type { BreachRecord } from '../../../pipeline/types';
+
+export function getStaticPaths() {
+  const breaches = getAllBreaches();
+  return breaches.map((breach) => ({
+    params: { id: breach.id },
+    props: { breach, allBreaches: breaches },
+  }));
+}
+
+interface Props {
+  breach: BreachRecord;
+  allBreaches: BreachRecord[];
+}
+
+const { breach, allBreaches } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (path: string) => `${base}${path}`;
+
+const isUnconfirmed = breach.verification_status === 'Unconfirmed — Claimed';
+const idBadge = idExposureBadge(breach.sensitive_ids_exposed.aadhaar, breach.sensitive_ids_exposed.pan);
+
+const related = allBreaches
+  .filter((b) => b.id !== breach.id && (b.sector === breach.sector || (breach.threat_actor && b.threat_actor === breach.threat_actor)))
+  .slice(0, 5);
+
+const formatFlag = (val: string) => {
+  if (val === 'yes') return { label: 'Exposed', cls: 'pill-danger' };
+  if (val === 'encrypted') return { label: 'Encrypted', cls: 'pill-unconfirmed' };
+  if (val === 'no') return { label: 'Not Exposed', cls: 'pill-confirmed' };
+  return { label: 'Unknown', cls: '' };
+};
+
+const idMatrix = [
+  { name: 'Aadhaar', ...formatFlag(breach.sensitive_ids_exposed.aadhaar) },
+  { name: 'PAN', ...formatFlag(breach.sensitive_ids_exposed.pan) },
+  { name: 'Bank / UPI / Card', ...formatFlag(breach.sensitive_ids_exposed.financial_upi_card) },
+  { name: 'Credentials / Auth', ...formatFlag(breach.sensitive_ids_exposed.credentials) },
+];
+---
+
+<Layout
+  title={`${breach.organization} Breach Report — Where's My Data?`}
+  description={breach.summary}
+  currentPath={`/breaches/${breach.id}/`}
+>
+  <section class="hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={href('/')}>← Back to Breach Explorer</a>
+        <span>/</span>
+        <span>{breach.sector}</span>
+      </nav>
+
+      <div class="chips-inline" style="margin-bottom: 10px;">
+        {isUnconfirmed ? (
+          <span class="pill pill-unconfirmed">⚠ Not Yet Confirmed — Actively Monitored</span>
+        ) : (
+          <span class="pill pill-confirmed">✓ Confirmed Incident</span>
+        )}
+        <span class="pill">{breach.sector}</span>
+        <span class="pill">{breach.org_type}</span>
+        <span class:list={['pill', idBadge.tone === 'danger' && 'pill-danger', idBadge.tone === 'safe' && 'pill-confirmed']}>
+          {idBadge.label}
+        </span>
+        {breach.regulator_action.sebi_lodr_disclosed !== 'N/A' && breach.regulator_action.sebi_lodr_disclosed !== 'None Reported' && (
+          <span class="pill pill-info">SEBI {breach.regulator_action.sebi_lodr_disclosed}</span>
+        )}
+      </div>
+
+      <h1>{breach.organization}</h1>
+
+      <div class="breach-submeta mono" style="margin: 8px 0 20px;">
+        <span>State / UT: {breach.state_ut}</span>
+        <span>· Vector: {breach.breach_vector}</span>
+        {breach.listed_ticker && <span>· {breach.listed_ticker}</span>}
+        {breach.vendor_involved && <span>· Third-Party Vendor: {breach.vendor_involved}</span>}
+        {breach.threat_actor && <span>· Threat Actor: {breach.threat_actor}</span>}
+        <span>· Last Verified: {formatDateShort(breach.last_verified)}</span>
+      </div>
+
+      {isUnconfirmed && breach.claim_monitoring && (
+        <div class="unconfirmed-banner" role="alert" style="margin-bottom: 20px; padding: 14px 16px;">
+          <span class="unconfirmed-icon" aria-hidden="true">[!]</span>
+          <div>
+            <strong>Disclaimer — Unconfirmed Threat-Actor Claim (Active Monitoring):</strong>{' '}
+            {breach.claim_monitoring.disclaimer}
+            <div class="mono" style="margin-top: 6px; font-size: 0.76rem; color: var(--text-muted);">
+              First observed: {formatDateShort(breach.claim_monitoring.first_seen)} ·
+              Last automated check: {formatDateShort(breach.claim_monitoring.last_checked)} ·
+              Checks completed: {breach.claim_monitoring.checks_performed ?? 1} ·
+              Excluded from confirmed KPI totals.
+            </div>
+          </div>
+        </div>
+      )}
+
+      <div class="kpi-grid kpi-grid-4">
+        <div class="kpi-card">
+          <span class="kpi-label">Scale / Records Affected</span>
+          <span class="kpi-value tone-danger" style="font-size: 1.25rem;">
+            {breach.records_affected.display}
+          </span>
+          <span class="kpi-sub">
+            {breach.financial_loss_inr
+              ? `Reported theft: ${formatInrCrore(breach.financial_loss_inr)}`
+              : breach.records_affected.is_estimate
+                ? 'Reported estimate / preliminary scope'
+                : 'Reported figure'}
+          </span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Publicly Reported</span>
+          <span class="kpi-value" style="font-size: 1.25rem;">
+            {formatDateShort(breach.reported_date)}
+          </span>
+          <span class="kpi-sub">
+            {breach.discovered_date ? `Detected: ${formatDateShort(breach.discovered_date)}` : 'Discovery date undisclosed'}
+          </span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Breach Window</span>
+          <span class="kpi-value" style="font-size: 1.25rem;">
+            {breach.breach_date.display}
+          </span>
+          <span class="kpi-sub">
+            {breach.service_disruption ? 'Operational / portal disruption reported' : 'No core service outage reported'}
+          </span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Regulatory Status</span>
+          <span class="kpi-value tone-info" style="font-size: 1.15rem;">
+            {breach.regulator_action.status}
+          </span>
+          <span class="kpi-sub">
+            {breach.regulator_action.authorities.length > 0
+              ? breach.regulator_action.authorities.join(' · ')
+              : 'No authority action reported yet'}
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-grid">
+      <div class="stack">
+        <div class="panel">
+          <h2 class="panel-title">Incident Summary & Chronology</h2>
+          <p style="margin: 10px 0 0; color: var(--text-secondary); line-height: 1.68;">
+            {breach.summary}
+          </p>
+
+          <ol class="timeline-list">
+            {breach.timeline.map((step) => (
+              <li class="timeline-item">
+                <div class="mono" style="font-size: 0.76rem; color: var(--accent); font-weight: 700;">
+                  {formatDateShort(step.date)} — {step.label}
+                </div>
+                <div style="font-size: 0.89rem; color: var(--text-secondary); margin-top: 2px;">
+                  {step.detail}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        <div class="two-col">
+          <div class="panel">
+            <h2 class="panel-title">Data Confirmed / Potentially Exposed</h2>
+            <div class="chips-inline" style="margin-top: 10px;">
+              {breach.data_categories.map((cat) => (
+                <span class="pill">{cat}</span>
+              ))}
+            </div>
+            <ul class="clean-list">
+              {breach.data_fields_exposed.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h2 class="panel-title">Confirmed Unaffected / Mitigated</h2>
+            {breach.data_confirmed_unaffected && breach.data_confirmed_unaffected.length > 0 ? (
+              <ul class="clean-list">
+                {breach.data_confirmed_unaffected.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            ) : (
+              <p class="panel-sub" style="margin-top: 10px;">
+                No systems or data classes have been explicitly confirmed unaffected in public disclosures yet.
+              </p>
+            )}
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2 class="panel-title">India-Specific Sensitive Identifier Assessment</h2>
+          <p class="panel-sub">High-risk identifiers monitored for Indian identity fraud, SIM-swap, and financial abuse.</p>
+          <div class="id-matrix">
+            {idMatrix.map((cell) => (
+              <div class="id-cell">
+                <span class="meta-cell-label">{cell.name}</span>
+                <span class:list={['pill', cell.cls]}>{cell.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2 class="panel-title">Regulatory, Exchange & Compliance Record</h2>
+          <div class="meta-strip" style="margin-top: 12px;">
+            <div>
+              <span class="meta-cell-label">CERT-In Notified</span>
+              <span class="meta-cell-val mono">{breach.regulator_action.cert_in_notified.toUpperCase()}</span>
+            </div>
+            <div>
+              <span class="meta-cell-label">SEBI LODR Filing</span>
+              <span class="meta-cell-val mono">{breach.regulator_action.sebi_lodr_disclosed}</span>
+            </div>
+            <div>
+              <span class="meta-cell-label">Penalty (INR)</span>
+              <span class="meta-cell-val mono">
+                {breach.regulator_action.fine_inr ? formatInrCrore(breach.regulator_action.fine_inr) : 'None issued'}
+              </span>
+            </div>
+            <div>
+              <span class="meta-cell-label">Filing / Case Ref</span>
+              <span class="meta-cell-val mono">{breach.regulator_action.case_ref || 'Not published'}</span>
+            </div>
+          </div>
+          {breach.regulator_action.notes && (
+            <p style="margin: 12px 0 0; font-size: 0.88rem; color: var(--text-secondary);">
+              {breach.regulator_action.notes}
+            </p>
+          )}
+        </div>
+
+        <div class="panel">
+          <h2 class="panel-title">Authoritative Sources ({breach.sources.length})</h2>
+          <div class="stack" style="margin-top: 12px; gap: 10px;">
+            {breach.sources.map((src) => (
+              <a
+                href={src.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="panel"
+                style="padding: 12px 14px; display: block; text-decoration: none;"
+              >
+                <div class="chips-inline" style="margin-bottom: 5px;">
+                  <span class:list={['pill', (src.tier === 'regulator' || src.tier === 'exchange_filing') && 'pill-info']}>
+                    {tierLabel(src.tier)}
+                  </span>
+                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">
+                    {src.publisher} · {formatDateShort(src.published_date)}
+                  </span>
+                </div>
+                <div style="font-weight: 600; color: var(--text-primary); font-size: 0.9rem;">
+                  {src.title} ↗
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <aside class="stack">
+        <div class="panel">
+          <h2 class="panel-title">What You Should Do</h2>
+          <ul class="clean-list">
+            {breach.recommended_actions.map((step) => (
+              <li>{step}</li>
+            ))}
+          </ul>
+          <a class="btn btn-primary" href={href('/tips/')} style="margin-top: 14px; width: 100%; justify-content: center;">
+            Open India Defense Playbook →
+          </a>
+        </div>
+
+        <div class="panel">
+          <h2 class="panel-title">Correction or Official Refutation?</h2>
+          <p class="panel-sub" style="margin-top: 6px; line-height: 1.55;">
+            Represent {breach.organization} or have an official NSE/BSE filing, updated record count, or formal denial? Submit a verified update and our pipeline will update or retract the listing.
+          </p>
+          <a
+            class="btn"
+            href={href('/about/#corrections')}
+            style="margin-top: 12px; width: 100%; justify-content: center;"
+          >
+            Submit Update / Refutation
+          </a>
+        </div>
+
+        {related.length > 0 && (
+          <div class="panel">
+            <h2 class="panel-title">Related 2026 Incidents</h2>
+            <div class="stack" style="margin-top: 10px; gap: 10px;">
+              {related.map((rel) => (
+                <a
+                  href={href(`/breaches/${rel.id}/`)}
+                  style="display: block; padding-bottom: 10px; border-bottom: 1px solid var(--border); text-decoration: none;"
+                >
+                  <div style="font-weight: 600; font-size: 0.88rem; color: var(--text-primary);">
+                    {rel.organization}
+                  </div>
+                  <div class="mono" style="font-size: 0.74rem; color: var(--text-muted); margin-top: 2px;">
+                    {formatDateShort(rel.reported_date)} · {rel.records_affected.display}
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+      </aside>
+    </div>
+  </section>
+</Layout>

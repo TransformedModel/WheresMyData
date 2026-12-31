@@ -1,17 +1,29 @@
 {
   "name": "wheres-my-data",
   "type": "module",
-  "version": "0.0.1",
+  "version": "1.0.0",
+  "description": "Where's My Data? — Open-source, automated tracker of cybersecurity breaches in India (Jan 2026+)",
   "engines": {
-    "node": ">=22.23.4"
+    "node": ">=22.0.0"
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "npm run validate && astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "validate": "node --experimental-strip-types pipeline/validate.ts",
+    "ingest": "node --experimental-strip-types pipeline/runPipeline.ts",
+    "ingest:dry": "node --experimental-strip-types pipeline/runPipeline.ts --dry-run",
+    "monitor": "node --experimental-strip-types pipeline/monitorClaims.ts"
   },
   "dependencies": {
-    "astro": "^7.5.5"
+    "ajv": "^8.21.0",
+    "ajv-formats": "^3.0.1",
+    "astro": "^7.5.5",
+    "fast-xml-parser": "^5.12.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18"
   }
 }

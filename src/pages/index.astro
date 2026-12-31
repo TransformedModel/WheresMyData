@@ -1,16 +1,600 @@
 ---
+import Layout from '../layouts/Layout.astro';
+import TrendChart from '../components/TrendChart.astro';
+import BreachCard from '../components/BreachCard.astro';
+import { computeAggregates, dataset, getAllBreaches } from '../lib/data';
+import {
+  formatDateShort,
+  formatIndianCompact,
+  formatIntlCompact,
+  formatInrCrore,
+  formatMonthHeading,
+} from '../lib/format';
+
+const breaches = getAllBreaches();
+const stats = computeAggregates(breaches);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (path: string) => `${base}${path}`;
+
+const maxSector = Math.max(1, ...stats.sectors.map((s) => s.count));
+const maxCategory = Math.max(1, ...stats.dataCategories.map((c) => c.count));
+const maxVector = Math.max(1, ...stats.vectors.map((v) => v.count));
+const maxState = Math.max(1, ...stats.states.map((s) => s.count));
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout
+  title="Where's My Data? — Automated India Cybersecurity Breach Tracker (2026)"
+  currentPath="/"
+>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div class="hero-copy">
+          <p class="eyebrow">Automated India Breach Registry · Coverage from Jan 2026</p>
+          <h1>Where's My Data?</h1>
+          <p class="hero-desc">
+            An automated, schema-validated tracker documenting confirmed cybersecurity breaches across India alongside actively monitored unconfirmed claims—aggregated from NSE/BSE SEBI filings, regulatory updates, cybersecurity newsrooms, and threat feeds.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href={href('/analytics/')}>High-Level Analytics</a>
+          <a class="btn" href={href('/tips/')}>Protect Yourself</a>
+          <a class="btn" href={href('/about/')}>How Automation Works</a>
+        </div>
+      </div>
+
+      <div class="kpi-grid" aria-label="High-level India breach summary statistics">
+        <div class="kpi-card">
+          <span class="kpi-label">Confirmed Incidents</span>
+          <span class="kpi-value">{stats.confirmedCount}</span>
+          <span class="kpi-sub">
+            + {stats.unconfirmedCount} unconfirmed claim{stats.unconfirmedCount === 1 ? '' : 's'} monitored · {stats.dismissedCount} false removed
+          </span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Known Records Exposed</span>
+          <span class="kpi-value tone-danger">
+            {formatIntlCompact(stats.confirmedRecordsTotal)}+
+          </span>
+          <span class="kpi-sub">
+            ~{formatIndianCompact(stats.confirmedRecordsTotal)} across {stats.confirmedRecordsDisclosedCount} disclosed counts · {stats.confirmedVolumeGbTotal}+ GB leaked
+          </span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Reported Cyber Theft</span>
+          <span class="kpi-value tone-danger">
+            {formatInrCrore(stats.confirmedFinancialLossInr)}+
+          </span>
+          <span class="kpi-sub">
+            Across {stats.financialLossIncidentCount} confirmed banking & fintech heists
+          </span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Aadhaar / PAN Exposed</span>
+          <span class="kpi-value tone-warning">{stats.aadhaarOrPanConfirmedCount}</span>
+          <span class="kpi-sub">
+            Confirmed incidents exposing Indian national / tax IDs
+          </span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">SEBI / CERT-In Tracked</span>
+          <span class="kpi-value tone-info">{stats.exchangeFiledCount} / {stats.certInNotifiedCount}</span>
+          <span class="kpi-sub">
+            {stats.exchangeFiledCount} NSE/BSE filings · {stats.certInNotifiedCount} CERT-In notified
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container stack">
+      <TrendChart monthly={stats.monthly} peakMonth={stats.peakMonth} />
+
+      <div class="controls-panel" id="explorer">
+        <div class="controls-row">
+          <div class="search-wrap">
+            <input
+              id="search-input"
+              class="search-input"
+              type="search"
+              placeholder="Search org, NSE ticker, vendor, threat actor, state, Aadhaar..."
+              aria-label="Search breaches"
+            />
+            <span class="search-kbd">/</span>
+          </div>
+
+          <select id="sort-select" class="select-control" aria-label="Sort breaches">
+            <option value="activity">Sort: Latest Activity (Reports &amp; Updates)</option>
+            <option value="newest">Sort: Initial Report Date</option>
+            <option value="records">Sort: Most Records</option>
+            <option value="loss">Sort: Highest ₹ Theft</option>
+            <option value="name">Sort: Organization (A–Z)</option>
+          </select>
+
+          <select id="per-page-select" class="select-control" aria-label="Results per page">
+            <option value="10">10 per page</option>
+            <option value="20">20 per page</option>
+            <option value="all">Show All</option>
+          </select>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Group or browse breaches by dimension">
+          <button type="button" class="tab-btn active" data-tab="date" role="tab" aria-selected="true">
+            By Date Reported
+          </button>
+          <button type="button" class="tab-btn" data-tab="sector" role="tab" aria-selected="false">
+            By Sector ({stats.sectors.length})
+          </button>
+          <button type="button" class="tab-btn" data-tab="data" role="tab" aria-selected="false">
+            By Data Type ({stats.dataCategories.length})
+          </button>
+          <button type="button" class="tab-btn" data-tab="vector" role="tab" aria-selected="false">
+            By Attack Vector ({stats.vectors.length})
+          </button>
+          <button type="button" class="tab-btn" data-tab="state" role="tab" aria-selected="false">
+            By State / UT ({stats.states.length})
+          </button>
+        </div>
+
+        <!-- Facet grids toggled by tabs -->
+        <div id="facet-sector" class="facet-grid hidden">
+          {stats.sectors.map((s) => (
+            <button type="button" class="facet-card" data-facet-type="sector" data-facet-val={s.name}>
+              <div class="facet-top">
+                <span class="facet-name">{s.name}</span>
+                <span class="facet-count">{s.count}</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style={`width: ${Math.round((s.count / maxSector) * 100)}%`} />
+              </div>
+            </button>
+          ))}
+        </div>
+
+        <div id="facet-data" class="facet-grid hidden">
+          {stats.dataCategories.map((c) => (
+            <button type="button" class="facet-card" data-facet-type="data" data-facet-val={c.name}>
+              <div class="facet-top">
+                <span class="facet-name">{c.name}</span>
+                <span class="facet-count">{c.count}</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style={`width: ${Math.round((c.count / maxCategory) * 100)}%`} />
+              </div>
+            </button>
+          ))}
+        </div>
+
+        <div id="facet-vector" class="facet-grid hidden">
+          {stats.vectors.map((v) => (
+            <button type="button" class="facet-card" data-facet-type="vector" data-facet-val={v.name}>
+              <div class="facet-top">
+                <span class="facet-name">{v.name}</span>
+                <span class="facet-count">{v.count}</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style={`width: ${Math.round((v.count / maxVector) * 100)}%`} />
+              </div>
+            </button>
+          ))}
+        </div>
+
+        <div id="facet-state" class="facet-grid hidden">
+          {stats.states.map((st) => (
+            <button type="button" class="facet-card" data-facet-type="state" data-facet-val={st.name}>
+              <div class="facet-top">
+                <span class="facet-name">{st.name}</span>
+                <span class="facet-count">{st.count}</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style={`width: ${Math.round((st.count / maxState) * 100)}%`} />
+              </div>
+            </button>
+          ))}
+        </div>
+
+        <div class="chip-row">
+          <span class="chip-label">Status:</span>
+          <button type="button" class="filter-chip active" data-status-filter="all">
+            All ({stats.totalTracked})
+          </button>
+          <button type="button" class="filter-chip" data-status-filter="Confirmed">
+            Confirmed Only ({stats.confirmedCount})
+          </button>
+          <button type="button" class="filter-chip warn" data-status-filter="Unconfirmed — Claimed">
+            ⚠ Unconfirmed Claims ({stats.unconfirmedCount})
+          </button>
+        </div>
+
+        <div class="chip-row">
+          <span class="chip-label">Quick Filters:</span>
+          <button type="button" class="filter-chip" data-quick-filter="aadhaar-pan">
+            Aadhaar / PAN ({stats.aadhaarOrPanConfirmedCount})
+          </button>
+          <button type="button" class="filter-chip" data-quick-filter="sebi">
+            SEBI Reg 30 / 27 Filed ({stats.exchangeFiledCount})
+          </button>
+          <button type="button" class="filter-chip" data-quick-filter="ransomware">
+            Ransomware ({stats.ransomwareCount})
+          </button>
+          <button type="button" class="filter-chip" data-quick-filter="finloss">
+            Financial Theft ₹ ({stats.financialLossIncidentCount})
+          </button>
+          <button type="button" class="filter-chip" data-quick-filter="vendor">
+            3rd-Party Vendor ({stats.thirdPartyVendorCount})
+          </button>
+          <button type="button" class="filter-chip" data-quick-filter="disruption">
+            Service Disrupted ({stats.serviceDisruptionCount})
+          </button>
+          <button type="button" id="reset-all-btn" class="icon-btn hidden" style="height: 29px; font-size: 0.72rem;">
+            Reset all filters
+          </button>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <span id="results-counter" class="mono">
+          Showing 1–{Math.min(10, breaches.length)} of {breaches.length} tracked incidents
+        </span>
+        <span class="mono">
+          Updated {formatDateShort(dataset.metadata.last_updated)} · Auto-sync every 4h
+        </span>
+      </div>
+
+      <div id="breach-feed" class="breach-list">
+        {breaches.map((breach) => (
+          <BreachCard breach={breach} />
+        ))}
+      </div>
+
+      <div id="empty-state" class="empty-state hidden">
+        <p style="margin: 0 0 12px; font-size: 0.95rem; color: var(--text-primary); font-weight: 600;">
+          No incidents match your current search or filter combination.
+        </p>
+        <button id="empty-reset-btn" class="btn" type="button">Reset all filters</button>
+      </div>
+
+      <nav id="pagination" class="pagination" aria-label="Breach feed pagination"></nav>
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ monthHeadings: Object.fromEntries(stats.monthly.map((m) => [m.month, formatMonthHeading(m.month)])) }}>
+    (function () {
+      const feed = document.getElementById('breach-feed');
+      const cards = Array.from(document.querySelectorAll('[data-breach-card]'));
+      const searchInput = document.getElementById('search-input');
+      const sortSelect = document.getElementById('sort-select');
+      const perPageSelect = document.getElementById('per-page-select');
+      const resultsCounter = document.getElementById('results-counter');
+      const emptyState = document.getElementById('empty-state');
+      const paginationEl = document.getElementById('pagination');
+      const resetAllBtn = document.getElementById('reset-all-btn');
+      const emptyResetBtn = document.getElementById('empty-reset-btn');
+      const clearMonthBtn = document.getElementById('clear-month-btn');
+      const activeMonthLabel = document.getElementById('active-month-label');
+
+      const state = {
+        query: '',
+        sort: 'activity',
+        perPage: 10,
+        page: 1,
+        status: 'all',
+        month: '',
+        tab: 'date',
+        facetType: '',
+        facetVal: '',
+        quick: new Set(),
+      };
+
+      // Keyboard "/" shortcut for instant search
+      document.addEventListener('keydown', (e) => {
+        if (
+          e.key === '/' &&
+          document.activeElement?.tagName !== 'INPUT' &&
+          document.activeElement?.tagName !== 'TEXTAREA' &&
+          document.activeElement?.tagName !== 'SELECT'
+        ) {
+          e.preventDefault();
+          searchInput?.focus();
+        }
+      });
+
+      // Tabs
+      const tabBtns = Array.from(document.querySelectorAll('[data-tab]'));
+      const facetPanels = {
+        sector: document.getElementById('facet-sector'),
+        data: document.getElementById('facet-data'),
+        vector: document.getElementById('facet-vector'),
+        state: document.getElementById('facet-state'),
+      };
+
+      tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.tab = btn.dataset.tab || 'date';
+          tabBtns.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          Object.entries(facetPanels).forEach(([key, panel]) => {
+            panel?.classList.toggle('hidden', key !== state.tab);
+          });
+          if (state.tab === 'date') {
+            state.facetType = '';
+            state.facetVal = '';
+            document.querySelectorAll('.facet-card.active').forEach((el) => el.classList.remove('active'));
+          }
+          state.page = 1;
+          render();
+        });
+      });
+
+      // Facet cards
+      document.querySelectorAll('.facet-card').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const type = btn.dataset.facetType || '';
+          const val = btn.dataset.facetVal || '';
+          if (state.facetType === type && state.facetVal === val) {
+            state.facetType = '';
+            state.facetVal = '';
+            btn.classList.remove('active');
+          } else {
+            document.querySelectorAll('.facet-card.active').forEach((el) => el.classList.remove('active'));
+            state.facetType = type;
+            state.facetVal = val;
+            btn.classList.add('active');
+          }
+          state.page = 1;
+          render();
+        });
+      });
+
+      // Month chart click filter
+      const monthCols = Array.from(document.querySelectorAll('[data-month-filter]'));
+      const syncMonthUI = () => {
+        monthCols.forEach((col) => {
+          const active = col.dataset.monthFilter === state.month;
+          col.classList.toggle('active', active);
+          col.setAttribute('aria-pressed', String(active));
+        });
+        clearMonthBtn?.classList.toggle('hidden', !state.month);
+        if (activeMonthLabel) {
+          activeMonthLabel.textContent = state.month
+            ? `Filtered to ${monthHeadings[state.month] || state.month}`
+            : 'Showing all months in 2026';
+        }
+      };
+
+      monthCols.forEach((col) => {
+        col.addEventListener('click', () => {
+          const m = col.dataset.monthFilter || '';
+          state.month = state.month === m ? '' : m;
+          state.page = 1;
+          syncMonthUI();
+          render();
+        });
+      });
+
+      clearMonthBtn?.addEventListener('click', () => {
+        state.month = '';
+        state.page = 1;
+        syncMonthUI();
+        render();
+      });
+
+      // Status chips
+      const statusBtns = Array.from(document.querySelectorAll('[data-status-filter]'));
+      statusBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.status = btn.dataset.statusFilter || 'all';
+          statusBtns.forEach((b) => b.classList.toggle('active', b === btn));
+          state.page = 1;
+          render();
+        });
+      });
+
+      // Quick filter chips
+      const quickBtns = Array.from(document.querySelectorAll('[data-quick-filter]'));
+      quickBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.quickFilter || '';
+          if (state.quick.has(key)) {
+            state.quick.delete(key);
+            btn.classList.remove('active');
+          } else {
+            state.quick.add(key);
+            btn.classList.add('active');
+          }
+          state.page = 1;
+          render();
+        });
+      });
+
+      searchInput?.addEventListener('input', () => {
+        state.query = searchInput.value.trim().toLowerCase();
+        state.page = 1;
+        render();
+      });
+
+      sortSelect?.addEventListener('change', () => {
+        state.sort = sortSelect.value;
+        state.page = 1;
+        render();
+      });
+
+      perPageSelect?.addEventListener('change', () => {
+        state.perPage = perPageSelect.value === 'all' ? 9999 : Number(perPageSelect.value);
+        state.page = 1;
+        render();
+      });
+
+      const resetAll = () => {
+        state.query = '';
+        state.status = 'all';
+        state.month = '';
+        state.facetType = '';
+        state.facetVal = '';
+        state.quick.clear();
+        state.page = 1;
+        if (searchInput) searchInput.value = '';
+        statusBtns.forEach((b) => b.classList.toggle('active', b.dataset.statusFilter === 'all'));
+        quickBtns.forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('.facet-card.active').forEach((el) => el.classList.remove('active'));
+        syncMonthUI();
+        render();
+      };
+
+      resetAllBtn?.addEventListener('click', resetAll);
+      emptyResetBtn?.addEventListener('click', resetAll);
+
+      function matches(card) {
+        if (state.status !== 'all' && card.dataset.status !== state.status) return false;
+        if (state.month && card.dataset.month !== state.month) return false;
+        if (state.query && !(card.dataset.search || '').includes(state.query)) return false;
+
+        if (state.facetType === 'sector' && card.dataset.sector !== state.facetVal) return false;
+        if (state.facetType === 'vector' && card.dataset.vector !== state.facetVal) return false;
+        if (state.facetType === 'state' && card.dataset.state !== state.facetVal) return false;
+        if (state.facetType === 'data') {
+          const cats = (card.dataset.categories || '').split('|');
+          if (!cats.includes(state.facetVal)) return false;
+        }
+
+        if (state.quick.has('aadhaar-pan') && card.dataset.aadhaarPan !== '1') return false;
+        if (state.quick.has('sebi') && card.dataset.sebi !== '1') return false;
+        if (state.quick.has('ransomware') && card.dataset.ransomware !== '1') return false;
+        if (state.quick.has('vendor') && card.dataset.vendor !== '1') return false;
+        if (state.quick.has('finloss') && Number(card.dataset.finloss || 0) <= 0) return false;
+        if (state.quick.has('disruption') && card.dataset.disruption !== '1') return false;
+
+        return true;
+      }
+
+      function sortCards(list) {
+        return list.sort((a, b) => {
+          if (state.sort === 'activity') {
+            const u = (b.dataset.latestUpdate || b.dataset.date || '').localeCompare(
+              a.dataset.latestUpdate || a.dataset.date || ''
+            );
+            if (u !== 0) return u;
+            return (b.dataset.date || '').localeCompare(a.dataset.date || '');
+          }
+          if (state.sort === 'records') {
+            return Number(b.dataset.records || 0) - Number(a.dataset.records || 0);
+          }
+          if (state.sort === 'loss') {
+            return Number(b.dataset.finloss || 0) - Number(a.dataset.finloss || 0);
+          }
+          if (state.sort === 'name') {
+            return (a.dataset.org || '').localeCompare(b.dataset.org || '');
+          }
+          return (b.dataset.date || '').localeCompare(a.dataset.date || '');
+        });
+      }
+
+      function render() {
+        const hasFilters = Boolean(
+          state.query ||
+            state.status !== 'all' ||
+            state.month ||
+            state.facetVal ||
+            state.quick.size > 0
+        );
+        resetAllBtn?.classList.toggle('hidden', !hasFilters);
+
+        const filtered = sortCards(cards.filter(matches));
+        const total = filtered.length;
+        const totalPages = Math.max(1, Math.ceil(total / state.perPage));
+        if (state.page > totalPages) state.page = totalPages;
+
+        const startIdx = (state.page - 1) * state.perPage;
+        const endIdx = Math.min(total, startIdx + state.perPage);
+        const visible = filtered.slice(startIdx, endIdx);
+
+        // Remove old month headings
+        feed.querySelectorAll('.month-heading').forEach((h) => h.remove());
+        cards.forEach((c) => c.classList.add('hidden'));
+
+        let lastMonth = '';
+        visible.forEach((card) => {
+          if (state.sort === 'newest' || state.sort === 'activity') {
+            const ym =
+              state.sort === 'activity'
+                ? (card.dataset.latestUpdate || card.dataset.date || '').slice(0, 7)
+                : card.dataset.month || '';
+            if (ym && ym !== lastMonth) {
+              lastMonth = ym;
+              const heading = document.createElement('div');
+              heading.className = 'month-heading mono';
+              heading.textContent = monthHeadings[ym] || ym;
+              feed.appendChild(heading);
+            }
+          }
+          card.classList.remove('hidden');
+          feed.appendChild(card);
+        });
+
+        emptyState?.classList.toggle('hidden', total > 0);
+
+        if (resultsCounter) {
+          resultsCounter.textContent =
+            total === 0
+              ? 'Showing 0 incidents'
+              : `Showing ${startIdx + 1}–${endIdx} of ${total} tracked incident${total === 1 ? '' : 's'}` +
+                (totalPages > 1 ? ` · Page ${state.page} of ${totalPages}` : '');
+        }
+
+        // Pagination buttons
+        if (paginationEl) {
+          paginationEl.innerHTML = '';
+          if (totalPages > 1) {
+            const prevBtn = document.createElement('button');
+            prevBtn.type = 'button';
+            prevBtn.className = 'page-btn';
+            prevBtn.textContent = '← Prev';
+            prevBtn.disabled = state.page === 1;
+            prevBtn.addEventListener('click', () => {
+              state.page--;
+              render();
+              document.getElementById('explorer')?.scrollIntoView({ behavior: 'smooth' });
+            });
+            paginationEl.appendChild(prevBtn);
+
+            for (let p = 1; p <= totalPages; p++) {
+              const pBtn = document.createElement('button');
+              pBtn.type = 'button';
+              pBtn.className = `page-btn${p === state.page ? ' active' : ''}`;
+              pBtn.textContent = String(p);
+              pBtn.addEventListener('click', () => {
+                state.page = p;
+                render();
+                document.getElementById('explorer')?.scrollIntoView({ behavior: 'smooth' });
+              });
+              paginationEl.appendChild(pBtn);
+            }
+
+            const nextBtn = document.createElement('button');
+            nextBtn.type = 'button';
+            nextBtn.className = 'page-btn';
+            nextBtn.textContent = 'Next →';
+            nextBtn.disabled = state.page === totalPages;
+            nextBtn.addEventListener('click', () => {
+              state.page++;
+              render();
+              document.getElementById('explorer')?.scrollIntoView({ behavior: 'smooth' });
+            });
+            paginationEl.appendChild(nextBtn);
+          }
+        }
+      }
+
+      syncMonthUI();
+      render();
+    })();
+  </script>
+</Layout>

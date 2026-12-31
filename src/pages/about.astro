@@ -1,0 +1,90 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { computeAggregates, dataset } from '../lib/data';
+
+const stats = computeAggregates();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (path: string) => `${base}${path}`;
+---
+
+<Layout
+  title="About, Methodology & Automation — Where's My Data?"
+  description="How Where's My Data? automatically discovers, validates, monitors, confirms, or removes Indian cybersecurity breach listings from January 2026 onward."
+  currentPath="/about/"
+>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-copy">
+        <p class="eyebrow">Methodology & Automated Pipeline</p>
+        <h1>How Where's My Data? Works</h1>
+        <p class="hero-desc">
+          Inspired by <a href="https://leaklah.sg" target="_blank" rel="noopener noreferrer">leaklah.sg</a> and built specifically for India's cybersecurity and regulatory landscape, this project combines strict JSON Schema data hygiene with an automated GitHub Actions discovery & claim-verification pipeline.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container stack">
+      <div class="panel">
+        <h2 class="panel-title">1. Automated Discovery Pipeline (Runs Every 4 Hours)</h2>
+        <p class="panel-sub" style="margin-top: 6px; line-height: 1.65;">
+          A scheduled GitHub Actions workflow (<code class="mono">auto-ingest.yml</code>) collects public signals across India, normalizes organization names, deduplicates overlapping reports into canonical incident records, extracts structured facts strictly grounded in source text, validates against <code class="mono">data/schema.json</code> using AJV, and commits updates directly to the repository—triggering an automatic static rebuild.
+        </p>
+        <div class="two-col" style="margin-top: 14px;">
+          <div class="id-cell">
+            <span class="meta-cell-label">Tier 1 · Official, Exchange &amp; Breach Registries</span>
+            <p style="margin: 6px 0 0; font-size: 0.85rem; color: var(--text-secondary);">
+              Dual <strong>NSE &amp; BSE</strong> corporate announcements under SEBI LODR Regulation 30 and Regulation 27(2)(ba), <strong>Have I Been Pwned (HIBP)</strong> Indian-domain/entity breaches, official vendor security notices (e.g. Zoho), and CERT-In / RBI / SEBI / CBI / Parliament updates.
+            </p>
+          </div>
+          <div class="id-cell">
+            <span class="meta-cell-label">Tier 2 · 17 News Feeds, Indian-HQ Watchlist &amp; Threat Intel</span>
+            <p style="margin: 6px 0 0; font-size: 0.85rem; color: var(--text-secondary);">
+              Direct RSS from The Hindu, Indian Express, Economic Times, Livemint, Financial Express, BleepingComputer, The Hacker News, The Record, SecurityWeek, DataBreaches.net, 6 targeted Google News India queries, a 90+ Indian-HQ company watchlist (catching global notices even without "India" in the headline), and <code class="mono">ransomware.live</code> India victim feeds.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title">2. Unconfirmed Claims, Active Monitoring & Automatic False-Claim Removal</h2>
+        <p style="margin: 10px 0 0; font-size: 0.92rem; color: var(--text-secondary); line-height: 1.68;">
+          Ransomware extortion sites frequently name Indian organizations before a company or regulator speaks publicly—and occasionally post recycled, exaggerated, or fabricated claims. Our policy balances early public awareness with strict factual integrity:
+        </p>
+        <ul class="clean-list">
+          <li><strong>Visible Disclaimer:</strong> Every uncorroborated claim is clearly labeled <span class="pill pill-unconfirmed">⚠ Not Yet Confirmed</span> with an inline disclaimer banner explaining that neither the organization nor a regulator has confirmed it.</li>
+          <li><strong>Separate Headline Metrics:</strong> Unconfirmed claims are <strong>never</strong> added to confirmed incident counts, confirmed exposed record totals, or confirmed ₹ financial loss KPIs.</li>
+          <li><strong>Active Status Monitoring:</strong> Every scheduled pipeline run re-checks every <code class="mono">Unconfirmed — Claimed</code> entry against NSE/BSE filings, official advisories, and trusted news feeds:
+            <ul class="clean-list" style="margin-top: 6px;">
+              <li><strong>Promoted to Confirmed:</strong> If an official filing, company confirmation, or ≥2 independent Tier-1 newsrooms corroborate the breach, the entry automatically promotes to <code class="mono">Confirmed</code> and appends the new sources and timeline entry.</li>
+              <li><strong>Removed If False / Refuted:</strong> If the organization, a government ministry, or credible newsrooms formally refute the claim as false/hoax (e.g., the July 2026 alleged DRDO breach denied by the Ministry of Defence), the pipeline <strong>automatically removes it</strong> from active listings and archives its ID/aliases in <code class="mono">data/dismissed.json</code> so collectors never re-add it.</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title">3. Open Data, Schema & Feeds</h2>
+        <p class="panel-sub" style="margin-top: 6px;">
+          Every record in our dataset (currently <strong class="mono">{stats.totalTracked}</strong> active records starting <span class="mono">{dataset.metadata.coverage_start}</span>) is validated in CI and available for researchers, journalists, and defenders:
+        </p>
+        <div class="chips-inline" style="margin-top: 12px;">
+          <a class="btn" href={href('/api/breaches.json')}>Open JSON Dataset</a>
+          <a class="btn" href={href('/api/stats.json')}>Aggregated Stats JSON</a>
+          <a class="btn" href={href('/api/breaches.csv')}>CSV Export</a>
+          <a class="btn" href={href('/rss.xml')}>RSS 2.0 Feed</a>
+        </div>
+      </div>
+
+      <div class="panel" id="corrections">
+        <h2 class="panel-title">4. Legal Hygiene, Privacy & Right of Reply</h2>
+        <ul class="clean-list">
+          <li><strong>No Stolen Data or Dark-Web Links:</strong> We never host, mirror, index, or link to leaked databases, personal data, credentials, or <code class="mono">.onion</code> extortion sites.</li>
+          <li><strong>Zero Tracking:</strong> This static website collects no personal data, sets no tracking cookies, and stores only your theme and checklist preferences locally in your browser.</li>
+          <li><strong>Corrections & Refutations:</strong> Organizations, CISOs, and security researchers can open a GitHub issue or pull request against <code class="mono">data/breaches.json</code> (or <code class="mono">data/dismissed.json</code> for formal denials) with a verifiable public URL.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,197 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Protect Yourself — India Public Defense Playbook | Where's My Data?"
+  description="Actionable cybersecurity response steps for Indian residents after a data breach: cybercrime.gov.in & 1930, UIDAI Aadhaar Lock, Sanchar Saathi TAFCOP/Chakshu, RBI zero-liability rules, and credit monitoring."
+  currentPath="/tips/"
+>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-copy">
+        <p class="eyebrow">India Public Defense Playbook</p>
+        <h1>What To Do If Your Data Was Exposed</h1>
+        <p class="hero-desc">
+          Practical, India-specific steps to lock down your Aadhaar, PAN, bank accounts, mobile number, and online logins—plus an interactive security hygiene checklist saved privately in your browser.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container stack">
+      <!-- Interactive By-Data-Type Action Playbook -->
+      <div class="panel">
+        <h2 class="panel-title">Action Guide by Exposed Data Type</h2>
+        <p class="panel-sub" style="margin-bottom: 14px;">Select what was exposed in an incident affecting you:</p>
+
+        <div class="tabs-bar" id="tips-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-tip-tab="aadhaar" role="tab" aria-selected="true">Aadhaar & PAN</button>
+          <button type="button" class="tab-btn" data-tip-tab="bank" role="tab" aria-selected="false">Bank, UPI & Cards</button>
+          <button type="button" class="tab-btn" data-tip-tab="phone" role="tab" aria-selected="false">Phone & Email</button>
+          <button type="button" class="tab-btn" data-tip-tab="passwords" role="tab" aria-selected="false">Passwords & Logins</button>
+          <button type="button" class="tab-btn" data-tip-tab="health" role="tab" aria-selected="false">Health & HR Payroll</button>
+        </div>
+
+        <div class="tip-panel" data-tip-panel="aadhaar">
+          <h3 style="margin: 12px 0 8px;">If Your Aadhaar or PAN Was Exposed</h3>
+          <ul class="clean-list">
+            <li><strong>Lock Aadhaar Biometrics Immediately:</strong> Log in to <a href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener noreferrer">myaadhaar.uidai.gov.in</a> or the mAadhaar app and enable <em>Biometric Lock</em> (and optionally <em>Aadhaar Lock</em>). Unlock temporarily only when needed.</li>
+            <li><strong>Use Virtual ID (VID) & Masked Aadhaar:</strong> Never share plain Aadhaar photocopies with hotels, employers, or private vendors—share a 16-digit VID or Masked Aadhaar instead.</li>
+            <li><strong>Check Your Credit Bureau Reports:</strong> Exposed PAN + Aadhaar scans are frequently abused for fraudulent instant loans. Pull your free annual report from CIBIL, Experian, Equifax, or CRIF High Mark and dispute unfamiliar loans immediately.</li>
+            <li><strong>Audit SIM Cards in Your Name:</strong> Visit <a href="https://tafcop.sancharsaathi.gov.in/" target="_blank" rel="noopener noreferrer">Sanchar Saathi (TAFCOP)</a> to check every mobile connection registered under your identity and report unauthorized numbers.</li>
+          </ul>
+        </div>
+
+        <div class="tip-panel hidden" data-tip-panel="bank">
+          <h3 style="margin: 12px 0 8px;">If Bank, Card, or UPI Details Were Exposed</h3>
+          <ul class="clean-list">
+            <li><strong>Dial 1930 Within the Golden Hour:</strong> If money is debited without authorization, call the National Cyber Crime Helpline <strong>1930</strong> or file immediately at <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a> to freeze funds across mule accounts.</li>
+            <li><strong>Notify Your Bank Within 3 Working Days:</strong> Under RBI's Customer Protection (Limiting Liability) rules, prompt reporting of unauthorized electronic banking transactions entitles you to zero-liability protection.</li>
+            <li><strong>Lower Card & UPI Limits:</strong> Disable international usage and contactless tap-to-pay when unused, and set conservative daily ATM/POS/online caps in your bank's mobile app.</li>
+            <li><strong>Replace Compromised Cards:</strong> Request an immediate card block & reissue if card numbers, expiry dates, or CVVs were exposed.</li>
+          </ul>
+        </div>
+
+        <div class="tip-panel hidden" data-tip-panel="phone">
+          <h3 style="margin: 12px 0 8px;">If Your Phone Number or Email Was Exposed</h3>
+          <ul class="clean-list">
+            <li><strong>Expect Targeted Indian Scam Calls:</strong> Scammers combine leaked names, loan amounts, or employer names to run fake "digital arrest", KYC expiry, TRAI disconnection, or courier scams. Hang up immediately.</li>
+            <li><strong>Report Scam Calls & SMS via Chakshu:</strong> Log fraudulent calls, SMS, or WhatsApp messages on <a href="https://sancharsaathi.gov.in/sfc/" target="_blank" rel="noopener noreferrer">Sanchar Saathi Chakshu</a>.</li>
+            <li><strong>Enable SIM-Swap Protection:</strong> Contact your telecom operator (Jio, Airtel, Vi, BSNL) to confirm SIM-swap alerts are enabled and never share port-out (UPC) codes.</li>
+          </ul>
+        </div>
+
+        <div class="tip-panel hidden" data-tip-panel="passwords">
+          <h3 style="margin: 12px 0 8px;">If Passwords or Account Credentials Were Exposed</h3>
+          <ul class="clean-list">
+            <li><strong>Change Passwords Immediately:</strong> Rotate the exposed password and any other website where you reused the same or a similar password.</li>
+            <li><strong>Switch to App/Passkey MFA:</strong> Prefer passkeys or authenticator apps (Google Authenticator, Ente Auth, Bitwarden) over SMS OTPs wherever supported.</li>
+            <li><strong>Revoke Active Sessions:</strong> Sign out all active devices in your Google, Apple, banking, and corporate SSO security settings.</li>
+          </ul>
+        </div>
+
+        <div class="tip-panel hidden" data-tip-panel="health">
+          <h3 style="margin: 12px 0 8px;">If Health, ABHA, or HR/Payroll Files Were Exposed</h3>
+          <ul class="clean-list">
+            <li><strong>Watch for Hyper-Targeted HR/Tax Phishing:</strong> Attackers holding payslips, PF numbers, or employee IDs often send realistic WhatsApp/email messages claiming "bonus approval", "EPFO KYC update", or "ITR refund error".</li>
+            <li><strong>Verify Medical/Insurance Claims:</strong> Monitor health insurance claim statements for unfamiliar hospital bills or cashless pre-authorizations.</li>
+            <li><strong>Exercise DPDP Data Principal Rights:</strong> Request confirmation from the affected organization on what personal data was impacted and what remediation steps were taken.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Essential India Security Toolkit -->
+      <div>
+        <h2 class="panel-title" style="margin-bottom: 12px;">Essential India Security Toolkit</h2>
+        <div class="two-col">
+          <div class="panel">
+            <span class="pill pill-danger">Emergency Financial Fraud</span>
+            <h3 style="margin: 10px 0 4px;">National Cyber Crime Portal & Helpline 1930</h3>
+            <p class="panel-sub">Report unauthorized bank/UPI/fintech debits immediately so I4C can place rapid liens on destination mule accounts.</p>
+            <a class="detail-link" href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px;">cybercrime.gov.in ↗</a>
+          </div>
+
+          <div class="panel">
+            <span class="pill pill-warning">Identity Protection</span>
+            <h3 style="margin: 10px 0 4px;">UIDAI myAadhaar Biometric & Aadhaar Lock</h3>
+            <p class="panel-sub">Keep biometrics locked by default to block AePS (Aadhaar Enabled Payment System) fraud and unauthorized eKYC.</p>
+            <a class="detail-link" href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px;">myaadhaar.uidai.gov.in ↗</a>
+          </div>
+
+          <div class="panel">
+            <span class="pill pill-info">Telecom & SIM Fraud</span>
+            <h3 style="margin: 10px 0 4px;">Sanchar Saathi (TAFCOP & Chakshu)</h3>
+            <p class="panel-sub">Audit all mobile numbers issued in your name, block stolen phones (CEIR), and report suspected phishing/scam communications.</p>
+            <a class="detail-link" href="https://sancharsaathi.gov.in/" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px;">sancharsaathi.gov.in ↗</a>
+          </div>
+
+          <div class="panel">
+            <span class="pill pill-confirmed">Banking Rights</span>
+            <h3 style="margin: 10px 0 4px;">RBI Zero-Liability & CMS Ombudsman</h3>
+            <p class="panel-sub">Report unauthorized transactions to your bank within 3 working days; escalate unresolved disputes to RBI's Complaint Management System.</p>
+            <a class="detail-link" href="https://cms.rbi.org.in/" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px;">cms.rbi.org.in ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Persistent Personal Hygiene Checklist -->
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Personal Security Checklist</h2>
+            <p class="panel-sub">Progress is saved strictly in your own browser (<code class="mono">localStorage</code>) — nothing is sent to any server.</p>
+          </div>
+          <span id="checklist-progress" class="pill pill-accent mono">0 / 7 completed</span>
+        </div>
+
+        <div class="stack" id="hygiene-checklist" style="gap: 8px;">
+          {[
+            { id: 'uidai-lock', label: 'Lock Aadhaar biometrics on myAadhaar / mAadhaar app' },
+            { id: 'tafcop-check', label: 'Audit mobile connections registered in my name on Sanchar Saathi (TAFCOP)' },
+            { id: 'bank-limits', label: 'Set daily transaction limits on debit/credit cards and disable unused international usage' },
+            { id: 'password-mgr', label: 'Use unique passwords via a password manager for banking, email, and government portals' },
+            { id: 'mfa-app', label: 'Enable app-based MFA or Passkeys on primary email and financial logins' },
+            { id: 'cibil-check', label: 'Review CIBIL / Experian credit report for unrecognized loan inquiries' },
+            { id: 'save-1930', label: 'Save 1930 (National Cyber Crime Helpline) and bank fraud hotlines in contacts' },
+          ].map((item) => (
+            <label
+              style="display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); cursor: pointer;"
+            >
+              <input type="checkbox" data-check-id={item.id} style="width: 17px; height: 17px; accent-color: var(--accent);" />
+              <span style="font-size: 0.9rem; color: var(--text-primary);">{item.label}</span>
+            </label>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      // Action tabs
+      const tipTabs = Array.from(document.querySelectorAll('[data-tip-tab]'));
+      const tipPanels = Array.from(document.querySelectorAll('[data-tip-panel]'));
+      tipTabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.tipTab;
+          tipTabs.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          tipPanels.forEach((p) => p.classList.toggle('hidden', p.dataset.tipPanel !== target));
+        });
+      });
+
+      // Persistent checklist
+      const STORAGE_KEY = 'wmd-hygiene-checklist-v1';
+      const boxes = Array.from(document.querySelectorAll('[data-check-id]'));
+      const progress = document.getElementById('checklist-progress');
+      let saved = {};
+      try {
+        saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      } catch {}
+
+      const sync = () => {
+        let done = 0;
+        boxes.forEach((box) => {
+          if (box.checked) done++;
+        });
+        if (progress) progress.textContent = `${done} / ${boxes.length} completed`;
+      };
+
+      boxes.forEach((box) => {
+        const id = box.dataset.checkId;
+        box.checked = Boolean(saved[id]);
+        box.addEventListener('change', () => {
+          saved[id] = box.checked;
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+          sync();
+        });
+      });
+      sync();
+    })();
+  </script>
+</Layout>

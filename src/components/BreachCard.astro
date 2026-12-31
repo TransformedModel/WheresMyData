@@ -1,0 +1,178 @@
+---
+import type { BreachRecord } from '../../pipeline/types';
+import { formatDateShort, formatInrCrore, idExposureBadge } from '../lib/format';
+
+interface Props {
+  breach: BreachRecord;
+}
+
+const { breach } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const detailHref = `${base}/breaches/${breach.id}/`;
+const isUnconfirmed = breach.verification_status === 'Unconfirmed — Claimed';
+const idBadge = idExposureBadge(breach.sensitive_ids_exposed.aadhaar, breach.sensitive_ids_exposed.pan);
+const hasExchangeFiling =
+  breach.regulator_action.sebi_lodr_disclosed === 'Reg 30' ||
+  breach.regulator_action.sebi_lodr_disclosed === 'Reg 27(2)(ba)';
+const hasAadhaarOrPan =
+  breach.sensitive_ids_exposed.aadhaar === 'yes' ||
+  breach.sensitive_ids_exposed.pan === 'yes';
+
+const latestTimelineDate =
+  !isUnconfirmed && breach.timeline.length > 0
+    ? breach.timeline
+        .map((t) => t.date)
+        .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
+        .sort()
+        .at(-1) || breach.reported_date
+    : breach.reported_date;
+const latestUpdateDate =
+  latestTimelineDate > breach.reported_date ? latestTimelineDate : breach.reported_date;
+const hasRecentUpdate = !isUnconfirmed && latestUpdateDate > breach.reported_date;
+
+const searchBlob = [
+  breach.organization,
+  ...(breach.aliases || []),
+  breach.listed_ticker || '',
+  breach.vendor_involved || '',
+  breach.sector,
+  breach.state_ut,
+  breach.breach_vector,
+  breach.threat_actor || '',
+  ...breach.data_categories,
+  ...breach.data_fields_exposed,
+  breach.summary,
+]
+  .join(' ')
+  .toLowerCase();
+---
+
+<article
+  class="breach-card"
+  data-breach-card
+  data-id={breach.id}
+  data-org={breach.organization.toLowerCase()}
+  data-month={breach.reported_date.slice(0, 7)}
+  data-date={breach.reported_date}
+  data-latest-update={latestUpdateDate}
+  data-status={breach.verification_status}
+  data-sector={breach.sector}
+  data-state={breach.state_ut}
+  data-vector={breach.breach_vector}
+  data-categories={breach.data_categories.join('|')}
+  data-aadhaar-pan={hasAadhaarOrPan ? '1' : '0'}
+  data-sebi={hasExchangeFiling ? '1' : '0'}
+  data-ransomware={breach.breach_vector === 'Ransomware / Extortion' ? '1' : '0'}
+  data-vendor={breach.vendor_involved ? '1' : '0'}
+  data-finloss={breach.financial_loss_inr ? String(breach.financial_loss_inr) : '0'}
+  data-disruption={breach.service_disruption ? '1' : '0'}
+  data-records={breach.records_affected.count ?? 0}
+  data-search={searchBlob}
+>
+  <div class="breach-card-top">
+    <div class="breach-org-block">
+      <div class="breach-title-row">
+        <h3 class="breach-org">
+          <a href={detailHref}>{breach.organization}</a>
+        </h3>
+        {isUnconfirmed ? (
+          <span class="pill pill-unconfirmed" title="Unconfirmed threat-actor claim under active status monitoring">
+            ⚠ Not Yet Confirmed
+          </span>
+        ) : (
+          <span class="pill pill-confirmed">✓ Confirmed</span>
+        )}
+        <span class="pill">{breach.sector}</span>
+        {hasExchangeFiling && (
+          <span class="pill pill-info">SEBI {breach.regulator_action.sebi_lodr_disclosed}</span>
+        )}
+        {hasRecentUpdate && (
+          <span class="pill pill-accent">Updated {formatDateShort(latestUpdateDate)}</span>
+        )}
+        {breach.financial_loss_inr && breach.financial_loss_inr > 0 && (
+          <span class="pill pill-danger">{formatInrCrore(breach.financial_loss_inr)} Theft</span>
+        )}
+      </div>
+
+      <div class="breach-submeta mono">
+        <span>{breach.state_ut}</span>
+        <span>· {breach.breach_vector}</span>
+        {breach.listed_ticker && <span>· {breach.listed_ticker}</span>}
+        {breach.vendor_involved && <span>· Via 3rd-party: {breach.vendor_involved}</span>}
+        {breach.threat_actor && <span>· Actor: {breach.threat_actor}</span>}
+      </div>
+    </div>
+  </div>
+
+  {isUnconfirmed && breach.claim_monitoring && (
+    <div class="unconfirmed-banner" role="note">
+      <span class="unconfirmed-icon" aria-hidden="true">[!]</span>
+      <div>
+        <strong>Not yet confirmed:</strong> {breach.claim_monitoring.disclaimer}{' '}
+        <span class="mono" style="color: var(--text-muted); font-size: 0.75rem;">
+          (Last checked: {formatDateShort(breach.claim_monitoring.last_checked)})
+        </span>
+      </div>
+    </div>
+  )}
+
+  <div class="breach-summary-box">
+    {breach.summary}
+  </div>
+
+  <div class="meta-strip">
+    <div>
+      <span class="meta-cell-label">Reported</span>
+      <span class="meta-cell-val mono">{formatDateShort(breach.reported_date)}</span>
+    </div>
+    <div>
+      <span class="meta-cell-label">Breach Window</span>
+      <span class="meta-cell-val mono">{breach.breach_date.display}</span>
+    </div>
+    <div>
+      <span class="meta-cell-label">Scale / Impact</span>
+      <span class="meta-cell-val mono">
+        {breach.financial_loss_inr
+          ? `${formatInrCrore(breach.financial_loss_inr)} · ${breach.records_affected.display}`
+          : breach.records_affected.display}
+      </span>
+    </div>
+    <div>
+      <span class="meta-cell-label">Aadhaar / PAN</span>
+      <span class="meta-cell-val">
+        <span
+          class:list={[
+            'pill',
+            idBadge.tone === 'danger' && 'pill-danger',
+            idBadge.tone === 'safe' && 'pill-confirmed',
+          ]}
+        >
+          {idBadge.label}
+        </span>
+      </span>
+    </div>
+  </div>
+
+  <div class="card-footer-row">
+    <div class="chips-inline">
+      {breach.data_categories.map((cat) => (
+        <span class="pill">{cat}</span>
+      ))}
+    </div>
+
+    <div class="chips-inline">
+      {breach.sources.slice(0, 2).map((src) => (
+        <a
+          class:list={['source-pill', `tier-${src.tier}`]}
+          href={src.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          title={src.title}
+        >
+          {src.publisher} ↗
+        </a>
+      ))}
+      <a class="detail-link" href={detailHref}>View full report →</a>
+    </div>
+  </div>
+</article>

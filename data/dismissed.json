@@ -1,0 +1,19 @@
+{
+  "description": "Audit log of unconfirmed breach claims that were formally refuted or determined false and automatically removed from active listings so collectors do not re-add them.",
+  "dismissed": [
+    {
+      "id": "drdo-alleged-breach-2026-07",
+      "organization": "DRDO (Defence Research and Development Organisation)",
+      "aliases": ["DRDO", "Defence Research and Development Organisation"],
+      "claim_date": "2026-07-29",
+      "removed_date": "2026-07-30",
+      "reason": "Formally refuted by India's Ministry of Defence as unverified/false reporting; removed from active incident listings under our false-claim retraction policy.",
+      "refutation_source": {
+        "publisher": "The Observatory / Ministry of Defence Refutation Record",
+        "title": "India DRDO alleged breach formally denied by Ministry of Defence (Jul 2026)",
+        "url": "https://www.16sectors.org/lists/country/india/2026",
+        "published_date": "2026-07-29"
+      }
+    }
+  ]
+}

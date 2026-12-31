@@ -1,0 +1,3697 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2026-12-31",
+    "last_pipeline_run": "2026-12-31T12:20:00Z",
+    "coverage_start": "2026-01-01",
+    "notes": "Publicly documented Indian cybersecurity breaches and actively monitored unconfirmed claims from 1 January 2026 onward. Confirmed KPIs exclude unconfirmed claims."
+  },
+  "breaches": [
+    {
+      "id": "zoho-corporation-customer-records-2026-12",
+      "organization": "Zoho Corporation",
+      "aliases": [
+        "Zoho",
+        "Zoho Corp",
+        "Zoho Corporation Pvt. Ltd."
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "IT, Telecom & Media",
+      "state_ut": "Tamil Nadu",
+      "breach_date": {
+        "start": "2026-12-30",
+        "end": "2026-12-30",
+        "display": "Dec 2026 (Disclosed 30 Dec)",
+        "precision": "month"
+      },
+      "discovered_date": "2026-12-30",
+      "reported_date": "2026-12-30",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Contact Info",
+        "Corporate / IP",
+        "Financial / Banking"
+      ],
+      "data_fields_exposed": [
+        "Customer names, job titles, email addresses, phone numbers, company names and addresses",
+        "Zoho subscription, renewal, invoice, payment, and contract details",
+        "Records of customer interactions with Zoho sales and support teams"
+      ],
+      "data_confirmed_unaffected": [
+        "Customer-owned business data stored inside Zoho applications (CRM, Mail, Books, etc.)",
+        "Zoho login credentials, password hashes, and authentication tokens",
+        "Payment card numbers and bank account numbers"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "no"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Undisclosed customer records",
+        "unit": "customers",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Phishing / Credential Compromise",
+      "threat_actor": null,
+      "summary": "Chennai-headquartered SaaS company Zoho Corporation published a security notice on 30 December 2026 confirming that two US-based customer-facing employees fell victim to a social engineering attack, allowing an attacker to copy customer interaction and billing metadata (contacts, invoices, renewals, contracts, and support notes). Zoho confirmed customer passwords, auth tokens, bank/card numbers, and data stored inside Zoho apps were not exposed.",
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "label": "Official Security Notice Published",
+          "detail": "Zoho disclosed social-engineering compromise of two employee accounts used to copy customer interaction and billing records."
+        },
+        {
+          "date": "2026-12-31",
+          "label": "Direct Customer Notifications & Update",
+          "detail": "Zoho updated its notice, notified US law enforcement, and began directly emailing affected customers to warn of invoice-impersonation scams."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "US Law Enforcement"
+        ],
+        "status": "Contained & Disclosed",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Compromised employee accounts secured; authorities notified where required."
+      },
+      "recommended_actions": [
+        "Alert your finance and IT procurement teams to verify any Zoho invoice or bank-account change request through official channels before paying.",
+        "Ignore unsolicited calls or emails referencing real Zoho invoice numbers or renewal dates asking for payment via alternate accounts or crypto."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "primary_org",
+          "publisher": "Zoho Official Blog",
+          "title": "Security incident involving some customers' information: application data and logins unaffected",
+          "url": "https://www.zoho.com/blog/general/security-notice.html",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Hindu",
+          "title": "Zoho reports data breach, says customer passwords not exposed",
+          "url": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Indian Express",
+          "title": "Zoho says hackers accessed customer contact details and billing records",
+          "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/",
+          "published_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "info-edge-jeevansathi-zwayam-2026-12",
+      "organization": "Info Edge (Jeevansathi & Zwayam)",
+      "aliases": [
+        "Info Edge (India) Limited",
+        "Jeevansathi",
+        "Zwayam Digital"
+      ],
+      "listed_ticker": "NSE: NAUKRI",
+      "vendor_involved": null,
+      "org_type": "Listed Company",
+      "sector": "IT, Telecom & Media",
+      "state_ut": "Uttar Pradesh",
+      "breach_date": {
+        "start": "2026-12-28",
+        "end": "2026-12-28",
+        "display": "28 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-28",
+      "reported_date": "2026-12-28",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Under Investigation",
+        "Contact Info"
+      ],
+      "data_fields_exposed": [
+        "Unauthorized access to certain systems and information on matrimonial platform Jeevansathi and wholly owned recruitment subsidiary Zwayam Digital",
+        "Exact user count and personal data categories currently under forensic assessment"
+      ],
+      "data_confirmed_unaffected": [
+        "Flagship platform Naukri.com and other Info Edge businesses remained unaffected",
+        "No payment, bank account, or credit card details exposed (affected platforms do not store such data)",
+        "User services remained fully operational with no material financial impact"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under assessment (2 platforms)",
+        "unit": "users",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Info Edge (India) Limited disclosed in a 28 December 2026 stock exchange filing that hackers gained unauthorized access to certain systems and information across its matrimonial platform Jeevansathi and recruitment subsidiary Zwayam Digital. Info Edge initiated vulnerability remediation and CERT-In intimation while confirming Naukri.com and payment data were unaffected.",
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "label": "SEBI Reg 30 Exchange Filing",
+          "detail": "Info Edge disclosed unauthorized access at Jeevansathi and Zwayam Digital and began CERT-In intimation."
+        },
+        {
+          "date": "2026-12-29",
+          "label": "Public Clarification",
+          "detail": "Company reiterated both platforms stay operational and neither stores bank account or credit card details."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "CERT-In"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": "BSE Scrip 532777 (28 Dec 2026)",
+        "notes": "Requisite intimations to CERT-In initiated while scope assessment continues."
+      },
+      "recommended_actions": [
+        "Jeevansathi and Zwayam users should rotate reused passwords and stay alert for matrimonial or recruitment phishing messages.",
+        "Do not share OTPs or transfer money to contacts claiming urgency on matrimonial or job-interview portals."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "Jeevansathi, Zwayam face cybersecurity incidents; Info Edge says user services unaffected",
+          "url": "https://www.hindustantimes.com/india-news/jeevansathi-zwayam-face-cybersecurity-incidents-info-edge-says-user-services-unaffected-101798545888879.html",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Info Edge confirms Jeevansathi hit by cybersecurity incident in BSE exchange filing",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/info-edge-confirms-jeevansathi-hit-by-cybersecurity-incident-in-bse-exchange-filing-company-says-incidents-involved-unauthorised-access-to-certain-systems-and-information-pertaining-to-/articleshow/137133753.cms",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "bandhan-bank-cyber-incident-2026-12",
+      "organization": "Bandhan Bank",
+      "aliases": [
+        "Bandhan Bank Limited"
+      ],
+      "listed_ticker": "NSE: BANDHANBNK",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "West Bengal",
+      "breach_date": {
+        "start": "2026-12-28",
+        "end": "2026-12-28",
+        "display": "28 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-28",
+      "reported_date": "2026-12-28",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Under forensic investigation — no customer data exposure confirmed in initial Reg 30 filing"
+      ],
+      "data_confirmed_unaffected": [
+        "Core banking operations and business continuity",
+        "Digital banking and payment services remained operational"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Bandhan Bank disclosed a detected cybersecurity incident to Indian stock exchanges on 28 December 2026 under SEBI LODR Regulation 30. The lender stated that immediate containment steps were taken, a detailed forensic assessment is underway, and preliminary findings indicate no disruption to banking, digital banking, or payment services.",
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "label": "Detected & Contained",
+          "detail": "Bandhan Bank identified a cybersecurity incident and initiated containment and forensic assessment."
+        },
+        {
+          "date": "2026-12-28",
+          "label": "SEBI Reg 30 Filing",
+          "detail": "Formal corporate disclosure filed with stock exchanges stating banking operations remain uninterrupted."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Part of the late-December 2026 wave of Indian bank cybersecurity disclosures that prompted RBI alerts."
+      },
+      "recommended_actions": [
+        "Monitor Bandhan Bank account SMS and email transaction alerts closely and report any unauthorized debit within 3 working days under RBI zero-liability rules.",
+        "Ignore unsolicited calls or WhatsApp messages claiming to be from Bandhan Bank asking to verify KYC or share OTPs."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Kotak Neo / Exchange Filing Coverage",
+          "title": "Bandhan Bank Detects Cyber Security Incident on 28 December, Says Banking Services Remain Unaffected",
+          "url": "https://www.kotakneo.com/news/stocks/bandhan-bank-detects-cyber-security-incident-on-28-december-says-banking-services-remain-unaffected/",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "RBI issues urgent call to banks after Bank of India, Axis Bank, Bandhan Bank and others announce cyber incidents",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-rbi-issues-urgent-call-to-banks-after-bank-of-india-axis-bank-bandhan-bank-saraswat-bank-bank-of-maharashtra-announced-cyber-incidents-here-are-two-simple-things-that-every-bank-user-needs-to-do-to-protect-their-account/articleshow/137190760.cms",
+          "published_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "axis-bank-cyber-incident-2026-12",
+      "organization": "Axis Bank",
+      "aliases": [
+        "Axis Bank Limited"
+      ],
+      "listed_ticker": "NSE: AXISBANK",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-12-27",
+        "end": "2026-12-27",
+        "display": "27 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-27",
+      "reported_date": "2026-12-27",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Scope under preliminary forensic review; no confirmed customer account compromise disclosed"
+      ],
+      "data_confirmed_unaffected": [
+        "Core banking operations and customer banking services remained operational"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Axis Bank disclosed a cybersecurity incident in a regulatory exchange filing on 27 December 2026. The private-sector lender reported that its preliminary assessment showed no impact on banking operations or customer services while forensic investigations continued.",
+      "timeline": [
+        {
+          "date": "2026-12-27",
+          "label": "SEBI Reg 30 Disclosure",
+          "detail": "Axis Bank filed an intimation with NSE and BSE disclosing a cybersecurity incident with services unaffected."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Disclosed amid heightened RBI and Finance Ministry scrutiny of December 2026 financial-sector cyberattacks."
+      },
+      "recommended_actions": [
+        "Enable instant SMS/email alerts and set conservative daily UPI and card transaction limits in the Axis Mobile app.",
+        "Never share OTPs, MPINs, or card CVVs with callers referencing recent banking security news."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Economic Times Legal",
+          "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected",
+          "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/axis-bank-detects-cybersecurity-incident-says-banking-services-remain-unaffected/137095585",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Gadgets Now / Times of India",
+          "title": "Axis Bank Cyber Attack: Are Your Account and Customer Data Safe?",
+          "url": "https://gadgetsnow.indiatimes.com/tech-news/axis-bank-cyber-incident-are-your-account-and-customer-data-safe/articleshow/137095152.cms",
+          "published_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "karur-vysya-bank-dlite-2026-12",
+      "organization": "Karur Vysya Bank",
+      "aliases": [
+        "KVB",
+        "KVB DLite"
+      ],
+      "listed_ticker": "NSE: KARURVYSYA",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Tamil Nadu",
+      "breach_date": {
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "display": "26 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-26",
+      "reported_date": "2026-12-26",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Service Disruption Only"
+      ],
+      "data_fields_exposed": [
+        "Suspicious activity targeting KVB DLite mobile banking application originating from flagged IP addresses"
+      ],
+      "data_confirmed_unaffected": [
+        "Flagged IPs blocked immediately; mobile banking restored normally with no ongoing suspicious activity observed"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": 0,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "0 confirmed (precautionary halt)",
+        "unit": "accounts",
+        "is_estimate": false
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Karur Vysya Bank detected suspicious activity from flagged IP addresses targeting its KVB DLite mobile banking application on 26 December 2026. The bank blocked the IPs, temporarily suspended mobile banking as a precaution, and subsequently restored normal operations.",
+      "timeline": [
+        {
+          "date": "2026-12-26",
+          "label": "Suspicious IPs Blocked & App Paused",
+          "detail": "KVB blocked suspicious IPs targeting KVB DLite and paused mobile services briefly before restoring."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI"
+        ],
+        "status": "Contained & Disclosed",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Part of the late-December 2026 wave of 9+ Indian bank cyber incidents."
+      },
+      "recommended_actions": [
+        "Keep KVB DLite updated from official app stores and monitor transaction SMS alerts."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "9 Indian banks report cyber incidents in December: Full list and what happened",
+          "url": "https://www.hindustantimes.com/india-news/10-indian-banks-report-cyber-incidents-in-december-full-list-what-happened-and-should-you-worry-101798526130880.html",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "bescom-lockbit-ransomware-2026-12",
+      "organization": "BESCOM (Bangalore Electricity Supply Company)",
+      "aliases": [
+        "BESCOM",
+        "Bangalore Electricity Supply Company Limited"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "PSU / Government",
+      "sector": "Energy & Critical Infra",
+      "state_ut": "Karnataka",
+      "breach_date": {
+        "start": "2026-12-25",
+        "end": "2026-12-26",
+        "display": "Dec 2026",
+        "precision": "month"
+      },
+      "discovered_date": "2026-12-25",
+      "reported_date": "2026-12-26",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Service Disruption Only",
+        "Government / Citizen Records"
+      ],
+      "data_fields_exposed": [
+        "Rooftop solar application portal and web server affected; extent of consumer record exposure under police & CERT-In probe"
+      ],
+      "data_confirmed_unaffected": [
+        "Physical power distribution grid operations"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Undisclosed (portal & solar app)",
+        "unit": "systems",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "LockBit 3.0",
+      "summary": "Bangalore Electricity Supply Company (BESCOM) suffered a LockBit 3.0 ransomware attack impacting its rooftop solar application and public website. An FIR was registered via the National Cyber Crime Reporting Portal and CERT-In was formally notified to assist with incident response and server restoration.",
+      "timeline": [
+        {
+          "date": "2026-12-25",
+          "label": "Ransomware Detected",
+          "detail": "LockBit 3.0 ransomware hit BESCOM servers hosting its rooftop solar application and website."
+        },
+        {
+          "date": "2026-12-26",
+          "label": "FIR Filed & CERT-In Notified",
+          "detail": "Complaint logged on National Cyber Crime Reporting Portal, FIR filed, and CERT-In alerted; restoration initiated."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "CERT-In",
+          "Bengaluru Cyber Crime Police",
+          "National Cyber Crime Reporting Portal"
+        ],
+        "status": "Police / CBI Investigation",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "FIR registered over LockBit 3.0 server encryption; services restored following containment."
+      },
+      "recommended_actions": [
+        "BESCOM rooftop solar applicants should beware of fake electricity disconnection or subsidy SMS/WhatsApp phishing links.",
+        "Pay electricity bills only via official BESCOM / BBPS apps and never click shortened payment URLs."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Mathrubhumi English",
+          "title": "FIR filed over LockBit ransomware attack on BESCOM server",
+          "url": "https://english.mathrubhumi.com/technology/bescom-server-hit-by-lockbit-ransomware-attack-fir-filed-pti4sy8fep1",
+          "published_date": "2026-12-26"
+        },
+        {
+          "tier": "news",
+          "publisher": "ET Entrepreneur",
+          "title": "Cyberattacks expose growing vulnerabilities for India",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/cyberattacks-expose-growing-vulnerabilities-for-india/137102878",
+          "published_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "saraswat-cooperative-bank-outage-2026-12",
+      "organization": "Saraswat Co-operative Bank",
+      "aliases": [
+        "Saraswat Bank"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "display": "26 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-26",
+      "reported_date": "2026-12-26",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Service Disruption Only"
+      ],
+      "data_fields_exposed": [
+        "No customer account or personal data exposure confirmed; precautionary digital channel suspension"
+      ],
+      "data_confirmed_unaffected": [
+        "Customer bank accounts and balances (per bank statement)"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": 0,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "0 confirmed (precautionary outage)",
+        "unit": "accounts",
+        "is_estimate": false
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Saraswat Co-operative Bank temporarily suspended its retail and corporate mobile banking, internet banking, and public website as a precautionary cybersecurity measure. The bank stated that no customer accounts were affected during the incident.",
+      "timeline": [
+        {
+          "date": "2026-12-26",
+          "label": "Precautionary Suspension",
+          "detail": "Retail and corporate digital banking channels and website temporarily taken offline as a precaution."
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Public Update",
+          "detail": "Bank confirmed customer accounts were unaffected as broader banking sector alerts were issued."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "RBI"
+        ],
+        "status": "Contained & Disclosed",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Cited alongside multiple December 2026 Indian banking incidents that prompted urgent RBI guidance."
+      },
+      "recommended_actions": [
+        "Verify recent account statements once digital channels resume and avoid third-party support numbers found on search engines.",
+        "Update your mobile banking MPIN if prompted through the official app only."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "ET Entrepreneur",
+          "title": "Cyberattacks expose growing vulnerabilities for India",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/cyberattacks-expose-growing-vulnerabilities-for-india/137102878",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Business Standard",
+          "title": "From banking to healthcare, Asia-Pacific faces rising cybersecurity threats",
+          "url": "https://www.business-standard.com/technology/tech-news/from-banking-to-healthcare-asia-pacific-faces-rising-cybersecurity-threats-126122800645_1.html",
+          "published_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "csb-bank-unauthorized-txns-2026-12",
+      "organization": "CSB Bank",
+      "aliases": [
+        "Catholic Syrian Bank",
+        "CSB Bank Limited"
+      ],
+      "listed_ticker": "NSE: CSBBANK",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Kerala",
+      "breach_date": {
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "display": "24 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-24",
+      "reported_date": "2026-12-24",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Financial / Banking"
+      ],
+      "data_fields_exposed": [
+        "Unauthorized transactions detected in certain customer accounts linked to a suspected cyber incident",
+        "Certain digital banking services temporarily suspended as a remedial precaution"
+      ],
+      "data_confirmed_unaffected": [
+        "Affected digital services restored; bank stated no material impact on financial position"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "yes",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Certain customer accounts",
+        "unit": "accounts",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "API / Payment Control Bypass",
+      "threat_actor": null,
+      "summary": "CSB Bank disclosed to stock exchanges on 24 December 2026 that it detected unauthorized transactions in certain customer accounts linked to a suspected cyber incident. The bank temporarily suspended affected digital banking channels, restored services after remedial steps, and took measures to protect impacted customers.",
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "label": "SEBI Reg 30 Filing & Service Restoration",
+          "detail": "CSB Bank reported unauthorized customer transactions, temporarily paused digital services, and initiated remediation."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Remedial measures applied to protect impacted customers."
+      },
+      "recommended_actions": [
+        "CSB Bank customers should inspect recent statements and report unauthorized debits within 3 working days under RBI rules."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "9 Indian banks report cyber incidents in December: CSB Bank disclosure",
+          "url": "https://www.hindustantimes.com/india-news/10-indian-banks-report-cyber-incidents-in-december-full-list-what-happened-and-should-you-worry-101798526130880.html",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kotak Neo",
+          "title": "Bank of India, CSB Bank, Punjab & Sind Bank and Bank of Maharashtra Cyber Attacks",
+          "url": "https://www.kotakneo.com/news/sectors/bank-of-india-csb-bank-punjab-sind-bank-and-bank-of-maharashtra-cyber-attacks-raise-concerns-over-digital-banking-security/",
+          "published_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "bank-of-india-ua-credentials-2026-12",
+      "organization": "Bank of India",
+      "aliases": [
+        "BoI"
+      ],
+      "listed_ticker": "NSE: BANKINDIA",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "display": "24 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-24",
+      "reported_date": "2026-12-24",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Credentials / Auth",
+        "Financial / Banking"
+      ],
+      "data_fields_exposed": [
+        "Suspected compromise of credentials of a few customers detected in the Universal Application (UA) transaction flow",
+        "Temporary precautionary suspension of fund transfer and beneficiary addition across retail internet, retail mobile, and corporate internet banking"
+      ],
+      "data_confirmed_unaffected": [
+        "Bank reported no material impact on domestic operations, financial performance, or business continuity"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "unknown",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Few customers (credentials suspected)",
+        "unit": "customers",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "Phishing / Credential Compromise",
+      "threat_actor": null,
+      "summary": "Bank of India filed a SEBI Reg 30 disclosure on 24 December 2026 reporting an attempted cyber incident in its Universal Application transaction flow involving suspected credential compromise of a few customers. As a precaution, the lender temporarily halted fund transfers and beneficiary additions across digital channels.",
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "label": "SEBI Reg 30 Filing & Precautionary Freeze",
+          "detail": "Bank of India disclosed suspected customer credential compromise in UA flow and paused fund transfers/beneficiary additions."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Services safeguarded and monitored amid RBI sector-wide alerts."
+      },
+      "recommended_actions": [
+        "Bank of India customers should update mobile/netbanking passwords and verify saved beneficiaries."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "9 Indian banks report cyber incidents in December: Bank of India disclosure",
+          "url": "https://www.hindustantimes.com/india-news/10-indian-banks-report-cyber-incidents-in-december-full-list-what-happened-and-should-you-worry-101798526130880.html",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kotak Neo",
+          "title": "Bank of India, CSB Bank, Punjab & Sind Bank and Bank of Maharashtra Cyber Attacks",
+          "url": "https://www.kotakneo.com/news/sectors/bank-of-india-csb-bank-punjab-sind-bank-and-bank-of-maharashtra-cyber-attacks-raise-concerns-over-digital-banking-security/",
+          "published_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "rajasthan-govt-websites-ransomware-shutdown-2026-12",
+      "organization": "Government of Rajasthan (100+ State Portals)",
+      "aliases": [
+        "Rajasthan State Data Centre",
+        "DoIT&C Rajasthan"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "PSU / Government",
+      "sector": "Government & Public",
+      "state_ut": "Rajasthan",
+      "breach_date": {
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "display": "24 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-24",
+      "reported_date": "2026-12-24",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Service Disruption Only"
+      ],
+      "data_fields_exposed": [
+        "Over 100 state government websites taken offline as a precautionary containment measure; officials reported no data loss"
+      ],
+      "data_confirmed_unaffected": [
+        "Citizen databases and hosted government data (per state cybersecurity officials)"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": 0,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "100+ portals offline (0 data lost)",
+        "unit": "portals",
+        "is_estimate": false
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": null,
+      "summary": "Rajasthan took more than 100 state government websites offline on 24 December 2026 after its cybersecurity team detected a suspected ransomware threat. Officials described the shutdown as a preventive containment step and stated no citizen data was lost or stolen.",
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "label": "Precautionary Shutdown",
+          "detail": "Over 100 Rajasthan government websites taken offline upon detecting a suspected ransomware threat."
+        },
+        {
+          "date": "2026-12-26",
+          "label": "Restoration Underway",
+          "detail": "State officials reported no data theft and began staged restoration of government portals."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "Rajasthan Cybersecurity Team"
+        ],
+        "status": "Contained & Disclosed",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Precautionary multi-portal isolation prevented ransomware spread."
+      },
+      "recommended_actions": [
+        "Access Rajasthan e-governance services only through official .rajasthan.gov.in URLs once restored.",
+        "Avoid lookalike portals or paid intermediaries offering urgent portal services during outages."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "ET Entrepreneur",
+          "title": "Cyberattacks expose growing vulnerabilities for India",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/cyberattacks-expose-growing-vulnerabilities-for-india/137102878",
+          "published_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "indian-bank-bot-disruption-2026-12",
+      "organization": "Indian Bank",
+      "aliases": [
+        "Indian Bank Public Sector Bank"
+      ],
+      "listed_ticker": "NSE: INDIANB",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Tamil Nadu",
+      "breach_date": {
+        "start": "2026-12-21",
+        "end": "2026-12-21",
+        "display": "Late Dec 2026",
+        "precision": "month"
+      },
+      "discovered_date": "2026-12-21",
+      "reported_date": "2026-12-24",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Service Disruption Only"
+      ],
+      "data_fields_exposed": [
+        "Temporary internet banking outage triggered by surge in malicious bot-generated traffic"
+      ],
+      "data_confirmed_unaffected": [
+        "Customer deposits and account records; internet banking restored the same day"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": 0,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "0 confirmed (same-day outage)",
+        "unit": "accounts",
+        "is_estimate": false
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "DDoS / Bot Attack",
+      "threat_actor": null,
+      "summary": "Indian Bank temporarily suspended its internet banking services after detecting an abnormal surge in malicious bot-generated traffic. Services were restored later the same day after defensive traffic filtering was applied.",
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "label": "Bot Surge & Suspension",
+          "detail": "Internet banking temporarily suspended to mitigate malicious automated bot traffic; restored the same day."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [
+          "RBI"
+        ],
+        "status": "Contained & Disclosed",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Part of the December 2026 wave of cyber incidents across at least 10 Indian banks."
+      },
+      "recommended_actions": [
+        "Use unique, strong internet banking passwords and ensure SMS/app-based 2FA is active.",
+        "Never log in via links received in SMS or email claiming your internet banking is blocked."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "ET Entrepreneur",
+          "title": "Cyberattacks expose growing vulnerabilities for India",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/cyberattacks-expose-growing-vulnerabilities-for-india/137102878",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "ETBFSI",
+          "title": "Cyber incidents at RBI-regulated entities double to 384 in 2026, losses jump to Rs 419 crore",
+          "url": "https://bfsi.economictimes.indiatimes.com/articles/cyber-incidents-at-rbi-regulated-entities-double-to-384-in-2026-losses-jump-to-rs-419-crore/137152003",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "punjab-sind-bank-cyber-attempt-2026-12",
+      "organization": "Punjab & Sind Bank",
+      "aliases": [
+        "PSB"
+      ],
+      "listed_ticker": "NSE: PSB",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Delhi NCR",
+      "breach_date": {
+        "start": "2026-12-22",
+        "end": "2026-12-22",
+        "display": "22 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-22",
+      "reported_date": "2026-12-22",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Detected attempted cybersecurity incident; detailed forensic assessment underway"
+      ],
+      "data_confirmed_unaffected": [
+        "No financial loss to the bank or customers identified in preliminary assessment",
+        "Operations and business continuity unaffected"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": 0,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "0 financial loss (attempt blocked)",
+        "unit": "accounts",
+        "is_estimate": false
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Public-sector lender Punjab & Sind Bank disclosed an attempted cybersecurity incident on 22 December 2026 under SEBI Reg 30, noting preliminary findings showed no financial loss to the bank or customers and no disruption to operations.",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "SEBI Reg 30 Filing",
+          "detail": "Disclosed attempted cybersecurity incident with zero identified financial loss."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Enable instant SMS alerts and avoid clicking suspicious banking links."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "9 Indian banks report cyber incidents in December: Punjab & Sind Bank",
+          "url": "https://www.hindustantimes.com/india-news/10-indian-banks-report-cyber-incidents-in-december-full-list-what-happened-and-should-you-worry-101798526130880.html",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "nazara-paper-boat-apps-2026-12",
+      "organization": "Nazara Technologies (Paper Boat Apps)",
+      "aliases": [
+        "Nazara Technologies",
+        "Paper Boat Apps",
+        "Kiddopia"
+      ],
+      "listed_ticker": "NSE: NAZARA",
+      "vendor_involved": null,
+      "org_type": "Listed Company",
+      "sector": "IT, Telecom & Media",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-12-18",
+        "end": "2026-12-20",
+        "display": "Dec 2026",
+        "precision": "month"
+      },
+      "discovered_date": "2026-12-20",
+      "reported_date": "2026-12-22",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Credentials / Auth",
+        "Corporate / IP"
+      ],
+      "data_fields_exposed": [
+        "Unauthorized access to subsidiary cloud systems via exposed credentials"
+      ],
+      "data_confirmed_unaffected": [
+        "Parent group core operations remained functional"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "unknown",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Undisclosed (subsidiary cloud)",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Phishing / Credential Compromise",
+      "threat_actor": null,
+      "summary": "Listed gaming and digital media company Nazara Technologies disclosed unauthorized access to cloud infrastructure at its subsidiary Paper Boat Apps (maker of Kiddopia), traced to exposed credentials.",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "Subsidiary Breach Disclosed",
+          "detail": "Nazara Technologies disclosed unauthorized access to Paper Boat Apps cloud systems caused by exposed credentials."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Disclosed by listed parent Nazara Technologies."
+      },
+      "recommended_actions": [
+        "If you hold a Kiddopia or Paper Boat Apps account, rotate reused passwords across other services.",
+        "Watch for phishing emails impersonating subscription renewal alerts."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "ET Entrepreneur",
+          "title": "Cyberattacks expose growing vulnerabilities for India",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/cyberattacks-expose-growing-vulnerabilities-for-india/137102878",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Observatory (16sectors)",
+          "title": "Cyberattacks on India in 2026 — Nazara Technologies / Paper Boat Apps",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "onmobile-global-subsidiary-2026-12",
+      "organization": "OnMobile Global",
+      "aliases": [
+        "OnMobile Global Limited"
+      ],
+      "listed_ticker": "NSE: ONMOBILE",
+      "vendor_involved": null,
+      "org_type": "Listed Company",
+      "sector": "IT, Telecom & Media",
+      "state_ut": "Karnataka",
+      "breach_date": {
+        "start": "2026-12-18",
+        "end": "2026-12-20",
+        "display": "Dec 2026",
+        "precision": "month"
+      },
+      "discovered_date": "2026-12-20",
+      "reported_date": "2026-12-22",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Under Investigation",
+        "Corporate / IP"
+      ],
+      "data_fields_exposed": [
+        "Subsidiary IT systems affected; detailed customer impact under assessment"
+      ],
+      "data_confirmed_unaffected": [
+        "No immediate material disruption to parent telecom operations reported"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Undisclosed (subsidiary)",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Bengaluru-headquartered telecom software and mobile gaming firm OnMobile Global reported a cybersecurity breach affecting one of its subsidiaries and initiated containment and forensic review.",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "Breach Disclosed",
+          "detail": "OnMobile Global reported a cybersecurity breach at a subsidiary."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Reported alongside listed tech disclosures in December 2026."
+      },
+      "recommended_actions": [
+        "Enterprise partners and vendors should monitor for suspicious emails or invoice changes originating from compromised subsidiary accounts."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "ET Entrepreneur",
+          "title": "Cyberattacks expose growing vulnerabilities for India",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/cyberattacks-expose-growing-vulnerabilities-for-india/137102878",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Observatory (16sectors)",
+          "title": "Cyberattacks on India in 2026 — OnMobile Global subsidiary breach",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "intellect-design-arena-2026-12",
+      "organization": "Intellect Design Arena",
+      "aliases": [
+        "Intellect Design Arena Limited"
+      ],
+      "listed_ticker": "NSE: INTELLECT",
+      "vendor_involved": null,
+      "org_type": "Listed Company",
+      "sector": "Banking & Finance",
+      "state_ut": "Tamil Nadu",
+      "breach_date": {
+        "start": "2026-12-15",
+        "end": "2026-12-18",
+        "display": "Dec 2026",
+        "precision": "month"
+      },
+      "discovered_date": "2026-12-18",
+      "reported_date": "2026-12-20",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Corporate / IP",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Unauthorized access detected on internal IT network; systems isolated for forensic review"
+      ],
+      "data_confirmed_unaffected": [
+        "Client banking deployments isolated from affected internal IT segments"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Undisclosed (internal IT network)",
+        "unit": "systems",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Chennai-based banking technology provider Intellect Design Arena isolated affected internal IT systems after detecting unauthorized access on its corporate network.",
+      "timeline": [
+        {
+          "date": "2026-12-20",
+          "label": "Intrusion Disclosed & Isolated",
+          "detail": "Intellect Design Arena disclosed unauthorized access to its internal IT network and isolated impacted systems."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Verified from public disclosure records."
+      },
+      "recommended_actions": [
+        "Enterprise clients should review vendor access logs and verify support communications through established escalation contacts."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Observatory (16sectors)",
+          "title": "Intellect Design Arena isolates systems after unauthorized access to internal IT network",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "bank-of-maharashtra-92cr-heist-2026-12",
+      "organization": "Bank of Maharashtra",
+      "aliases": [
+        "BoM",
+        "MahaBank"
+      ],
+      "listed_ticker": "NSE: MAHABANK",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-12-14",
+        "end": "2026-12-17",
+        "display": "14–17 Dec 2026",
+        "precision": "range"
+      },
+      "discovered_date": "2026-12-17",
+      "reported_date": "2026-12-19",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Financial / Banking",
+        "Credentials / Auth"
+      ],
+      "data_fields_exposed": [
+        "Corporate banking portal credentials and authentication controls bypassed",
+        "1,113 unauthorized fund transfers routed across 57 banks from institutional accounts (including BCCI and Maharashtra CM Gram Sadak Yojana)"
+      ],
+      "data_confirmed_unaffected": [
+        "Retail savings accounts remained unaffected per bank statements",
+        "BCCI reported its debited amount (~₹3.92 crore) was reversed with zero net loss"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "yes",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": 1113,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "1,113 unauthorized transfers",
+        "unit": "transfers",
+        "is_estimate": false
+      },
+      "financial_loss_inr": 925400000,
+      "service_disruption": false,
+      "breach_vector": "API / Payment Control Bypass",
+      "threat_actor": null,
+      "summary": "Attackers bypassed OTP and maker-checker authentication controls on Bank of Maharashtra's corporate banking portal between 14 and 17 December 2026, executing 1,113 unauthorized transfers totaling approximately ₹92.54 crore across 57 banks from major institutional accounts. The bank disclosed the incident to stock exchanges on 19 December and Pune City Police formed a 200-member cyber investigation team.",
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "label": "Attack Window Begins",
+          "detail": "Attackers began executing unauthorized corporate transfers via bypassed maker-checker and OTP controls."
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Transfers Halted",
+          "detail": "Unauthorized transfer wave across 1,113 transactions and 57 destination banks detected and halted."
+        },
+        {
+          "date": "2026-12-19",
+          "label": "SEBI Reg 30 Filing & FIR",
+          "detail": "Bank of Maharashtra disclosed the incident to NSE/BSE; Pune City Police Cyber Crime Cell registered an FIR."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI",
+          "Pune City Police Cyber Crime Cell",
+          "CERT-In"
+        ],
+        "status": "Police / CBI Investigation",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "200-member Pune Police probe investigating flagged IPs and mule accounts; partial reversals achieved."
+      },
+      "recommended_actions": [
+        "Corporate banking treasurers should enforce hardware token MFA, IP allowlisting, and out-of-band dual verification for high-value transfers.",
+        "Retail customers should review statements and immediately dial 1930 if any unauthorized debit is seen."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "₹92.5 crore siphoned from key Bank of Maharashtra accounts in cyberattack routed through 1,100 accounts",
+          "url": "https://www.hindustantimes.com/india-news/925-crore-siphoned-from-key-bank-of-maharashtra-accounts-in-cyberattack-routed-through-1-100-accounts-bcci-mrrda-mukhyamantri-gram-sadak-yojana-101797727605068.html",
+          "published_date": "2026-12-20"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Quint",
+          "title": "Bank of Maharashtra cyberattack: Flagged IPs and investigation",
+          "url": "https://www.thequint.com/news/breaking-news/bank-maharashtra-cyberattack-flagged-ip-addresses-investigation",
+          "published_date": "2026-12-23"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kavach Privacy Tracker",
+          "title": "Bank of Maharashtra Corporate Portal Heist — BSE/NSE & Police Summary",
+          "url": "https://kavachprivacy.in/india-data-breach-tracker",
+          "published_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "indian-compliance-platform-94gb-s3-leak-2026-12",
+      "organization": "Indian HR & Statutory Compliance Platform (45+ Indian Companies)",
+      "aliases": [
+        "CloudSEK 94GB Compliance Leak",
+        "Mumbai S3 Payroll Exposure"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": "Unnamed Indian Payroll & Statutory Compliance Platform",
+      "org_type": "Multi-Entity / Ecosystem",
+      "sector": "Professional & B2B Services",
+      "state_ut": "Pan-India (15 States & UTs)",
+      "breach_date": {
+        "start": "2023-11-01",
+        "end": "2026-11-17",
+        "display": "2023 – Nov 2026 (3+ years)",
+        "precision": "range"
+      },
+      "discovered_date": "2026-11-10",
+      "reported_date": "2026-12-16",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Identity / KYC",
+        "Employment / HR",
+        "Financial / Banking",
+        "Credentials / Auth",
+        "Contact Info"
+      ],
+      "data_fields_exposed": [
+        "31,085+ employee & corporate files (94.2 GB) across 45+ Indian companies (51 business entities)",
+        "Full names, exact monthly salaries, payslips, PF/tax deductions, employee codes, dates of birth and joining",
+        "Scanned Aadhaar cards, PAN cards, Voter ID, residential addresses, and father/spouse names",
+        "Scanned ESIC government portal registration letter containing handwritten employer username & password"
+      ],
+      "data_confirmed_unaffected": [
+        "Bucket public access confirmed revoked on 17 November 2026 and re-verified locked on 14 December 2026"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "yes",
+        "pan": "yes",
+        "financial_upi_card": "yes",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": 31085,
+        "claimed_count": null,
+        "data_volume_gb": 94.2,
+        "display": "31,085+ files (94.2 GB · 45+ firms)",
+        "unit": "files",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Cloud / API Misconfiguration",
+      "threat_actor": null,
+      "summary": "CloudSEK researchers uncovered an unauthenticated AWS S3 bucket hosted in Mumbai operated by an Indian HR/statutory compliance platform that remained publicly accessible for over three years. The 94.2 GB repository exposed 31,085+ private files belonging to 45+ Indian companies across 15 states/UTs—including payslips, scanned Aadhaar and PAN cards, and handwritten ESIC portal credentials—before being secured on 17 November 2026.",
+      "timeline": [
+        {
+          "date": "2026-11-17",
+          "label": "S3 Bucket Secured",
+          "detail": "Public read access to the 94.2 GB Mumbai AWS S3 bucket was closed following responsible disclosure."
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Remediation Re-verified",
+          "detail": "CloudSEK confirmed external downloads were no longer possible."
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Public Report Published",
+          "detail": "Details of the multi-company Indian payroll and Aadhaar/PAN exposure were published in Indian media."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "CERT-In"
+        ],
+        "status": "Contained & Disclosed",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Bucket locked down; access-log forensic visibility required to determine third-party downloads."
+      },
+      "recommended_actions": [
+        "Lock Aadhaar biometrics via UIDAI myAadhaar portal and generate a Virtual ID (VID) for future KYC.",
+        "Check your CIBIL/Experian credit report for unauthorized loan inquiries and verify SIMs issued against your ID on Sanchar Saathi (TAFCOP).",
+        "Be wary of hyper-personalized WhatsApp or HR phishing referencing your exact salary, employee ID, or PF details."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Gadgets Now / Times of India",
+          "title": "Indian Companies Data Leak: Employee Salaries, Aadhaar Details of More Than 45 Indian Companies Exposed in 94GB Data Leak",
+          "url": "https://gadgetsnow.indiatimes.com/tech-news/employee-salaries-aadhaar-details-of-more-than-45-indian-companies-exposed-in-94gb-data-leak-what-happened/articleshow/136792765.cms",
+          "published_date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kotak-mahindra-bank-cloud-activity-2026-12",
+      "organization": "Kotak Mahindra Bank",
+      "aliases": [
+        "Kotak Bank",
+        "Kotak 811"
+      ],
+      "listed_ticker": "NSE: KOTAKBANK",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-12-14",
+        "end": "2026-12-14",
+        "display": "14 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-14",
+      "reported_date": "2026-12-14",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Service Disruption Only",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Suspicious activity detected in parts of cloud infrastructure",
+        "Temporary suspension affecting net banking, new Kotak Bank App, Kotak 811 App, and UPI payments"
+      ],
+      "data_confirmed_unaffected": [
+        "Services restored following containment checks"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Undisclosed (digital outage)",
+        "unit": "systems",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Kotak Mahindra Bank detected suspicious activity in parts of its cloud infrastructure on 14 December 2026 and temporarily suspended several digital banking channels—including net banking, Kotak Bank App, Kotak 811 App, and UPI payments—as a precaution.",
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "label": "Suspicious Cloud Activity & Channel Pause",
+          "detail": "Bank detected suspicious cloud activity and temporarily suspended net banking, mobile apps, and UPI."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI"
+        ],
+        "status": "Contained & Disclosed",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "First major lender in December 2026 banking cyber-incident wave."
+      },
+      "recommended_actions": [
+        "Monitor Kotak 811 / net banking alerts and never share MPINs or OTPs over phone calls."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "9 Indian banks report cyber incidents in December: Kotak Mahindra Bank",
+          "url": "https://www.hindustantimes.com/india-news/10-indian-banks-report-cyber-incidents-in-december-full-list-what-happened-and-should-you-worry-101798526130880.html",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "seven-indian-nbfcs-api-fraud-2026-12",
+      "organization": "Seven Indian NBFCs (Coordinated API Fraud Wave)",
+      "aliases": [
+        "Delhi Police IFSO NBFC Syndicate"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Multi-Entity / Ecosystem",
+      "sector": "Banking & Finance",
+      "state_ut": "Delhi NCR",
+      "breach_date": {
+        "start": "2026-10-01",
+        "end": "2026-11-30",
+        "display": "Oct – Nov 2026",
+        "precision": "range"
+      },
+      "discovered_date": "2026-11-16",
+      "reported_date": "2026-12-13",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Financial / Banking",
+        "Identity / KYC"
+      ],
+      "data_fields_exposed": [
+        "Exploited loan disbursement APIs across seven NBFCs enabling 1,753 unauthorized transfers",
+        "Single largest incident moved ₹41.27 crore in ~3.5 hours on 16 November 2026"
+      ],
+      "data_confirmed_unaffected": [
+        "Roughly ₹27 crore frozen or placed under lien by law enforcement"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "yes",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": 1753,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "1,753 unauthorized transfers (7 NBFCs)",
+        "unit": "transfers",
+        "is_estimate": false
+      },
+      "financial_loss_inr": 840000000,
+      "service_disruption": false,
+      "breach_vector": "API / Payment Control Bypass",
+      "threat_actor": "Crafty Falcon / Mule Syndicate",
+      "summary": "Delhi Police's IFSO unit announced the arrest of 41 suspects across India in seven coordinated cyber-heist cases targeting Non-Banking Financial Companies (NBFCs). Attackers exploited loan disbursement APIs between October and November 2026 to siphon nearly ₹84 crore via 1,753 unauthorized transfers, of which ~₹27 crore was frozen.",
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "label": "Largest Single Heist",
+          "detail": "₹41.27 crore moved out of a targeted NBFC within 3.5 hours via abused payout/disbursement APIs."
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Delhi Police IFSO Arrests",
+          "detail": "Delhi Police announced 41 arrests across seven NBFC cases and ₹27 crore frozen/lien-marked."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "Delhi Police IFSO",
+          "RBI",
+          "I4C"
+        ],
+        "status": "Police / CBI Investigation",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "41 suspects arrested; individual affected NBFC names largely withheld in police briefing."
+      },
+      "recommended_actions": [
+        "NBFC borrowers should check their credit reports for unauthorized loan accounts or inquiries.",
+        "Report suspicious loan disbursement alerts immediately to cybercrime.gov.in or helpline 1930."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Kotak Neo",
+          "title": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and NBFC Fraud Wave",
+          "url": "https://www.kotakneo.com/news/regulations/biggest-cyber-attacks-in-india-in-2026-from-sbi-and-tata-electronics-to-kudankulam-leak-and-bank-of-baroda/",
+          "published_date": "2026-12-20"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kavach Privacy Tracker",
+          "title": "₹84 Cr Drained: 7 NBFCs Hit by API & Mule Account Syndicate",
+          "url": "https://kavachprivacy.in/india-data-breach-tracker",
+          "published_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "cbi-indian-fintech-ai-attack-2026-12",
+      "organization": "Unnamed Indian FinTech Platform (CBI 9-State Probe)",
+      "aliases": [
+        "CBI AI-Enabled Fintech Cyberattack"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Startup / FinTech",
+      "sector": "FinTech & Payments",
+      "state_ut": "Pan-India (9 States)",
+      "breach_date": {
+        "start": "2026-11-01",
+        "end": "2026-12-10",
+        "display": "Nov – Dec 2026",
+        "precision": "range"
+      },
+      "discovered_date": "2026-12-10",
+      "reported_date": "2026-12-12",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Financial / Banking",
+        "Credentials / Auth"
+      ],
+      "data_fields_exposed": [
+        "Compromised payment routing controls and automated exploitation netting ₹26+ crore via shell companies and mule accounts"
+      ],
+      "data_confirmed_unaffected": [
+        "Linked cryptocurrency wallet frozen during CBI raids"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "yes",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "₹26+ Cr siphoned (entity withheld)",
+        "unit": "accounts",
+        "is_estimate": true
+      },
+      "financial_loss_inr": 260000000,
+      "service_disruption": false,
+      "breach_vector": "API / Payment Control Bypass",
+      "threat_actor": null,
+      "summary": "Following coordinated searches across nine Indian states on 11 December 2026, the Central Bureau of Investigation (CBI) arrested three suspects linked to an AI-enabled cyberattack on an Indian fintech platform that diverted over ₹26 crore through shell firms, mule handlers, and a linked cryptocurrency wallet.",
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "label": "Multi-State CBI Raids",
+          "detail": "CBI conducted searches across nine states targeting mule operators and technical facilitators."
+        },
+        {
+          "date": "2026-12-12",
+          "label": "Arrests & Crypto Freeze",
+          "detail": "CBI announced 3 arrests across Tamil Nadu, West Bengal, and Odisha and froze an associated crypto wallet."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "CBI",
+          "I4C"
+        ],
+        "status": "Police / CBI Investigation",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "CBI press release withheld the victim fintech's corporate name during ongoing investigation."
+      },
+      "recommended_actions": [
+        "Never rent or lend personal bank accounts or UPI IDs to third parties—mule accounts carry criminal liability under Indian law.",
+        "Enable app-lock and transaction velocity alerts on fintech wallets."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Kavach Privacy Tracker",
+          "title": "₹26+ Cr Lost: AI-Enabled Cyberattack on Indian Fintech Platform (CBI Release)",
+          "url": "https://kavachprivacy.in/india-data-breach-tracker",
+          "published_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "dynamatic-technologies-ransomware-2026-12",
+      "organization": "Dynamatic Technologies",
+      "aliases": [
+        "Dynamatic Technologies Limited"
+      ],
+      "listed_ticker": "NSE: DYNAMATECH",
+      "vendor_involved": null,
+      "org_type": "Listed Company",
+      "sector": "Manufacturing & Industrial",
+      "state_ut": "Karnataka",
+      "breach_date": {
+        "start": "2026-12-08",
+        "end": "2026-12-09",
+        "display": "9 Dec 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-09",
+      "reported_date": "2026-12-09",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Corporate / IP",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Corporate IT assets affected by ransomware encryption; data exfiltration scope under investigation"
+      ],
+      "data_confirmed_unaffected": [
+        "Core aerospace and precision manufacturing operations continued while affected IT assets were isolated"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Undisclosed (corporate IT assets)",
+        "unit": "systems",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": null,
+      "summary": "Bengaluru-based aerospace and defense supplier Dynamatic Technologies confirmed a ransomware attack affecting parts of its corporate IT infrastructure. Affected IT assets were isolated while factory and business operations continued.",
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "label": "Ransomware Confirmed & Isolated",
+          "detail": "Dynamatic Technologies confirmed a ransomware incident on corporate IT assets while keeping manufacturing lines running."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Key Tier-1 supplier to global commercial and defense aviation primes."
+      },
+      "recommended_actions": [
+        "Supply-chain vendors should independently verify any payment-detail change requests via phone before processing invoices."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Observatory (16sectors)",
+          "title": "Dynamatic Technologies confirms ransomware attack on IT assets",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "payu-india-payout-api-breach-2026-11",
+      "organization": "PayU India",
+      "aliases": [
+        "PayU Payments Private Limited"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Startup / FinTech",
+      "sector": "FinTech & Payments",
+      "state_ut": "Haryana",
+      "breach_date": {
+        "start": "2026-11-05",
+        "end": "2026-11-06",
+        "display": "5–6 Nov 2026",
+        "precision": "range"
+      },
+      "discovered_date": "2026-11-06",
+      "reported_date": "2026-11-09",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Financial / Banking",
+        "Credentials / Auth"
+      ],
+      "data_fields_exposed": [
+        "Three cloud servers accessed via compromised VPN credentials",
+        "Payout API manipulated to execute 265 unauthorized transfers totaling ₹25.67 crore to newly added beneficiary accounts"
+      ],
+      "data_confirmed_unaffected": [
+        "Consumer card vaults and checkout processing infrastructure not reported as compromised"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "yes",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": 265,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "265 unauthorized payouts",
+        "unit": "transfers",
+        "is_estimate": false
+      },
+      "financial_loss_inr": 256700000,
+      "service_disruption": false,
+      "breach_vector": "API / Payment Control Bypass",
+      "threat_actor": null,
+      "summary": "Attackers gained VPN access to three cloud servers at digital payments firm PayU India on 5–6 November 2026 and abused its payout API to trigger 265 unauthorized bank transfers worth ₹25.67 crore. PayU filed a police complaint in Gurugram, leading to four arrests across Punjab and Uttar Pradesh.",
+      "timeline": [
+        {
+          "date": "2026-11-05",
+          "label": "Payout API Compromised",
+          "detail": "Attackers accessed three cloud servers via VPN and executed 265 unauthorized payout transfers over two days."
+        },
+        {
+          "date": "2026-11-09",
+          "label": "Police Complaint Filed",
+          "detail": "PayU lodged an official FIR at Cyber Crime South police station, Gurugram."
+        },
+        {
+          "date": "2026-12-19",
+          "label": "Four Suspects Arrested",
+          "detail": "Police reported four arrests across Ludhiana and Uttar Pradesh in connection with the payout heist."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "Gurugram Cyber Crime Police",
+          "RBI",
+          "CERT-In"
+        ],
+        "status": "Police / CBI Investigation",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Four arrests made across Punjab and UP; forensic & recovery proceedings active."
+      },
+      "recommended_actions": [
+        "Merchants using automated payout APIs should rotate API keys, restrict IP allowlists, and enable maker-checker approvals on new beneficiaries."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Kavach Privacy Tracker",
+          "title": "₹25.67 Cr Siphoned: PayU Cloud Server Payout API Compromise",
+          "url": "https://kavachprivacy.in/india-data-breach-tracker",
+          "published_date": "2026-12-20"
+        },
+        {
+          "tier": "news",
+          "publisher": "Open Magazine",
+          "title": "2026 IN REVIEW: Bank of Maharashtra and PayU cyber heists",
+          "url": "https://openthemagazine.com/india/2026-in-review-bank-of-maharashtras-92-crore-cyber-heist-did-hackers-have-a-field-day-in-2026",
+          "published_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "au-small-finance-bank-salesforce-2026-10",
+      "organization": "AU Small Finance Bank",
+      "aliases": [
+        "AU SFB",
+        "AU Small Finance Bank Limited"
+      ],
+      "listed_ticker": "NSE: AUBANK",
+      "vendor_involved": "Third-Party Salesforce Onboarding Platform",
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Rajasthan",
+      "breach_date": {
+        "start": "2026-10-01",
+        "end": "2026-10-20",
+        "display": "Oct 2026",
+        "precision": "month"
+      },
+      "discovered_date": "2026-10-20",
+      "reported_date": "2026-10-28",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Identity / KYC",
+        "Financial / Banking",
+        "Contact Info",
+        "Employment / HR"
+      ],
+      "data_fields_exposed": [
+        "Vehicle loan customer onboarding data (~28.5 lakh customer records on third-party CRM platform)",
+        "PAN and Aadhaar-related KYC documents",
+        "Credit reports, bank statements, insurance records, and loan agreements",
+        "CRM entries and employee records"
+      ],
+      "data_confirmed_unaffected": [
+        "Core banking transaction ledger and customer deposit accounts"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "yes",
+        "pan": "yes",
+        "financial_upi_card": "yes",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": 2850000,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "~28.5 Lakh (2.85M)",
+        "unit": "vehicle loan customers",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Third-Party Vendor / Supply Chain",
+      "threat_actor": null,
+      "summary": "AU Small Finance Bank disclosed a potential data exposure in October 2026 linked to a third-party Salesforce-based cloud platform used for vehicle loan onboarding. The affected platform held records for roughly 28.5 lakh vehicle loan customers, including Aadhaar/PAN KYC files, bank statements, credit reports, and loan agreements.",
+      "timeline": [
+        {
+          "date": "2026-10-28",
+          "label": "Third-Party Exposure Disclosed",
+          "detail": "AU Small Finance Bank disclosed potential exposure of vehicle loan onboarding records on a third-party Salesforce platform."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI",
+          "CERT-In"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Highlighted third-party SaaS / CRM supply-chain risk in Indian retail lending."
+      },
+      "recommended_actions": [
+        "AU Small Finance Bank vehicle-loan customers should lock Aadhaar biometrics via UIDAI and monitor CIBIL for new unauthorized loan applications.",
+        "Beware of scam calls claiming to offer loan foreclosure waivers or EMI refunds using your exact vehicle loan details."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Wire",
+          "title": "Govt Puts Banks on Alert for AI-driven Cybersecurity Risks After Spate of Attacks",
+          "url": "https://m.thewire.in/article/banking/govt-puts-banks-on-alert-for-ai-driven-cybersecurity-risks-after-spate-of-attacks-in-december",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "TechieAhead Banking Security Roundup",
+          "title": "2026 Banking Cyberattacks: AU Small Finance Bank Third-Party Cloud Platform Data Exposure",
+          "url": "https://medium.com/techieahead/2026-banking-cyberattacks-15-major-incidents-that-exposed-the-weaknesses-of-digital-banking-f5c455ac3aaa",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "sebi-smarts-portal-rce-2026-10",
+      "organization": "SEBI (SMARTs Portal)",
+      "aliases": [
+        "Securities and Exchange Board of India",
+        "SEBI SMARTs"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "PSU / Government",
+      "sector": "Government & Public",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-10-26",
+        "end": "2026-10-26",
+        "display": "26 Oct 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-10-26",
+      "reported_date": "2026-10-26",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Service Disruption Only"
+      ],
+      "data_fields_exposed": [
+        "Remote code execution (RCE) intrusion detected on Securities Market Trainers (SMARTs) portal; contained with no confirmed PII exfiltration"
+      ],
+      "data_confirmed_unaffected": [
+        "Core securities market infrastructure and trading surveillance systems",
+        "No sensitive personal data (PII) confirmed exfiltrated"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "no"
+      },
+      "records_affected": {
+        "count": 0,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "0 confirmed PII (RCE contained)",
+        "unit": "records",
+        "is_estimate": false
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Web Application / RCE Vulnerability",
+      "threat_actor": null,
+      "summary": "India's capital markets regulator SEBI detected a remote code execution (RCE) intrusion on its Securities Market Trainers (SMARTs) portal on 26 October 2026. SEBI contained the portal immediately, reported the incident to CERT-In, and confirmed no sensitive personal data was exfiltrated.",
+      "timeline": [
+        {
+          "date": "2026-10-26",
+          "label": "RCE Detected & Reported",
+          "detail": "Internal cybersecurity monitoring caught an RCE intrusion on the SMARTs portal; SEBI isolated it and notified CERT-In."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "SEBI",
+          "CERT-In"
+        ],
+        "status": "CERT-In Notified",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Rapid containment prevented personal data exfiltration or market disruption."
+      },
+      "recommended_actions": [
+        "Verify SEBI SMARTs trainer communications only via official sebi.gov.in domains."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Kavach Privacy Tracker",
+          "title": "Code Execution Attack: SEBI SMARTs Portal Compromised & Contained",
+          "url": "https://kavachprivacy.in/india-data-breach-tracker",
+          "published_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "cbfc-ecinepramaan-portal-leak-2026-10",
+      "organization": "CBFC (e-Cinepramaan Portal)",
+      "aliases": [
+        "Central Board of Film Certification",
+        "e-Cinepramaan"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "PSU / Government",
+      "sector": "Government & Public",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-10-25",
+        "end": "2026-10-25",
+        "display": "25 Oct 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-10-25",
+      "reported_date": "2026-10-25",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Government / Citizen Records",
+        "Corporate / IP"
+      ],
+      "data_fields_exposed": [
+        "Film certification records and submission documents for over 500 films on CBFC's e-Cinepramaan portal"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": 500,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "500+ films (certification docs)",
+        "unit": "films",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Unauthorized access to the Central Board of Film Certification's (CBFC) online e-Cinepramaan portal exposed film certification documents and filings covering more than 500 Indian and international film submissions.",
+      "timeline": [
+        {
+          "date": "2026-10-25",
+          "label": "Portal Leak Reported",
+          "detail": "Public disclosure that documents for over 500 films were exposed via CBFC's e-Cinepramaan certification portal."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "CBFC",
+          "Ministry of Information & Broadcasting"
+        ],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Tracked as a verified government portal exposure."
+      },
+      "recommended_actions": [
+        "Film producers and studios using e-Cinepramaan should rotate portal credentials and monitor for unauthorized pre-release leaks or impersonation."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Observatory (16sectors)",
+          "title": "CBFC e-Cinepramaan portal leak exposes documents for over 500 films, India",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "state-bank-of-india-customer-leak-2026-10",
+      "organization": "State Bank of India (SBI)",
+      "aliases": [
+        "SBI",
+        "State Bank of India"
+      ],
+      "listed_ticker": "NSE: SBIN",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-10-10",
+        "end": "2026-10-15",
+        "display": "10–15 Oct 2026 (Updated Dec 28)",
+        "precision": "range"
+      },
+      "discovered_date": "2026-10-16",
+      "reported_date": "2026-10-21",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Identity / KYC",
+        "Contact Info",
+        "Financial / Banking"
+      ],
+      "data_fields_exposed": [
+        "4,280 confirmed affected SBI customers (confirmed in Lok Sabha on 28 Dec 2026; updated from preliminary 3,897 PII records out of ~3.75 lakh entries)",
+        "~32 CSV files, JSON application records, and 2,721 PDFs stolen from SBI Global IT Centre (GITC) in CBD Belapur, Navi Mumbai (linked to YONO 2.0 & RAAS apps)",
+        "Customer names, gender, registered mobile numbers, email addresses, dates of birth, residential addresses, branch/CIF IDs, account-opening & loan records"
+      ],
+      "data_confirmed_unaffected": [
+        "Core Banking System (CBS), account balances, and financial performance (per SBI filing and Lok Sabha reply)"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "yes",
+        "credentials": "no"
+      },
+      "records_affected": {
+        "count": 4280,
+        "claimed_count": 375000,
+        "data_volume_gb": null,
+        "display": "4,280 customers (3.75L claimed)",
+        "unit": "customers",
+        "is_estimate": false
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": "Siriusim / drazexx",
+      "summary": "Hackers breached SBI's Global IT Centre (GITC) in CBD Belapur, Navi Mumbai between 10–15 October 2026, exfiltrating ~32 CSV files (~3.75 lakh rows), JSON data, and 2,721 PDFs. SBI filed a SEBI Reg 30 disclosure on 21 October and registered a police FIR on 12 November; Maharashtra Cyber arrested a 20-year-old suspect in Kerala on 11 December, and the Finance Ministry confirmed in Lok Sabha on 28 December 2026 that 4,280 SBI customers were affected and notified via SMS, email, and WhatsApp.",
+      "timeline": [
+        {
+          "date": "2026-10-10",
+          "label": "GITC Server Intrusion",
+          "detail": "Unauthorized access to SBI Global IT Centre (CBD Belapur, Navi Mumbai) between 10–15 Oct 2026."
+        },
+        {
+          "date": "2026-10-16",
+          "label": "CERT-In & DCA Alert",
+          "detail": "SBI alerted by CERT-In and Defence Cyber Agency to ~3.75 lakh records posted on dark web."
+        },
+        {
+          "date": "2026-10-21",
+          "label": "NSE/BSE Reg 30 Filing",
+          "detail": "SBI disclosed data-loss incident to exchanges confirming preliminary 3,897 PII records."
+        },
+        {
+          "date": "2026-11-12",
+          "label": "CBD Belapur Police FIR",
+          "detail": "SBI registered a formal FIR under BNS & IT Act over theft of 32 CSV files and 2,721 PDFs."
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Maharashtra Cyber Arrest",
+          "detail": "Maharashtra Cyber arrested a 20-year-old BCA student in Kerala (alias drazexx) accused of selling the SBI data via API/Telegram."
+        },
+        {
+          "date": "2026-12-28",
+          "label": "Lok Sabha Confirmation",
+          "detail": "MoS Finance Pankaj Chaudhary confirmed in Parliament that 4,280 SBI customers were affected and notified."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "CERT-In",
+          "Defence Cyber Agency",
+          "SEBI",
+          "RBI",
+          "Maharashtra Cyber Police",
+          "Ministry of Finance"
+        ],
+        "status": "Police / CBI Investigation",
+        "fine_inr": null,
+        "case_ref": "CC/S&B/AND/2026-27 (21 Oct 2026)",
+        "notes": "CBD Belapur FIR lodged 12 Nov; arrest made by Maharashtra Cyber 11 Dec; Lok Sabha final update 28 Dec 2026."
+      },
+      "recommended_actions": [
+        "If you received an official SBI breach notification via SMS/email/WhatsApp, watch out for follow-up loan or KYC phishing calls.",
+        "Never share YONO OTPs, netbanking passwords, or click KYC update links sent via WhatsApp."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "exchange_filing",
+          "publisher": "NSE Corporate Filing (SBI)",
+          "title": "Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 — Incident involving Data Loss",
+          "url": "https://nsearchives.nseindia.com/corporate/SBIN_21102026084938_BSE_NSE_21102026.pdf",
+          "published_date": "2026-10-21"
+        },
+        {
+          "tier": "news",
+          "publisher": "TMCnet / Mint Coverage",
+          "title": "Data Breach Affected 4,280 SBI Customers, India Confirms in Lok Sabha",
+          "url": "https://insight.tmcnet.com/insight/data-breach-affected-4280-sbi-customers-india-confirms-16ba15",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "3.75 lakh SBI customer records stolen in data breach; Maharashtra Cyber arrests Kerala student",
+          "url": "https://timesofindia.indiatimes.com/city/navi-mumbai/3-75-lakh-sbi-customer-records-stolen-in-data-breach-maharashtra-cyber-arrests-keralam-student-accused-of-selling-information-on-dark-web/articleshow/136656132.cms",
+          "published_date": "2026-12-11"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Government updates Lok Sabha on SBI data breach; confirms 4,280 affected customers",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/government-updates-lok-sabha-on-sbi-data-breach-shares-all-that-bank-shares-with-impacted-customers/articleshow/137132683.cms",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "amagi-media-labs-n0n-claim-2026-10",
+      "organization": "Amagi Media Labs",
+      "aliases": [
+        "Amagi"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "IT, Telecom & Media",
+      "state_ut": "Karnataka",
+      "breach_date": {
+        "start": "2026-10-15",
+        "end": "2026-10-15",
+        "display": "Oct 2026 (Claimed)",
+        "precision": "month"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-10-20",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-10-20",
+        "last_checked": "2026-12-31",
+        "checks_performed": 18,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by extortion group n0n without official confirmation from Amagi Media Labs or a regulator. Our automated monitor checks official filings and reputable newsrooms daily; this entry will be promoted to Confirmed if verified or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Corporate / IP",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Threat actor claims corporate data theft — unverified by organization"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "n0n",
+      "summary": "Extortion group n0n listed Bengaluru cloud broadcast-tech company Amagi Media Labs as a victim on its leak site in October 2026. As of the latest automated verification check, Amagi Media Labs has not issued a public confirmation and no regulatory disclosure has been filed.",
+      "timeline": [
+        {
+          "date": "2026-10-20",
+          "label": "Leak-Site Claim Observed",
+          "detail": "Threat actor n0n claimed data theft targeting Amagi Media Labs; added under active status monitoring."
+        },
+        {
+          "date": "2026-12-31",
+          "label": "Status Check — Still Unconfirmed",
+          "detail": "No official confirmation or refutation located yet; monitoring remains active."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Excluded from confirmed headline metrics until corroborated."
+      },
+      "recommended_actions": [
+        "Treat unconfirmed extortion claims with caution until verified by the organization or an authoritative newsroom."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "The Observatory / Ransomware Threat Feed",
+          "title": "Amagi Media Labs claimed by n0n (Oct 2026 — Under Review)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "kamalnayan-bajaj-hospital-crypto24-2026-10",
+      "organization": "Kamalnayan Bajaj Hospital",
+      "aliases": [
+        "Kamalnayan Bajaj Hospital Aurangabad"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Healthcare Provider",
+      "sector": "Healthcare & Pharma",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-10-18",
+        "end": "2026-10-18",
+        "display": "18 Oct 2026 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-10-18",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-10-18",
+        "last_checked": "2026-12-31",
+        "checks_performed": 21,
+        "disclaimer": "Unconfirmed threat-actor claim: Crypto24 listed Kamalnayan Bajaj Hospital on its leak site without public confirmation from the hospital. Automated monitoring is active; if the hospital refutes the claim or it proves false, this listing will be automatically removed."
+      },
+      "data_categories": [
+        "Health / Medical",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Ransomware group alleges hospital data compromise — unverified by hospital"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "Crypto24",
+      "summary": "Ransomware group Crypto24 claimed an attack on Chhatrapati Sambhajinagar's Kamalnayan Bajaj Hospital on 18 October 2026. The hospital has not publicly confirmed the incident; our automated pipeline continues to monitor newsrooms and official advisories for confirmation or refutation.",
+      "timeline": [
+        {
+          "date": "2026-10-18",
+          "label": "Ransomware Claim Listed",
+          "detail": "Crypto24 published a claim naming Kamalnayan Bajaj Hospital."
+        },
+        {
+          "date": "2026-12-31",
+          "label": "Status Check — Still Unconfirmed",
+          "detail": "Awaiting independent corroboration or official hospital statement."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Excluded from confirmed totals while unverified."
+      },
+      "recommended_actions": [
+        "Patients should stay alert for medical billing or insurance claim scams, while noting this claim has not been officially confirmed."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "The Observatory / Ransomware Feed",
+          "title": "Kamalnayan Bajaj Hospital ransomware claim by Crypto24 (18 Oct 2026)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "chem-process-systems-doommageddon-2026-09",
+      "organization": "Chem Process Systems",
+      "aliases": [
+        "Chem Process Systems Pvt Ltd"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Manufacturing & Industrial",
+      "state_ut": "Gujarat",
+      "breach_date": {
+        "start": "2026-09-28",
+        "end": "2026-09-28",
+        "display": "28 Sep 2026 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-09-28",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-09-28",
+        "last_checked": "2026-12-31",
+        "checks_performed": 24,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by extortion group Doommageddon without company confirmation. Actively monitored for confirmation or formal refutation/removal."
+      },
+      "data_categories": [
+        "Corporate / IP",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Alleged corporate engineering & industrial files — unverified"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "Doommageddon",
+      "summary": "Ransomware group Doommageddon listed Gujarat-based industrial equipment manufacturer Chem Process Systems on 28 September 2026. The claim remains unconfirmed by the company and is actively tracked by our verification pipeline.",
+      "timeline": [
+        {
+          "date": "2026-09-28",
+          "label": "Ransomware Claim Listed",
+          "detail": "Doommageddon posted a claim naming Chem Process Systems."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Excluded from confirmed totals until corroborated."
+      },
+      "recommended_actions": [
+        "Industrial partners should confirm invoice/payment instructions via voice verification as standard hygiene."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "The Observatory / Ransomware Feed",
+          "title": "Chem Process Systems claimed by Doommageddon (28 Sep 2026)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "bank-of-baroda-bec-leak-2026-07",
+      "organization": "Bank of Baroda",
+      "aliases": [
+        "BoB"
+      ],
+      "listed_ticker": "NSE: BANKBARODA",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Gujarat",
+      "breach_date": {
+        "start": "2026-07-24",
+        "end": "2026-07-25",
+        "display": "24–25 Jul 2026",
+        "precision": "range"
+      },
+      "discovered_date": "2026-07-25",
+      "reported_date": "2026-07-27",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Corporate / IP",
+        "Contact Info",
+        "Financial / Banking"
+      ],
+      "data_fields_exposed": [
+        "Compromised single employee email account containing internal and customer correspondence",
+        "Threat actor claimed ~700 GB to 1 TB of documents (volume unverified by the bank)"
+      ],
+      "data_confirmed_unaffected": [
+        "Core Banking System (CBS) was not accessed (per NSE/BSE Reg 30 disclosure)"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "1 employee inbox (~1 TB claimed)",
+        "unit": "GB claimed",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Business Email Compromise",
+      "threat_actor": "TripleX",
+      "summary": "Following dark-web claims of up to 1 TB of leaked documents, Bank of Baroda filed a formal SEBI Regulation 30 disclosure on 27 July 2026 (Ref: BCC:ISD:118:16:376) confirming a suspected Business Email Compromise affecting one employee email account. The bank engaged a CERT-In empanelled investigator and stated its Core Banking System remained untouched.",
+      "timeline": [
+        {
+          "date": "2026-07-24",
+          "label": "Dark-Web Claim Surfaced",
+          "detail": "Threat actor TripleX claimed 1 TB of internal and customer documents from Bank of Baroda."
+        },
+        {
+          "date": "2026-07-27",
+          "label": "SEBI Reg 30 Filing",
+          "detail": "Bank of Baroda disclosed suspected employee Business Email Compromise (Ref: BCC:ISD:118:16:376) and confirmed CBS intact."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "Reg 30",
+        "authorities": [
+          "SEBI",
+          "RBI",
+          "CERT-In"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": "BCC:ISD:118:16:376",
+        "notes": "CERT-In empanelled forensic auditor appointed; threat actor's 1 TB size claim remains unverified by the bank."
+      },
+      "recommended_actions": [
+        "Verify any unexpected Bank of Baroda emails requesting KYC documents, password resets, or wire-instruction changes via official helpline channels."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Kavach Privacy Tracker",
+          "title": "Bank of Baroda Employee Email Breach — NSE/BSE Reg 30 Ref: BCC:ISD:118:16:376",
+          "url": "https://kavachprivacy.in/india-data-breach-tracker",
+          "published_date": "2026-12-20"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kotak Neo",
+          "title": "Biggest Cyber Attacks in India in 2026: Bank of Baroda, SBI, Tata Electronics",
+          "url": "https://www.kotakneo.com/news/regulations/biggest-cyber-attacks-in-india-in-2026-from-sbi-and-tata-electronics-to-kudankulam-leak-and-bank-of-baroda/",
+          "published_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "nitrex-chemicals-orion-2026-07",
+      "organization": "Nitrex Chemicals India",
+      "aliases": [
+        "Nitrex Chemicals India Limited"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Manufacturing & Industrial",
+      "state_ut": "Gujarat",
+      "breach_date": {
+        "start": "2026-07-27",
+        "end": "2026-07-27",
+        "display": "27 Jul 2026 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-07-27",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-07-27",
+        "last_checked": "2026-12-31",
+        "checks_performed": 31,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by Orion ransomware group without confirmation from Nitrex Chemicals India. Actively monitored and will be removed if proven false or refuted."
+      },
+      "data_categories": [
+        "Corporate / IP",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Alleged corporate documents claimed by Orion — unverified"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "Orion",
+      "summary": "Extortion group Orion claimed a ransomware breach targeting Nitrex Chemicals India on 27 July 2026. No official acknowledgment or corroborating newsroom verification has been published yet.",
+      "timeline": [
+        {
+          "date": "2026-07-27",
+          "label": "Ransomware Claim Listed",
+          "detail": "Orion extortion group claimed Nitrex Chemicals India as a victim."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Excluded from confirmed totals while unverified."
+      },
+      "recommended_actions": [
+        "Treat unconfirmed extortion listings as unverified claims until an official advisory is published."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "The Observatory / Ransomware Feed",
+          "title": "Nitrex Chemicals India claimed by Orion (27 Jul 2026)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "reliance-infra-kudankulam-contractor-2026-07",
+      "organization": "Reliance Infrastructure (Kudankulam Contractor Server)",
+      "aliases": [
+        "Reliance Infra",
+        "Kudankulam Units 3 & 4 Contractor"
+      ],
+      "listed_ticker": "NSE: RELINFRA",
+      "vendor_involved": "Yotta Data Services (Hosted Server)",
+      "org_type": "Critical Infrastructure",
+      "sector": "Energy & Critical Infra",
+      "state_ut": "Tamil Nadu",
+      "breach_date": {
+        "start": "2026-05-29",
+        "end": "2026-05-29",
+        "display": "29 May 2026 (Leaked Jun/Jul)",
+        "precision": "day"
+      },
+      "discovered_date": "2026-05-29",
+      "reported_date": "2026-07-15",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Corporate / IP",
+        "Employment / HR",
+        "Contact Info"
+      ],
+      "data_fields_exposed": [
+        "~19,000 balance-of-plant engineering and contractor files (14.3 GB verified out of ~1.2 TB claimed) tied to Kudankulam Nuclear Power Plant Units 3 & 4",
+        "Project documentation, vendor/contractor contact details, and internal engineering files"
+      ],
+      "data_confirmed_unaffected": [
+        "NPCIL confirmed core nuclear reactor control and plant safety networks were completely isolated and unaffected"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": 19000,
+        "claimed_count": null,
+        "data_volume_gb": 14.3,
+        "display": "19,000 files (14.3 GB)",
+        "unit": "files",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Third-Party Vendor / Supply Chain",
+      "threat_actor": "World Leaks / Hunters International",
+      "summary": "Extortion group World Leaks published roughly 19,000 contractor files (14.3 GB) linked to balance-of-plant work for Units 3 and 4 of Tamil Nadu's Kudankulam Nuclear Power Plant. Reliance Infrastructure confirmed a partial breach on a server hosted by Yotta Data Services (isolated on 29 May), while NPCIL confirmed core nuclear safety systems were completely untouched.",
+      "timeline": [
+        {
+          "date": "2026-05-29",
+          "label": "Server Isolated",
+          "detail": "Hosting provider Yotta detected suspicious activity on the contractor server and isolated it."
+        },
+        {
+          "date": "2026-06-11",
+          "label": "Leak Published",
+          "detail": "World Leaks posted ~19,000 balance-of-plant contractor files on its extortion portal."
+        },
+        {
+          "date": "2026-07-16",
+          "label": "Official Statements",
+          "detail": "Reliance Infrastructure acknowledged a partial breach; NPCIL confirmed core reactor networks were unaffected."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [
+          "CERT-In",
+          "NCIIPC",
+          "Department of Atomic Energy"
+        ],
+        "status": "Regulator Inquiry",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Prompted ministerial review and national policy debate on critical-infrastructure contractor cybersecurity."
+      },
+      "recommended_actions": [
+        "Contractors and sub-vendors on the Kudankulam project should monitor for spear-phishing using authentic engineering blueprints or vendor contact lists."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Al Jazeera",
+          "title": "Data breach reportedly targets India's Kudankulam nuclear power plant",
+          "url": "https://www.aljazeera.com/news/2026/7/16/data-breach-reportedly-targets-indias-kudankulam-nuclear-power-plant",
+          "published_date": "2026-07-16"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Hindu",
+          "title": "Beyond Kudankulam's fence, a cybersecurity challenge",
+          "url": "https://www.thehindu.com/opinion/lead/beyond-kudankulams-fence-a-cybersecurity-challenge/article71628279.ece",
+          "published_date": "2026-10-27"
+        },
+        {
+          "tier": "news",
+          "publisher": "Shieldworkz Investigation",
+          "title": "Preliminary Investigation Report: Data Extortion Targeting Kudankulam Engineering Documents",
+          "url": "https://shieldworkz.com/blogs/preliminary-investigation-report-data-extortion-targeting-kudankulam-nuclear-plant-engineering-documents",
+          "published_date": "2026-07-15"
+        }
+      ]
+    },
+    {
+      "id": "bannari-amman-sugars-2026-06",
+      "organization": "Bannari Amman Sugars Limited",
+      "aliases": [
+        "Bannari Amman Sugars"
+      ],
+      "listed_ticker": "NSE: BANARISUG",
+      "vendor_involved": null,
+      "org_type": "Listed Company",
+      "sector": "Manufacturing & Industrial",
+      "state_ut": "Tamil Nadu",
+      "breach_date": {
+        "start": "2026-06-27",
+        "end": "2026-06-27",
+        "display": "27 Jun 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-06-27",
+      "reported_date": "2026-06-27",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Corporate / IP",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Industrial IT cybersecurity incident documented via public source review"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Undisclosed",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Coimbatore-based agro-industrial manufacturer Bannari Amman Sugars Limited experienced a verified cybersecurity incident in late June 2026 affecting corporate/industrial systems.",
+      "timeline": [
+        {
+          "date": "2026-06-27",
+          "label": "Incident Recorded",
+          "detail": "Industrial cybersecurity incident documented in Q2 2026 public disclosures."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "Reg 27(2)(ba)",
+        "authorities": [
+          "SEBI"
+        ],
+        "status": "Exchange Filing Submitted",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Tracked in Q2 2026 listed-company cyber incident records."
+      },
+      "recommended_actions": [
+        "Suppliers and partners should verify bank account change notices out-of-band before releasing remittances."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Observatory (16sectors)",
+          "title": "Bannari Amman Sugars Limited — industrial cyber incident (Q2 2026)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "bajaj-auto-technology-ransomware-2026-06",
+      "organization": "Bajaj Auto Technology",
+      "aliases": [
+        "Bajaj Auto Technology Limited"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Manufacturing & Industrial",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-06-23",
+        "end": "2026-06-23",
+        "display": "23 Jun 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-06-23",
+      "reported_date": "2026-06-23",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Corporate / IP",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Ransomware and data breach incident affecting IT systems"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Undisclosed",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": null,
+      "summary": "Bajaj Auto Technology suffered a confirmed ransomware and data breach incident in June 2026 impacting IT infrastructure in India's automotive manufacturing supply chain.",
+      "timeline": [
+        {
+          "date": "2026-06-23",
+          "label": "Ransomware Incident Confirmed",
+          "detail": "Ransomware and data exposure incident verified from retained public sources."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Employees and vendors should remain alert for targeted phishing emails and rotate shared portal credentials."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Observatory (16sectors)",
+          "title": "Bajaj Auto Technology Ransomware Incident (23 Jun 2026)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "tata-electronics-world-leaks-2026-06",
+      "organization": "Tata Electronics",
+      "aliases": [
+        "Tata Electronics Private Limited"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Manufacturing & Industrial",
+      "state_ut": "Tamil Nadu",
+      "breach_date": {
+        "start": "2026-06-10",
+        "end": "2026-06-12",
+        "display": "10–12 Jun 2026",
+        "precision": "range"
+      },
+      "discovered_date": "2026-06-12",
+      "reported_date": "2026-06-22",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Corporate / IP",
+        "Employment / HR",
+        "Identity / KYC"
+      ],
+      "data_fields_exposed": [
+        "204,000+ exfiltrated files totaling 630+ GB published by World Leaks",
+        "Manufacturing schematics, OEM supply-chain agreements, and internal engineering files",
+        "Reported employee personal records and passport copies"
+      ],
+      "data_confirmed_unaffected": [
+        "Manufacturing plants and production lines remained operational (per Tata Electronics statement)"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "no",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": 204000,
+        "claimed_count": null,
+        "data_volume_gb": 630,
+        "display": "204K+ files (630+ GB)",
+        "unit": "files",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "World Leaks / Hunters International",
+      "summary": "Data extortion group World Leaks (linked to Hunters International) published over 204,000 files (~630 GB) stolen from precision electronics manufacturer Tata Electronics, including supply-chain schematics and reported employee PII. Tata Electronics confirmed the cybersecurity incident on 22 June 2026, initiated forensic audits, and stated production operations were unaffected.",
+      "timeline": [
+        {
+          "date": "2026-06-10",
+          "label": "Data Published on Extortion Site",
+          "detail": "World Leaks began publishing 204,000+ files (~630 GB) attributed to Tata Electronics."
+        },
+        {
+          "date": "2026-06-22",
+          "label": "Official Confirmation",
+          "detail": "Tata Electronics confirmed a cybersecurity incident, tightened access controls, and confirmed factories remained operational."
+        },
+        {
+          "date": "2026-07-01",
+          "label": "DSCI Threat Advisory",
+          "detail": "Data Security Council of India (DSCI) published technical coverage in its June 2026 Threat Report."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "CERT-In",
+          "DSCI"
+        ],
+        "status": "Contained & Disclosed",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Forensic audits and access hardening conducted; major milestone in Indian high-tech supply-chain extortion."
+      },
+      "recommended_actions": [
+        "Current and former Tata Electronics employees should watch for targeted HR/passport-related phishing and enable MFA on personal accounts.",
+        "Suppliers should verify all engineering or invoice email updates through secondary channels."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "regulator",
+          "publisher": "Data Security Council of India (DSCI)",
+          "title": "DSCI Threat Report — June 2026: Tata Electronics Cyber Incident",
+          "url": "https://www.dsci.in/files/content/advisory/2026/Threat%20Report%20-%20June26.pdf",
+          "published_date": "2026-07-01"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "Tata Electronics, SBI, Reliance Infra and more: Major cyberattacks that hit India in 2026",
+          "url": "https://www.livemint.com/cio/opinion/tata-electronics-sbi-reliance-infra-and-more-major-cyberattacks-that-hit-india-in-2026-291797317009821.html",
+          "published_date": "2026-12-15"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kavach Privacy Tracker",
+          "title": "630+ GB / 204K+ Files Leaked: Tata Electronics Supply-Chain Breach",
+          "url": "https://kavachprivacy.in/india-data-breach-tracker",
+          "published_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "cbse-reevaluation-portal-ddos-2026-06",
+      "organization": "CBSE (Re-evaluation Portal)",
+      "aliases": [
+        "Central Board of Secondary Education"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Education / Research",
+      "sector": "Education",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-06-02",
+        "end": "2026-06-02",
+        "display": "2 Jun 2026",
+        "precision": "day"
+      },
+      "discovered_date": "2026-06-02",
+      "reported_date": "2026-06-02",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Service Disruption Only"
+      ],
+      "data_fields_exposed": [
+        "Distributed Denial-of-Service (DDoS) disruption impacting student re-evaluation portal availability"
+      ],
+      "data_confirmed_unaffected": [
+        "Student exam result records and personal databases (availability disruption only)"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "no"
+      },
+      "records_affected": {
+        "count": 0,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "0 data exposed (DDoS outage)",
+        "unit": "records",
+        "is_estimate": false
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "DDoS / Bot Attack",
+      "threat_actor": null,
+      "summary": "The Central Board of Secondary Education's (CBSE) online exam re-evaluation portal suffered a confirmed DDoS attack on 2 June 2026 during peak post-result student application traffic, disrupting portal availability without reported data theft.",
+      "timeline": [
+        {
+          "date": "2026-06-02",
+          "label": "Portal Disrupted",
+          "detail": "DDoS attack degraded access to the CBSE re-evaluation portal during student submission windows."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "CBSE",
+          "NIC"
+        ],
+        "status": "Contained & Disclosed",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Availability incident with no reported student data exfiltration."
+      },
+      "recommended_actions": [
+        "Students should submit re-evaluation fees exclusively on official cbse.gov.in domains and ignore third-party 'fast-track result' portals."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Observatory (16sectors)",
+          "title": "CBSE Re-evaluation Portal DDoS (India) — 2 Jun 2026",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "rajagiri-hospital-ransomware-claim-2026-03",
+      "organization": "Rajagiri Hospital",
+      "aliases": [
+        "Rajagiri Hospital Aluva"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Healthcare Provider",
+      "sector": "Healthcare & Pharma",
+      "state_ut": "Kerala",
+      "breach_date": {
+        "start": "2026-03-15",
+        "end": "2026-03-15",
+        "display": "Mar 2026 (Claimed)",
+        "precision": "month"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-03-20",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-03-20",
+        "last_checked": "2026-12-31",
+        "checks_performed": 42,
+        "disclaimer": "Unconfirmed ransomware claim: Logged from threat-intelligence monitoring without official confirmation from Rajagiri Hospital. Actively monitored for confirmation or retraction."
+      },
+      "data_categories": [
+        "Health / Medical",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Reported ransomware claim — scope and authenticity unconfirmed"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": null,
+      "summary": "A ransomware incident targeting Kerala-based Rajagiri Hospital was logged in March 2026 threat-intelligence trackers. No official confirmation from the hospital has been publicly documented yet.",
+      "timeline": [
+        {
+          "date": "2026-03-20",
+          "label": "Claim Logged",
+          "detail": "Reported ransomware claim recorded in threat monitoring; placed under active verification watch."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Excluded from confirmed totals while unverified."
+      },
+      "recommended_actions": [
+        "Note this entry is unconfirmed; patients should still ignore unsolicited calls requesting medical record or insurance OTPs."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "The Observatory (16sectors)",
+          "title": "Rajagiri Hospital — reported ransomware incident (Mar 2026)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "glenmark-pharma-ransomware-claim-2026-02",
+      "organization": "Glenmark Pharmaceuticals",
+      "aliases": [
+        "Glenmark Pharma"
+      ],
+      "listed_ticker": "NSE: GLENMARK",
+      "vendor_involved": null,
+      "org_type": "Listed Company",
+      "sector": "Healthcare & Pharma",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-02-12",
+        "end": "2026-02-12",
+        "display": "Feb 2026 (Claimed)",
+        "precision": "month"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-02-18",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-02-18",
+        "last_checked": "2026-12-31",
+        "checks_performed": 46,
+        "disclaimer": "Unconfirmed ransomware claim: Logged in external threat trackers with no corroborating NSE/BSE Reg 30 filing or official company confirmation. Actively monitored and subject to removal if refuted."
+      },
+      "data_categories": [
+        "Corporate / IP",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Reported ransomware claim — unconfirmed by Glenmark Pharmaceuticals"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": null,
+      "summary": "A ransomware claim involving Mumbai-headquartered Glenmark Pharmaceuticals surfaced in February 2026 threat feeds. No public confirmation or exchange disclosure has corroborated the claim; automated monitoring remains active.",
+      "timeline": [
+        {
+          "date": "2026-02-18",
+          "label": "Claim Logged",
+          "detail": "External threat monitor recorded an unconfirmed ransomware claim referencing Glenmark Pharmaceuticals."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Monitoring NSE/BSE Reg 30 filings and company press releases for confirmation or refutation."
+      },
+      "recommended_actions": [
+        "Treat this claim as unverified; check official NSE/BSE corporate filings for authoritative disclosures."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "The Observatory (16sectors)",
+          "title": "Glenmark Pharmaceuticals — reported ransomware incident (Feb 2026)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "indian-gov-academic-apt-campaign-2026-01",
+      "organization": "Indian Government & Academic Institutions (APT Campaign)",
+      "aliases": [
+        "CSIS Jan 2026 India Campaign"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Multi-Entity / Ecosystem",
+      "sector": "Government & Public",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-01-05",
+        "end": "2026-01-25",
+        "display": "Jan 2026",
+        "precision": "month"
+      },
+      "discovered_date": "2026-01-15",
+      "reported_date": "2026-01-28",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Government / Citizen Records",
+        "Credentials / Auth"
+      ],
+      "data_fields_exposed": [
+        "Targeted spear-phishing and credential-harvesting campaign against Indian government and academic portals"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "no",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Multiple institutions targeted",
+        "unit": "institutions",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Phishing / Credential Compromise",
+      "threat_actor": "Pakistan-aligned APT",
+      "summary": "In January 2026, a Pakistan-aligned threat group launched a coordinated spear-phishing and intrusion campaign targeting Indian government agencies and academic institutions, documented in CSIS cyber incident reporting.",
+      "timeline": [
+        {
+          "date": "2026-01-28",
+          "label": "Campaign Documented",
+          "detail": "Threat intelligence and CSIS significant cyber incidents tracking documented the campaign targeting Indian government and academic networks."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "yes",
+        "sebi_lodr_disclosed": "N/A",
+        "authorities": [
+          "CERT-In"
+        ],
+        "status": "CERT-In Notified",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Tracked in public cyber-espionage incident registries."
+      },
+      "recommended_actions": [
+        "Government and university personnel should enforce hardware MFA on .gov.in and .ac.in email accounts and avoid opening unexpected ZIP/PDF attachments."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Observatory / CSIS Significant Cyber Incidents",
+          "title": "Pakistan-aligned hacking campaign targeting Indian government and academic institutions (Jan 2026)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "continental-controls-ransomware-claim-2026-01",
+      "organization": "Continental Controls Ltd",
+      "aliases": [
+        "Continental Controls"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Manufacturing & Industrial",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-01-14",
+        "end": "2026-01-14",
+        "display": "Jan 2026 (Claimed)",
+        "precision": "month"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-01-20",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-01-20",
+        "last_checked": "2026-12-31",
+        "checks_performed": 50,
+        "disclaimer": "Unconfirmed ransomware claim: Logged from threat-intelligence feeds without public confirmation from Continental Controls Ltd. Actively monitored and automatically removed if refuted."
+      },
+      "data_categories": [
+        "Corporate / IP",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Reported ransomware claim — unverified by company"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": null,
+      "summary": "A ransomware claim naming Mumbai-based thermal protector manufacturer Continental Controls Ltd appeared in January 2026 threat-intelligence feeds. No official confirmation or newsroom corroboration has emerged; automated status monitoring continues.",
+      "timeline": [
+        {
+          "date": "2026-01-20",
+          "label": "Claim Logged",
+          "detail": "External threat-intelligence feed logged an unconfirmed ransomware claim for Continental Controls Ltd."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Excluded from confirmed headline totals until verified."
+      },
+      "recommended_actions": [
+        "Treat unconfirmed ransomware claims with caution pending company confirmation or official disclosure."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "The Observatory (16sectors)",
+          "title": "Continental Controls Ltd — reported ransomware incident (Jan 2026)",
+          "url": "https://www.16sectors.org/lists/country/india/2026",
+          "published_date": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

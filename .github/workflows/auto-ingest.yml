@@ -1,0 +1,44 @@
+name: Auto-Ingest & Monitor India Breaches
+
+on:
+  schedule:
+    # Runs every 4 hours to discover new Indian breaches and re-check unconfirmed claims
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingest-and-monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Run automated collectors & claim status monitor
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RANSOMWARE_LIVE_API_KEY: ${{ secrets.RANSOMWARE_LIVE_API_KEY }}
+        run: npm run ingest
+
+      - name: Validate updated dataset & build site
+        run: |
+          npm run validate
+          npm run build
+
+      - name: Commit and push verified updates
+        run: |
+          git config user.name "wheres-my-data-bot"
+          git config user.email "bot@wheresmydata.in"
+          if git diff --quiet data/breaches.json data/dismissed.json; then
+            echo "No dataset changes detected."
+            exit 0
+          fi
+          git add data/breaches.json data/dismissed.json
+          git commit -m "chore(data): automated breach sync & claim verification ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push
