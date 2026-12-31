@@ -9,35 +9,55 @@ interface FeedSource {
 }
 
 const RSS_FEEDS: FeedSource[] = [
-  // Targeted Google News India queries (high recall across all Indian newsrooms & exchange filing coverage)
+  // 10 Dedicated Google News India RSS Feeds (high recall across Indian & global press, updated continuously)
   {
-    name: 'Google News India — Data Breaches',
+    name: 'Google News RSS — India Data Breaches',
     url: 'https://news.google.com/rss/search?q=%22data+breach%22+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en',
     indiaSpecific: true,
   },
   {
-    name: 'Google News India — Cybersecurity Incidents & Disclosures',
+    name: 'Google News RSS — Cybersecurity Incidents & Notices',
     url: 'https://news.google.com/rss/search?q=(%22cybersecurity+incident%22+OR+%22security+incident%22+OR+%22security+notice%22)+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en',
     indiaSpecific: true,
   },
   {
-    name: 'Google News India — Ransomware & Cyberattacks',
+    name: 'Google News RSS — Ransomware & Cyberattacks',
     url: 'https://news.google.com/rss/search?q=(ransomware+OR+cyberattack)+India+(bank+OR+hospital+OR+SEBI+OR+CERT-In+OR+company)+when:14d&hl=en-IN&gl=IN&ceid=IN:en',
     indiaSpecific: true,
   },
   {
-    name: 'Google News India — SEBI Reg 30 & Exchange Cyber Filings',
+    name: 'Google News RSS — Banking Outages & Suspected Cyberattacks',
+    url: 'https://news.google.com/rss/search?q=(bank+OR+UPI+OR+netbanking+OR+iMobile)+(%22DDoS%22+OR+%22cyberattack+suspected%22+OR+%22cyber+incident%22+OR+%22unauthorised+transactions%22)+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en',
+    indiaSpecific: true,
+  },
+  {
+    name: 'Google News RSS — SEBI Reg 30 & Exchange Cyber Filings',
     url: 'https://news.google.com/rss/search?q=(%22Regulation+30%22+OR+%22exchange+filing%22+OR+%22stock+exchanges%22)+(%22cybersecurity%22+OR+%22data+loss%22+OR+%22unauthorised+access%22)+India+when:30d&hl=en-IN&gl=IN&ceid=IN:en',
     indiaSpecific: true,
   },
   {
-    name: 'Google News India — Major Indian Tech & SaaS Breaches',
+    name: 'Google News RSS — Major Indian Tech & SaaS Breaches',
     url: 'https://news.google.com/rss/search?q=(Zoho+OR+Freshworks+OR+%22Info+Edge%22+OR+Infosys+OR+TCS+OR+Wipro+OR+Razorpay+OR+Paytm+OR+PhonePe+OR+Flipkart+OR+Swiggy+OR+Zomato)+(%22data+breach%22+OR+%22security+incident%22+OR+cyberattack)+when:30d&hl=en-IN&gl=IN&ceid=IN:en',
     indiaSpecific: true,
   },
   {
-    name: 'Google News India — Parliament / Police FIR / CERT-In Breach Updates',
+    name: 'Google News RSS — Aadhaar, PAN & Dark Web Leaks',
+    url: 'https://news.google.com/rss/search?q=(Aadhaar+OR+PAN+OR+%22dark+web%22+OR+%22data+leak%22)+India+(breach+OR+leaked+OR+exposed)+when:21d&hl=en-IN&gl=IN&ceid=IN:en',
+    indiaSpecific: true,
+  },
+  {
+    name: 'Google News RSS — Healthcare, Telecom & Critical Infra',
+    url: 'https://news.google.com/rss/search?q=(hospital+OR+pharma+OR+telecom+OR+airport+OR+power+OR+electricity+OR+portal)+(ransomware+OR+%22data+breach%22+OR+cyberattack)+India+when:21d&hl=en-IN&gl=IN&ceid=IN:en',
+    indiaSpecific: true,
+  },
+  {
+    name: 'Google News RSS — Parliament, FIR & CERT-In Updates',
     url: 'https://news.google.com/rss/search?q=(%22Lok+Sabha%22+OR+%22Rajya+Sabha%22+OR+%22CERT-In%22+OR+%22Cyber+Crime%22)+(%22data+breach%22+OR+%22cyberattack%22)+India+when:21d&hl=en-IN&gl=IN&ceid=IN:en',
+    indiaSpecific: true,
+  },
+  {
+    name: 'Google News RSS — Suspected Incidents & Official Denials',
+    url: 'https://news.google.com/rss/search?q=(%22suspected+cyberattack%22+OR+%22alleged+data+breach%22+OR+%22denies+data+breach%22+OR+%22not+a+cyberattack%22+OR+%22refutes%22)+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en',
     indiaSpecific: true,
   },
 

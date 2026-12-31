@@ -2,11 +2,122 @@
   "metadata": {
     "version": "1.0.0",
     "last_updated": "2026-12-31",
-    "last_pipeline_run": "2026-12-31T12:20:00Z",
+    "last_pipeline_run": "2026-12-31T12:32:00Z",
     "coverage_start": "2026-01-01",
     "notes": "Publicly documented Indian cybersecurity breaches and actively monitored unconfirmed claims from 1 January 2026 onward. Confirmed KPIs exclude unconfirmed claims."
   },
   "breaches": [
+    {
+      "id": "icici-bank-imobile-ddos-suspected-2026-12",
+      "organization": "ICICI Bank",
+      "aliases": [
+        "ICICI Bank Limited",
+        "iMobile Pay"
+      ],
+      "listed_ticker": "NSE: ICICIBANK",
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-12-31",
+        "end": "2026-12-31",
+        "display": "31 Dec 2026 (Suspected)",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-31",
+      "reported_date": "2026-12-31",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-31",
+        "last_checked": "2026-12-31",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed cyberattack / DDoS disruption: Thousands of ICICI Bank customers reported iMobile app and net banking failures on 31 Dec 2026, with some users sharing login error screenshots displaying \"DDoS Attack Detected from Requestor\". ICICI Bank has not officially confirmed a cyberattack or data breach. Actively monitored every 4 hours via NSE/BSE filings and Google News RSS — will be promoted to Confirmed if verified or automatically removed if confirmed to be a non-security technical glitch."
+      },
+      "data_categories": [
+        "Service Disruption Only",
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Widespread iMobile app and internet banking login/transaction disruption reported on 31 Dec 2026 (Downdetector spike: ~58% mobile app, ~17% login, ~13% online banking)",
+        "Some customers encountered a \"DDoS Attack Detected from Requestor\" alert; no customer data theft confirmed"
+      ],
+      "data_confirmed_unaffected": [
+        "No confirmed unauthorized account access or customer data exfiltration reported"
+      ],
+      "sensitive_ids_exposed": {
+        "aadhaar": "no",
+        "pan": "no",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unconfirmed (digital outage / DDoS alert)",
+        "unit": "users",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": true,
+      "breach_vector": "DDoS / Bot Attack",
+      "threat_actor": null,
+      "summary": "On 31 December 2026, thousands of ICICI Bank customers reported widespread disruptions accessing the iMobile app and internet banking, with multiple users sharing screenshots displaying a \"DDoS Attack Detected from Requestor\" error. ICICI Bank has not officially confirmed whether the outage stemmed from a cyberattack or technical error; automated status monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "label": "Outage & DDoS Alert Reported",
+          "detail": "Downdetector complaints spiked around noon IST as iMobile and net banking users reported login failures and \"DDoS Attack Detected from Requestor\" prompts."
+        },
+        {
+          "date": "2026-12-31",
+          "label": "Status — Unconfirmed (Actively Monitored)",
+          "detail": "ICICI Bank has not issued a SEBI Reg 30 filing or confirmed a cyberattack; entry placed under 4-hourly automated monitoring."
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [
+          "RBI"
+        ],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Excluded from confirmed KPI totals until ICICI Bank or a regulator confirms a cybersecurity incident."
+      },
+      "recommended_actions": [
+        "Wait for official updates from ICICI Bank before retrying pending credit card or UPI payments so you do not accidentally duplicate transfers.",
+        "Check transaction reference numbers on third-party payment apps; under RBI Digital Payments directions, banks face auto-compensation rules for delayed reversals of failed transactions.",
+        "Beware of fake ICICI Bank support numbers or phishing links on social media during outages."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "ICICI Bank app down: What the 'DDOS Attack Detected' error means and what to do now",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-down-what-the-ddos-attack-detected-error-means-and-what-to-do-now/articleshow/137194386.cms",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV",
+          "title": "ICICI Bank Outage: App Services Hit, Cyberattack Suspected — What We Know",
+          "url": "https://www.ndtv.com/business-news/icici-bank-app-down-imobile-login-issue-net-banking-outage-ddos-attack-alert-online-transactions-12534302",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Business Standard",
+          "title": "ICICI Bank customers report issues accessing digital banking services",
+          "url": "https://www.business-standard.com/industry/banking/icici-bank-internet-mobile-banking-outage-imobile-app-service-disruptions-cybersecurity-126123100480_1.html",
+          "published_date": "2026-12-31"
+        }
+      ]
+    },
     {
       "id": "zoho-corporation-customer-records-2026-12",
       "organization": "Zoho Corporation",

@@ -125,13 +125,21 @@ async function run() {
     const hasExplicitNewsConfirm = cluster.some(
       (s) => s.tier === 'news' && EXPLICIT_CONFIRM_RX.test(`${s.title} ${s.snippet}`)
     );
+    const isExplicitlySuspected = cluster.every(
+      (s) =>
+        s.tier === 'threat_feed' ||
+        /\b(suspected|alleged|unconfirmed|fears surface|not confirmed|yet to confirm)\b/i.test(
+          `${s.title} ${s.snippet}`
+        )
+    );
 
     const record = await buildBreachRecordFromSignal(primary);
 
     // Determine verification status rigorously:
-    // - Official filing / HIBP / >=2 independent newsrooms / explicit disclosed confirmation => Confirmed
-    // - Threat-feed only or uncorroborated single rumor => Unconfirmed — Claimed (with mandatory disclaimer)
-    const shouldConfirm = hasOfficial || uniqueNewsrooms.size >= 2 || hasExplicitNewsConfirm;
+    // - Official filing / HIBP / (>=2 independent newsrooms or explicit confirm, unless all coverage says suspected/unconfirmed) => Confirmed
+    // - Threat-feed only, single rumor, or explicitly suspected/unconfirmed news => Unconfirmed — Claimed (with mandatory disclaimer)
+    const shouldConfirm =
+      hasOfficial || (!isExplicitlySuspected && (uniqueNewsrooms.size >= 2 || hasExplicitNewsConfirm));
     if (shouldConfirm && record.verification_status !== 'Confirmed') {
       record.verification_status = 'Confirmed';
       record.claim_monitoring = null;
