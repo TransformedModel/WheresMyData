@@ -41,6 +41,31 @@ const idMatrix = [
   { name: 'Bank / UPI / Card', ...formatFlag(breach.sensitive_ids_exposed.financial_upi_card) },
   { name: 'Credentials / Auth', ...formatFlag(breach.sensitive_ids_exposed.credentials) },
 ];
+
+const repoUrl = 'https://github.com/TransformedModel/WheresMyData';
+const issueParams = new URLSearchParams({
+  title: `[Update / Refutation] ${breach.organization} (${breach.id})`,
+  body: [
+    `### Incident Reference`,
+    `- **Organization:** ${breach.organization}`,
+    `- **Incident ID:** \`${breach.id}\``,
+    `- **Current Status:** ${breach.verification_status}`,
+    ``,
+    `### Type of Submission`,
+    `- [ ] Official Confirmation / Regulatory Filing (NSE/BSE, CERT-In, RBI, DPDP)`,
+    `- [ ] Official Denial / Refutation (request removal to \`data/dismissed.json\`)`,
+    `- [ ] Correction (record count, affected data fields, dates, or attribution)`,
+    `- [ ] Additional Authoritative Source`,
+    ``,
+    `### Authoritative Public Source URL(s)`,
+    `*(Please include a verifiable public URL — exchange filing, official press release, CERT-In advisory, or reputable news report. Do NOT include leaked data or dark-web links.)*`,
+    `- `,
+    ``,
+    `### Details`,
+    ``,
+  ].join('\n'),
+});
+const updateIssueUrl = `${repoUrl}/issues/new?${issueParams.toString()}`;
 ---
 
 <Layout
@@ -293,10 +318,12 @@ const idMatrix = [
           </p>
           <a
             class="btn"
-            href={href('/about/#corrections')}
+            href={updateIssueUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             style="margin-top: 12px; width: 100%; justify-content: center;"
           >
-            Submit Update / Refutation
+            Submit Update / Refutation ↗
           </a>
         </div>
 
