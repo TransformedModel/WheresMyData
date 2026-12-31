@@ -2,7 +2,7 @@
   "metadata": {
     "version": "1.0.0",
     "last_updated": "2026-12-31",
-    "last_pipeline_run": "2026-12-31T12:32:00Z",
+    "last_pipeline_run": "2026-12-31T21:40:12.769Z",
     "coverage_start": "2026-01-01",
     "notes": "Publicly documented Indian cybersecurity breaches and actively monitored unconfirmed claims from 1 January 2026 onward. Confirmed KPIs exclude unconfirmed claims."
   },
@@ -32,7 +32,7 @@
         "active": true,
         "first_seen": "2026-12-31",
         "last_checked": "2026-12-31",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed cyberattack / DDoS disruption: Thousands of ICICI Bank customers reported iMobile app and net banking failures on 31 Dec 2026, with some users sharing login error screenshots displaying \"DDoS Attack Detected from Requestor\". ICICI Bank has not officially confirmed a cyberattack or data breach. Actively monitored every 4 hours via NSE/BSE filings and Google News RSS — will be promoted to Confirmed if verified or automatically removed if confirmed to be a non-security technical glitch."
       },
       "data_categories": [
@@ -114,6 +114,20 @@
           "publisher": "Business Standard",
           "title": "ICICI Bank customers report issues accessing digital banking services",
           "url": "https://www.business-standard.com/industry/banking/icici-bank-internet-mobile-banking-outage-imobile-app-service-disruptions-cybersecurity-126123100480_1.html",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Indian Express",
+          "title": "ICICI Bank site, app down, bank dismisses claims of cyberattack - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGpqSGdrT01OUWJHNEJZWUdVTVk4c2wtX214LXBqdlY0OGI3OWZpZXRLY1Y5N2Z0bWdMa3V0ZnpBT2pSZGFZR2h2cHBuS3IxZXNWdUJZM0VBYzJXVGROWjNmOXBpOGlTcUdHcEl0UEhabWNoQVk3cE9icUp1aV9hdnJPekNKcnp3WWdvS2t4ZHl3dWFqY3JiV0JVcVJQSWNXUllvYmoxeGZlV04wdkdz0gG2AUFVX3lxTE5NS2NZcERuSERsQ2tnVmhLR0haWnhhaVJoSjdYei1hUWx2Z2xqRjZueF9SaGxOMHgyRGc3QkF4cmNHZi16RS12QjBKN1M4ZnpVZ2Y5UWNyQTZzS2ZnZk43NnFMeUNhb0h2cFlQU1IxZ2ExUEllRWIyZk12M25IQ05UMU1HbWdJc1FQaDA2OHVYeFNSUUhDWU9MUktHVFU3NkstUG5FSEc3dGoxZnkxVzBBVkhuaU5R?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Hindu — Business",
+          "title": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
+          "url": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
           "published_date": "2026-12-31"
         }
       ]
@@ -224,6 +238,524 @@
           "title": "Zoho says hackers accessed customer contact details and billing records",
           "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/",
           "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Fortune India",
+          "title": "Zoho data breach: Social engineering attack compromises two employee accounts, customer records copied - Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLVYyRXhyNUtNMmhkMkdhTUVNcTRSVnVlUWhhM1ZWeW44a0Q5aUxZQjZLRjB6N1A0c050a3NzdmNiSDNoNnRvbGZ6N1RZc21BRmFaUTJwV0tPUmIzSUtWd3RSMm8yYWJhZHNYcEMteW14VUFrUmt6RmgtT0h4dEVPbDc4YUxXdDEwOGFVcmk5bjByaWU1U1FHUVJqaXgzVE9qbG9FbzRaLUpMU3pWdWRuVTRYQWtwQ1VZaUhZUk1tcE0wRmlqUFZsUmxSMllEbmdHZHhkXzN6dENubnRIaHFtNtIB7gFBVV95cUxPWlJXZlJFTXNnR1k1RUF0LW81NWFqVlpaQ2pUd3IySU9UcXNtdllNVTJvYnNmak1XWi1rcHY3dXhjSnBXMFBNS1gzUldycnRPTVJQdUVXN1pwd041OUNFUzNfVDRObkx4aVJSWGFrX25lV1dYd1RqN0RxR3o5N3h0Ym95dzh4Sk1GdmFUay1TQVZNTHFRSXRpN3BKWm9rSmpRNTBsSlNULTFzTTE4cU1wMXFmWW9MZ3NISFFDOTFOWHJVOUN1bGk4ZXlQekUwckRqcm1rVllkeTJIYTdla0JObEpVbnF2MlVjbDg0SV9n?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Indian Express",
+          "title": "Zoho says hackers accessed customer contact details and billing records in cyber attack - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnZvay1yZU9CbFBtZTBJVnlDWHRWQ1djQlRiT0NCTFlQcDRPQVJqcVlXUnBhWkZockZxZkVwRVFmWm92TEVoRElpUTlIdnRNRldoVHhLY1lnYzZtenQxUURMamVBNm9Ta09sSHBkWThBVGlJcW9XcDBsVXI0TWRPTEg4TDViQkE1eTNVUGVVYTZrWlQ5M1ZnSDFmeXAtSDlpSWtBTHJIRzJyS2tJODlfaHRYUXhESG1m0gG_AUFVX3lxTE5wMXVmc1FPY2kwLThrbzhnLUlHaGVtSnZ2VE1YZlFIa0RxTm5lbUdBY19ubVg5c21qNV8xTXJHaXlDRm9VQXBpNTY1cUJWZTlES28xOEkwVVVsaXMxVzE2ZFgtVVlRemNsa09Ybk1aNll6dWFoMDBTUUIzVWJJN0tzaWdlYnFuY21jUDNxVDFMU1gyalVlVW9qN1lTeXd5dVQ5YkhUbDZzLTJQTnVQZHpIdUhGdkprcFB6R0hXZHJJ?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Zoho hacked, company wants everyone to read its full security notice; says: Two employees... - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPY0hWZXhHVHFXMGw5OVZyNzJSNzZPY2lWUXoyS3ZPSlF0RkpmZWtJcnNCSWpuSW1yUEN2Sjk3X1paY2Z1ZEwxWllXdjkyOFA3UVVjellrVXVaSll5dnpzZDBQOThJRUJIbzY5MU1iUTQzRUdWMlpKTFREYzVzT1Flbml0UnZzWmpBengzaVM4ekpaNU9ydzhqYXZrdmNlTUg0MlFzVUpiMkVMd1hPYlFZV1VYX3Nzc1BlajdDcXNyWHZ2cm5pdno4TFE5WkY3ektmUU9NRGpISlU5d3dTUjdianFxLWZqMXpQZEE2TjBKY0hZZTFabWpLWmpPXzJ0MFnSAYQCQVVfeXFMTWRFWnBsZ1VuQzdfMk9iUmVPZjdpbHprV29lX3dPZmFkSmp1OUdta1ZXUDdsRVZiSGtRUFdsaU8tMDhDSUh0MXZqbnZJVWJCSDhNc3hzOWZhVHJ3dzhpN0tTSTl4aHJTTUt2TDUtUjNTVEh0bm5tcnlNOEV3YmEyZmhsUGF2Tm9nZ212M1dwUmRKcnc3NS1CYVFQbzhwa0NmaVlSR1ZRZTI4OVRzblVkUFpaYUFMeDd4Mi0tYmJiZDNPWDcxWlRSQ0FWWDRVYkdqQnVralNMVHVoNHVUUjRZZTMxNmlZZXg4ZWlpWXF3RFdwUV9IZ2dJQXhtSUZLTWtMWGQxZ0k?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Analytics India Magazine",
+          "title": "Zoho Suffers Data Breach After Social Engineering Attack Tricks Employees - Analytics India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjJlOUhBUmV6SEpscU5oem5GR2FYcnBUVmNlbVBod1RmNHhtS21xVUZ2UlNhZjhic0plbjMwN3RSMVE5anFVMHBkdmxLS1ptWXpyZDFPdVAtZEl0dG1xaDVwLVVnY011Z3puVGtHRGlYNWVoVWRId1JYenRXeS1UN0ZlSi1ackxJSlhiTjRLenNLWGRYbkRjYy04c1dLbjRYWlI2Y1ZmTXFicWpxQmpwRll3?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Instagram",
+          "title": "Zoho was hit by a data breach after attackers compromised two employees' accounts through a social engineering attack. The copied information may include customers' names, job titles, email addresses, phone numbers, company details, subscription and re - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81ZlNKSVRPMndPblhrZU9YYkE2MDJra3RxVFdHb2RCMXNYbzJUUGg5Nk51ZTJFMTg5WTZlMldyLWJPaWhoZmo5bHdMWFJtbG1jVmc?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Zoho reports security incident, says two of its employees fell victim to a social engineering attack - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNTWk2RkxaNHp4dGRVblRvVmxRaHY4ZjVOLS13ejVEQkZiWjZRaFRwT2tDWVAwQUxrUzBnUFJybkktVVFOT2xwNzM0c1BRWXZKZWVYTEVPYWVBQzVOVGZXanAtS2J3cTFPTnJvV1pYeFM2elVmMkRiaXk3azFvT2JuZE1IckhycWVyaERaNkFDVzdoTVpmbWRyM2tiZkJaQlhWcnZUR1NQU2RjWS1SYzJIZHZYNENmTGxXNGRYbTJ1TWNOSDFwcU1CY3RKSnhNQ2ZicFdscUJudEEtblF0VHRvYXVRNm1iV1pSUzRQSEdtNzl1VEwzc1o2S0ZXOWlIcmZwR3NoTExkM0x6WGV0aW9rbVU1a9IBmAJBVV95cUxPb1kzc0p2bTlKMGQ5Q2RpOXRtQ0E1OVRETGtaMGxOS1B4N0I4V19YMFNYQy1LeEhzTlpIV2J2MVo0VGE0YUhSZ3h2ZmF2RjVDR1NBY1E0akdTZlpWTGRza0pMU3ZLa05Md1R2Q0VHU1BfMmE5T1J0QUEzQUQySDhtLWhYOV9reVpidmM4Yy03dE9SRlpTbUkzR0l5Rm9JQnNGQ0QwOTB1cW5QOV9GdFBrbURGa0Ftd1ZtcFlKUno2S2tzVVZYaFJFdXdBYjlGV2lFNllGWE9fQnFVUXNXX1hqTl8xYWxaWVE0RWZNZU13MWpTd3U1Qy03aGN6djhCQlAwdy1JMmFiV0dvclBwSm9vRDhIVmdpVS1m?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "YourStory.com",
+          "title": "Zoho hit by data breach, customer logins unaffected - YourStory.com",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PZzhkTml5QmJkQ3lfdEp1UjBLTllQSGJxaDhOaGJzbFhOZXFkWDB3NFZnMmhxUkEzRDRPdTZ1NXNtMldnaDZweExhVGx4cWgyTEpTVGFPeVo4RVFPRl9iUHpJSjJrZw?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Business Standard",
+          "title": "Zoho security incident: Employee accounts breached, application data safe - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnVrbVNUSkM5MkkwYTJQUHdUZ3pNTzJ0OFIzV2NDRkdLR0pzejJxYVZRc05zVllvOGQzQ2tadTM3TU5LV2NqeHBDYXJUSFpUSDBRcW5WYnQzLXVRLUt3TGJILVcyM1JvaDYxMko4NWRvdDJTS2h1cldLYkoyNXNIdURpN3ZVVS01SWIzNU5NWHBXUnRCVHRJX1hUNll3SEJURVJjalYxV3ZqZTZJRWVuVG9Oc3ctNnBBSnZIYzk3eExpOFBfVEIwMWxiZncwYjkwZGIwUtIB2gFBVV95cUxNcU9TYk5kclprVkZWaUI1bThhdU9BcldVM05CM2JwTjQ2RWtLNUQwTS1qcm02UzdwSUt3Y3VhSm9kamd2ektzQzlrREQzYVBzNTU2bmRNdzRWNHRoUG5NOEFQUnNRV3pIbGNGSFBsRUk5ZkExVHd5U0ktc2Zvb3VzYXp4blFnUzZESkx1TGVYbHlQYnhVVktrX1dXcE1OYjFQYl9FREJKeFFSa2pLTUdMVC01dXpEZ3YzTmZyNWFULXBtWnFpTnJaRzBLX3NmV01zRG8xdVVWWjVaQQ?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "BusinessLine",
+          "title": "Zoho discloses security incident involving customer information - BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcDFpY0c2RUYyc2ZEWTVlc21xQ3NRalA3MXk0NkptdXdoOFRXczZ5Q0hNdVFkanFxYmNGOVpNdnRWbm1KR2RBcUN3VUp3bGVBcDZlNTVfVzlFc3Bsek9xY3N5VWwxcUtlNGotMlpVeUZwdGRNMW9YZkRrSnl3eTRQRnliRC04RmxJRkJqLWoxZVlRVnJpaXFmMWRselZ3VHNEVWVNb2xXdDFmcTdVZEZyUGltZUVlZlRQQnlxYzY1cnUyMkxrN1F6OS1B0gHQAUFVX3lxTE5wMWk5U2l6bWVfVHR0YWNDX3RyUjZGQUZTdnJiN0FrRl9PVFBvdWM0MHFpVTVPd0lleTMyX2dKM2JDWlRnSG5jU3prSzdpeTc2aUdwWV96ZnNBbU1QZGhxZlNFbF90SXVqUFNOWUlKZkQ3NlNCMVYzUnNLUG1RX3A5aWpVYThSb2doLVc1bkstbndTay1TRzJhTUw0dXhLbkFfUHUzeEYwSlRBVmNCc1JlSU9Qb21TUEhMT1dGQmdSQkJPYmthTzE0NlRUMzliaHY?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Hindu",
+          "title": "Zoho reports data breach, says customer passwords not exposed - The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmhtdGVLRXdXZE5US0llQ3RfRVdzc1Q5aTE5ZDVEem1pUndxZHp2UHp4dkZuWG9wakd0UE16aWh3QUpCSGhhRjBNZ2NoeGZybGNVQjVXTUs3OC1xWkZJZkxReHBralZkaGh1VU9XcXc2RnBZc2VSSGNpNTRTWVl0U0VkWFBhdnlHX2pEMUZJY1VadVdOVWlZZlVfWnVFWEpiX2xiYUxYRzdBNkNQMUNYdUcxaEhPQ3JuaFhXUXAtRlDSAccBQVVfeXFMUGtHVEF1dzZTY1hZZFhFck9fVmpEVUwxVnYtMThtUXdKSDZjU1BtUTludHJlOUxreFU1V3NIdVRyakJKQ05BaV9iSjY5Y21Kd0RrWWpRNk4wa2RDbjVKeXhwOHpvVk9Ca05uaHpnNW53c1V1ZTRqVTlGVTQteEdETWFrcGVIa3lZdHlVYlhmTVY0eXNGZEV6MnV4UmRMYTZjUHkya2J5TDc3d2tlZWI4QUZNVU5CclBCZW5GR3ZDZXlTb3VkM01DQQ?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "BleepingComputer",
+          "title": "Zoho confirms data breach after hackers compromise employee accounts - BleepingComputer",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUS1LU1NEejVfVHlxb3F4cVJLU25fSFNtUjc5Z0VkQkRMM195RnQ0dG0ya3A0bUQyUk43TS1nRnFXODVNQXVRLUlOU1VtVUtpRF9XclMyeTZtTzA1WU53T2dJTEpWMHYxcjZ1Y2RGaEtxbDRPbHlVUEtJeTBrZzVyMW5RZllVRXNDMVctaEs4cURoRUtGTGY2TC1TZUtYVHV2cGk0MHVqdDMtQXl4dVI5aHBNSG5TY2c?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The News Minute",
+          "title": "Zoho data breach: Hackers access customer records through employee accounts - The News Minute",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkZ2aEZDUzB2ZUdsYUwzNXlnOXJBN3REcXhnQXJRWm9KWnppclhZYV80aTVuRHNZNVQxZEJSd2hHYjBKcmg5bGpvT1RYbDM1cGU2XzhidlNneVhOZUZZM0UyU0MxalRzUzVuX3VhZHFmNnM1dVlsZFF4Ymt6ek01YXR0UnA3OEJxM1ZuNk1zNXl1SS1Fc1RrU0doZ1RFVGsza3hMOUlfb2ZybDBCTXc?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "CNBC TV18",
+          "title": "Zoho data breach: Hackers access customer records through two employee accounts - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWw4XzN1eElEcmotQ01oM0trN3VZTkd6TWlIVjFQMGktaXA5Wmx0dldSbzhYS0pxc3J4TXV6LXk5Q0g0VW9feVR6VDJWOTNIY2FaeTNkX2FMRVRqTXlYQURGZzRYNEZmajNpUVRjbEJkOThPbEFiTGtnTW5TcWF5ekd3eWUxQXI4VUpYXzhUYXVQcmZsYmd2MVNBcXpCQVdhSjZmVFczdGp1c0duQkoyMjVKTkFfTldLeEJhTG42TXJncW_SAcgBQVVfeXFMUE9pR1VEOHJqZVZuV3RzQ3RDbkNWTWxjOW1JREg0OXM4VXRaVVYyM0xJb19PaWtGcTg0eXFaRUUyQVQ4X1lCZEpsR2FwVHJhdTN4M21wRmFrYWkwbkFqbzJ4NnQtTWZhOXhvaHFIOV9aa1RPQ2dTQWRIeWNEM1lIRzV3YTR1MzVzX1RWMDY5MXBkb1NOTjloTWFMRWh5MlhBNG5xNW1vVUZkOU9WdVllcWZmVlA0ZEFVZk1uX3RycnJ2OXNWNTVKS2o?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Statesman",
+          "title": "Zoho confirms customer data exposure after cyberattack on employee accounts; warns of payment fraud - The Statesman",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjdoTkxvOHVkbGZ6dmRJTnVmRWZVZGs0bS1pOTJ1TUhOZVM4Tm1IU2l3aE1wTUo0WG14TjYwQ3VTZERkWnVOY091Wl9FbDdFUm1CYmZUR0lKVVZLMXBTT2dVTWl2eWtiYmZ0NFdlal9ucjRfQnNrbmNubnYxcWp4MHVwSVEyT2RHRkRjTkU3ckFTYkxVMXRINkxIeTZfbVRUX28wTFR1d1JlalA5OEYzOTBWOXNHWmhDMUhJQnZlMmNBNzBJeUhMQllDVWPSAdIBQVVfeXFMUGhfQ3luWHNfODN5RENHWFp0OFFDZ0YzSEtrT1QweEQ5ZmFtbHBnVGVTTVo0aXZFblNmdHVsNzV2cnk1Umxrbllkd3djRmJCZms3a1JzRHU5ck1jbTRJaVk2V2U0TWxZdHhXLWpLRzVLUERueHRhd3lwLVVZOUExTUtvU2djZE9UeTZXREdlMXdDUTFHS2s4T1dTWGVFUzY5Vl9WZDV1LS1xaFlvSnBmYkI3RDlHem5fUzVvVmZUdlhiOVNqWHdrMXY2bUpLczVlb2lR?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Deccan Herald",
+          "title": "Zoho Corp suffers data breach, customers' data exposed - Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXA3OWFLOWl3dW5aNDBXTmxfeU1PWmt4Zkx0ZUdQTTNpUVA0Rkt5V2JMcDY1bnRKWGI3WldnaTJLNnFEVmxvWno1VEp6XzRVZXUxNUNyM0pYai16OUdfV1JrZzJzclZhNElFemJ2RHlqanc5dC1xNnAxM21KeElRbmlEMkY2dHItWkNqM2lYMXpKX0ZyRU9tVjNDU2xjMVh4aXc?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "Zoho data breach: Customer names, emails, phone numbers and subscription details may be exposed - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdG1oMFJXcW5nVlZiY015X3lHOXJSYUpRN3lmOU1QaHlVcTYxU3J5T3FYZ3E4WWp6NkxucThhZ05KaWZselVJYndjZWh3Ymd1REdQM1Y3MWYyQnVJa2R4T2RHeTI0aXlXV3RJWmRVcUVIZDZfVzdHLUQtNU9JS2d2RW5EN0ZBUm1reDVMdFc2UGJaeW9wU0ttNlBld2I2Z3lyQ3BFUTh0dW9OT3pLN0VoU280Y2NydzZRcmZmNXZkaEUzMk9KT2Z1UXNiaE1NNUxodnE3LXhKQTdDaERFeExDVdIB5gFBVV95cUxNMzhVNnY3dTFpSXdBbk1BNUdBNXYzT2RQZmpSamJKNWtzazJoSENEWXMwZ1lHWk1yTmZPandPVWp4UDAtZ0twVjBuUWRlMVNIal9KNVJWcGpEOTlQVV9JMmg4UnJtQk1VYThIcnFiNXY0Q3NONlhLZkhsQTc1RndwM2RVWEJsSWJQNXNjamJXM0ItaEEyUzZOWWs5ZTFBRC1YaVdjOFhFQUd3MVM3dFRQUmJHREp3NmtrLW9MRWtveHcwdGY2eTlKM1NtZGpSMWE2VHdyUVNIdTFtNVZfTFR2RGJjcml3dw?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "Zoho reports security incident, says two employees fell victim to social engineering attack - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNMUdjM3BtN1FSdDFwdE5SS3JqTHNtRmw0UXItQzRuNElFWDRhV3lOU25PSU16S2Jqd2lreWtxUHlPQzVLckpJeS1QX2VTS0pOUERmNE9LMUJUNFpkOGtaaUZnWnBFVTJNckhUT0NlQy1TaXFKVlUzM05UNDhWR1Bid3ZVWWRuZXZaMXVtUkctV3RLNUpfa25rNUwwczRwakpCUmZFXzJHNk5lOTRqTE1TZHBZcU5TOExkR1lxQ1VibDFJYldua3AyQUVKNVVIRTNJVklma3JhZHh4b2V5VVYtb2t3Q2lKY0hMUlg4S3RhRTgyYU9ka1FuYktMOEZFZzJKUWZYSnA2bmR5UjRHRlJsR01jVU1PZDZ5V2pyVmx0UjAyb2fSAagCQVVfeXFMUHJfaGZFekoyTG5mSVBpVHo0OVNxVFNrMGxjVmRHamJrd1VlV052TDhzLTVTRk1DTVBpWEdFLVlaUWVKQnROR0s4SU9Ba0sxenRxYkctMTJTaXBKcXJ2YTExNm1EQkhsUmp2cHNnSlBYcURVdFRJZkw0cFVSNTZjZmFtN29YclhqTElDeE56YjRjd25Icnd5b2pOeDVUVTkzNHpVQjVqbzMwQ0x5ZWxqUTJOQlhJTXBvcjdQdkpwUUlQTXY1Ykw0ZXVxWXl4NjU4RTdEUUZjd0dCcmRaYlZRdHhFZ2pkMVhYV0RZSXVMYVpYU21SbWhzVGFTbE5yRDFUbFhpUU9ZUUVnUHc0c2pIODBaYkYycTNiQmIyWlhPNTFpTVBmN2doSV8?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV Profit",
+          "title": "Zoho Reports Security Incident Involving Customer Information: What Happened, What Was Exposed And What Remains Safe - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSzQ5N3VNUXhxZHZfRE9ralNsYkt3ZjFVT0kyMXFFOHdUcmJMc01SdnIydU1TZXFuTVNiUzFtZ0M1RVdHZC1keFpnQl9CV2FnajZBdWlraXh5ekJQOGJ3em9QUUI2bVhOemo5MFFBeVREdUdhM1hHbEJZWDEySTNGMHJjd0JTUnNxdmJTdEhCelZzUDM4WjFZemFRVXpJZVRfSGZUQ2hlenVVUTdLdmdWcWdPNDlfR2FQTmVIN0tXSDFOaHhjNjc3OHloamN1QWt3ZGJUcUQ4LXBUVTBlSVEzVWNtaGNUaUZGQVNmNlN6LUTSAfgBQVVfeXFMUF9WMjJfejU1M0cxN3luYjllRklOay00OTVFc1RVMDdzeFBKa3V3dm94eGxjdVp5eDFXWUtTOU9KbWZ1bGVLSk9Pd2d2aWxoNjQxS0xkWGs3dXpxS2MxWkZ6MkJveURDRG9kQ2w3a1lMRklZaC16ZHU1bHVqSHdCRTFIQVV2M3pRT2hiT0hsUHRHQnM2Y2hqVHBvWVJRb3QySUgyQUlhaWtyWDBqZFNjSlY5ZWRFRmJ0TER2RkJZR2djdU5NTUxqbUx4S1UtbkFkdlVPOUlSbS0yRHdOY0tJQi1SZ2hDeURLeDZKRkl3Q0JnYTVEQkgxZlo?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "National Herald",
+          "title": "Zoho discloses customer data breach after two employee accounts compromised - National Herald",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOckpfYnFnejBYRnY1N1hibnNtNlE0WjkyR29mZUdlN3otc0hDTnVaU1BGSUQ3RjZGQUJBSXhMczh6U1NwQ0tXQkw2UmViZ3ExU1hJS2hfWXNDUlFSVzVDQlJVRzN2blc2bnloc3VDQmlPMkxJNFlQM3M4eDlYSUNuMnNDVDBhYzIyc2ptd3VVWEJ5RFlQT3JweFRCeGFKdHdRZEZEY1k2WEtkbXB2RTVGY0JTUmE3QzF6eFJJXw?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "ET BrandEquity",
+          "title": "Zoho confirms customer information exposed after cyberattack on employee accounts - ET BrandEquity",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYTV2ZExJYUFSY3I4LWZ3UEpjaG55LUJKQmtZZGw1VjFicHNCMmFocVgyU0pBY3hwV2FqM2NLNTAxZjh6OHo4SGpPSjJMOU1RcTNUOUxiVWpUVjNSQWR1dm0zckxxSzZvVlljcHVNR0swaFlib0Jrb0I0MG14ZWIxa1ZWclc5SklrZk9SRnFxX2t1Ui1kMUJSRUV6RnJXeDJ5QjBBSWZ5SXFvUkdialhIdlpkVlQ4YndKOUJxX1NLT0Vrd29JdjVXS0NYZjVNZUhBa1pMb1R5N3otR21sWVUtNUJtbDdkT1VJc0hRaWF30gHuAUFVX3lxTFBhNXZkTElhQVJjcjgtZndQSmNobnktQkpCa1lkbDVWMWJwc0IyYWhxWDJTSkFjeHBXYWozY0s1MDFmOHo4ejhIak9KMkw5TVFxM1Q5TGJValRWM1JBZHV2bTNyTHFLNm9WWWNwdU1HSzBoWWJvQmtvQjQwbXhlYjFrVlZyVzlKSWtmT1JGcXFfa3VSLWQxQlJFRXpGcld4MnlCMEFJZnlJcW9SR2JqWEh2WmRWVDhid0o5QnFfU0tPRWt3b0l2NVdLQ1hmNU1lSEFrWkxvVHk3ei1HbWxZVS01Qm1sN2RPVUlzSFFpYXc?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "ET CISO",
+          "title": "Zoho flags security breach involving customer records; passwords, application data unaffected - ET CISO",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmlGZlRBczBQd2V3b083dmtHRDNoc3FqMTF6eFpTTXRJWUVadVJUdGhzRkVuenVlbkVQb25oNTFFdGk0Y0VtaXZzZnJMbWw5RERIOXhQVXBleWtzcWJhOVF5TDd4RzhtNnVzRWxhSUpDdTdfWGZFOVBiWkFiWHJLRGhBSXdwcXkyaVEtQWtac3Rrel9RSHFDaWM2Rkg3dlVPejRLUk9GTHZlcXZKb3RIdlpRdUpfdDVMZC1ibDgydnNYNWhBVWlYWHF1YWxBM2VEcV9OS3JaUGtSY0JfWEV2eDJWbFFrc3R2blN1dkpKeHBZaTVa0gH6AUFVX3lxTFBVRDliSVgyd1BKTDNWa2cybjUtbjJSU3FxOGlOLUtFWWZaUkM0Yk5CTzZfd0ZkTUlvLWJtNmJvYVhlNTQ0cnVXcThrN3A3aUhtQnNZTmEzZ3JDaUJpU2EyYk9PSlJHRTVHQjlpYjdVSG5IVU1qVVM5TkFEaTctYzhVeVpPWlZOWnZVVlVlWjJ2THZiOVZqQ3JVSU5nUFFISm9FbEgxMzJVRkNxcmhDTHMwVWFIVkVMWlNyV1NMSjVlUTdtV0JHOXdQd0MyZDRTYmI4TTV2OHhYU1d3RW9IbHR5dlNoQXcxaVVBZFFTdS01ZTBPeXpEelJDX0E?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Pioneer",
+          "title": "Zoho reports data breach after two employee accounts compromised, says passwords safe - The Pioneer",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPajVGZmNmMlFid3Z3bC1HbmZPc3ZpbzNPTE5rMTJCczc2SXd4dXBZaTZPZnE3ZFVnbTMyMVNNSkRJV3Q5Sm1aSW1jUnNNNzlON1ZXQjQ4Y3lsd0Y2djJFOTV3X1ROelBWaXBtQWhlVUhmOGdETmdGSS1HQnkyN2psZ1BHenhDVnF1QXJ5VjhLZG1jNEFkYXdISTRHRzF5Mk9WYkFBdGJ1ZjZRb1JCbWI1Sm9UU3pjZGlrUGfSAccBQVVfeXFMTmVhck5DblJVaUx2RjVLV1lkQXpMa2pzSVB3VDd6d25kcFRSWnh6NlJGRlVSQVl1ZkstdGk1aE9lbW1pVGN2QUNWQ0FPZ3dUeWZmMUVYR0VlWk9rSk5NejBkcWt3ZjVLbEJHTnp6NUR6RFZldkU4YUJQUFBzRE9nak9xMGwyV3lpdUdUMGlYZlRjMndUZ0NwNk52LVBmbnZYX2pLVE9VQ1M2VElmOFdXVDlDdnBOYkd5NXEtcnZFcWtUUjE4OU5qZw?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Financial Express",
+          "title": "Zoho reports data breach, customer contact and billing details exposed in social engineering attack - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQandWQjBYQ1IxR29xLTltdEg5ZE15MlRXYVdYYjVIS0xYdXlzSDl2VG9QUjhMbmxmcGRjY0RzSGpZWGJMOTgwT1JTVTBnSHZXdjVrMS1HbGNablpuUFZrQWJhc3N2NS0zM3owQXEzOUlWZ3FiLWtvS2FWVVdGRHYyRlZTbmx5Zl9OdlgxY0VlRTg0N29UMUVNNmFuUTBIQmdKcTB4eFpJaG5aVUZtVFQ0b29yYzczMDZ4bXBtN1MxQXd3NUQ4Wm5xRlF2ZUNJMkExdjdNU0diLWNLTG9IS3ZpWC1Qc3ZteGkyTnRBcTRBRdIB9gFBVV95cUxQcWNuNk1LZUNHaHdNR1FqY3JpcUR5RnVxQUduR0VBbGFlbDh0TU02WWxnaWNIVHdaU09hamhWQVRCRk9UNERSNzFWQjA0SnM5OXV3cTlnVHN3dVc2Q0dBTEdscXBRRzV0RVpDbXNIV0R5eEZGSFdhbkNVS0pEZ2NxOW53T2ZrdTBnTGhhZTV4dGVRMzVnU0RuUFdJemJSblpYNG55UDR4czZTenFyQmJHbDVrWmo4YUdZdWNDSmFtNWsycE53WTg1bTN2X2NlQWRueGdIcEZ3Nk9KcHFSQUIxTm5scGFQY0o5c1lxRjM2c25FaHZUbEE?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "CEO Economy",
+          "title": "Zoho confirms data breach after phishing attack compromises employee accounts - CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1ZnNC1jcjJQVWR6WllNYV8yb2V0QnJNQVcyREZNUllXOUszaHhHN3RVMUxsNjdQOW1TVm1aMndIT2hrTzFkOHo1TGRhcUR4cHQ4Tjc2Qjc5aWc3cFlRaGhUWmV0ZzlKNlQyNUJMU1lGcmk4MVpnX25HS1J5LTNxNC05YTNLbFNuOUJiR1l1V1ZvTEtiU25hSmEwc2kyUTJlRDE0?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Business Today",
+          "title": "'Data stored in applications unaffected': Zoho confirms security incident, warns customers - Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHRHOHE0R1pCRFYyaTBMMGw5MlNXMW1YTTFzcW8xbzNXZHJqOFg2Y3VuQjVNOWp0SUwwVXNTSG5uRkQ3bDFnMDlRem1KbEZwcmtXbnYxUllKSGs3REJyVXhiNFRSX0JGaHNlV3B4MjhWLV90V0E3WXdGVS1WWDRsaElNR0JidnlnLUZkVEkxcElJUG5wUFE5V3ZnbEFLdHEtY29ZRmxobm1vNTRCZWNHZkpPUHNsdFRmYTdzWjRoZk1sMzVIRmVtWl9waGUxLW95Qmc2S1Jqd1ZkYWxUdmtVZjNhbTN5aHFGclEw0gHwAUFVX3lxTFAxQktNa2NZeDRIM3BZTDdlT3VCYjQtLTQ1U2VRdzlIWmpBVmR3MU9mdTFhMHVaTmpyRW5tUHh6NmkzZ1ptS19McUtNalBhX1pjTGp3aFRIay02SHFBN3VKQXNKY0hiMjVZRUFxV184aXRYT3Z3dVlzajFwS0FaT291dXdPdG5SWTMyWjhBS2VzeWJYWlM4d0ZSb2V2ZndzV3JkVTJKZ25qYjdRQnI3OUR1cjIxaERQUUN6VkloM0JreGY3OHVaR05YbmFFNXNwZzJlVFZTYTdEeHRqblpkR29UUkY0ZkxIOW12NzJNVUV2Ng?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Telangana Today",
+          "title": "Zoho discloses customer data security incident - Telangana Today",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RX1BOdWRxNXBRUFR2WnREeU9nSVBKWGNuNFc3QjJ6SFl3YnVSSXJsMkd1RmN4bzVjRUFpZ2g5ZmQ0SHhaZWx1RkdFNy1SVnlfSzFIV3NRdExPLU1Xc21ZcU8wQlRvNXJzX29MLVprWG9pYzNWSjVYa0htQk5EQQ?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Moneycontrol.com",
+          "title": "Zoho data breach: Two employees targeted in social engineering attack, customer records potentially... - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ1Bkc3JyOVBsRTZEbXpOQTg2REV3dWlDdlNIcWhqWFFibEhNQllPSVJLX2dTdzl3U0lDTFF5NXZWdzh4OG5neWpPTS13WjJYNlZSSlJ5eXJBTHlsaXBqU1NBQU5TSm5fWEV3Z01oY3hMQ1FaeWdMbDRmQVhNajZYSjhQVFlRYks3YmlPbi15VVJaZWF4eTIxamU4LVJtSnlOZFhwdzhMejdXQjdrdXUwRXZuY21VaERfTllueTdLVkZ1X3d6bHROb0Z3bF94S2U3NV9LeF9nb1JDSU800gHiAUFVX3lxTE5hRF9ETWJGWUhOdVVzWEl4aTVmT0k1em1EaGxWNjRJOTgyRktXRUs4YkJLbGhJcllGajJxNVU3NW03Rm8tUkZlWkx2Ti1KUUhIeGQxSXlFRnBSeTVNOXJLVFRDV0gySUJHUm1uMzBGWnZMRHZsYVNJd05DOEl5cEdtVjJ5OEc1TG1UM2owVEhsUHBEYTBDMGZLaGxnZks5WF9ydE1DMnRNSlI3U0hMU2ZtYUJ4SFItTE0tOEYxSzMxRnpTX081RklnaWpoU2I3Mmw2ajhKc3NSQVZPeWEyTkNMclE?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Gizmo Times",
+          "title": "Zoho confirms customer records were copied in cyberattack; app data and logins unaffected - Gizmo Times",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWJTb0R6bi1sN2RzZG5ZMVBrMFBRQmpBWG9ERlI2bWlIYS1yZGczSVFWWnhQQVl3akwyMWl2R0Rnc3RxdzZYc3A2WVoxZmpCQU5fb0ZwUzlmT3NQdW50S2NVR1Y5b0lyTFE1ZGV4bEFDMFpGQ3dzX2NnMi1NMW80ZkxiZDJXOHdwTEtLd3Nn?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "Geekman",
+          "title": "Zoho Data Breach: What Leaked, What Is Safe, What to Do - Geekman",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRbXhTbGNpUFd5NTRLSG16UUtLZWxzTDhPU1BHcHVqTldTendkNFIwX18tMmJBT1Frb1FoaDBoRFpTbm9ib2Y1U1lSZG14dWFZUlB5eWVpM3BCTHFrQ2J2bw?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "CXO Digitalpulse",
+          "title": "Zoho Data Breach: Social Engineering Attack Exposes Customer Records, Raising Concerns Over Enterprise Data Security. - CXO Digitalpulse",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM2lYaldXaFppWm5mT01iNWJ2S3FpcUZzUjVzZ19kbUd4LUxZRUExQTVzVVFNRU1zTkNuSVRZVXE5Z0RMNEhxVFdFSFg1YjhFV2NNTnozSFEtUTZIejVydWJXRG5HUXNoTHhjWldlT3lRYlQzWWVLalU0YUg1ZFFaWDh1cWlPUFR5eDR3aE40NmJQOHNVbUVZYV9QS2NtSWRuMk1oSV90Y0dZMkVCWGpOSzZEYkZhbm5abTJRSEdFQUZSS2tCT0tXbXJtLVd0VnNtU1dCZGVNS2N4NVRITFN2Zw?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "APAC Media",
+          "title": "Zoho Data Breach: Hackers Compromise Employee Accounts, Copy Customer and Invoice Records - APAC Media",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTk4taFBaaUt1ekZncWoxSldXY2V1VHZjTDZXNjU1UnhSRWpqX2E3RnZMc3FGdEVOXzJkUTRQSFNYYkZFT01oMTQwd0pmd1VUX2FkY1A3a19acV9PNVJIV1BjTzMxTWJwSkV5cHZZZnRCOHZpdm5pYTJiMFhIVnNpNXVqQlA?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Siasat Daily",
+          "title": "Zoho discloses data breach after hackers compromise 2 employee accounts - The Siasat Daily",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVU0zeWhRTmNPd1VJcWotQVRVME5VYnJNOEZERWhBUGJIRV9EV181UTlkZm16Nk15aHVxRlpyQ1VzMkM4MmYxblFXT29NRktpbTY2czI2MGtyZWhxbVdHdTg3bEJlajRnazRwd21NSXBkQndaMjl5RlpJMjg2M1NILXFuTDlaNG1ZV1RGY0o3ZjRZYWFQRTQ2dVVlV0otSzNwb1pOOFVB?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "FrenchBreaches",
+          "title": "Zoho, the software giant with 150 million users, confirms a cyberattack - FrenchBreaches",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTU02Yy1yamU2dUJoQS1KZFpDZDRaVmNHVWk1dzhTX2lpLWRneWdSZkVHMnczNWhCSG9RZC1nR2lKUTZRYmFteG80Y0pSTURacXYyU2pteXFoaTdrMkZKVEY1UzN1SlVGUXlOU2stX09iNXU0a2lCaHFtSEd0X25fV2RjdmdKTlNjbjQtTTdybGFGck1qWk1UZlBXYS0tQTVaRkh5NjFaUXVTQzhSak1aa2J3M1c3djQ?oc=5",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "Moneycontrol.com",
+          "title": "Zoho discloses customer data breach after social engineering attack on employee accounts - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdFc0UVhSQ29YMk9pVzZ2dEo5NmRIMnhHeHd5WWJQbF9XbVljX21KMEw0d21yeUgxRXlZNDNsYmE0alVQa1QxZEF1OVV4eXY5VjZOWGxiZUdQcjlrT2RmOElWcXdnTHotc1VXS0lRZnBfazRkMm1qSnp4VE1UV3ZqNnpIa3p2VjhROWktMWIyQ2JpeWNLbWRrdXdLeGdjUENFZnpZa0RhcFpHU2hnOGdCaTQxTVlMeURvTnZRb1V5dHoxWmkyaUpjUURNYldBZERXdGNoNXQtYnFUMHV3Q21QZWNiYmhadGJjMjBF0gHwAUFVX3lxTE5wZThIQk5YZGFBSjB5WHk1RTRRYjIwMng2Vk1pWVdiUXNVdHFPNkMyUDhKUkdUZFNNQlIwbHZ1TWx5RGh6X1haZUQwNFdZb1FrOFBFQXJXQ3ZmdnVlNTFOVDg3ckg5VzZHNXJjQ09Nbm9FSDB3ZUZETV9GaXVpbFZodmlMVlZoVFdTSFIxWTRYbTc0MWFpTjZrUldnT2hud1lVWGd3NDAweXlUQ0wtWnZ3M0h1blFqZjUyM2NGWGYzVkZHVEhvZXdiYVoySzVWS2pBcHRBTFdrUy1WVXZ4X29jZXVkR1N2R2ZmTTdzSUs3cw?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "India Today",
+          "title": "After Zoho data breach, Sridhar Vembu says AI will never replace resilient humans - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVTVvUjhBamZRRTVQbWd6Z1E4enM0SGs1aGtPZ1p3TUlud1ZvaDk4VWliS2NtQ25uVU03SjVrYjdfNlB6R05jUzJ4TmViekpkeGZoc0w0bDZueU1nSjdYUGVqYnp6RXlkWGJQSEI1Q2tRcElpczEyVlh0QUpFMlluS1I4RWpKS3NSUGtUMENhVnVOSlNLOWZYcWx0OFNxbWF0aktNeXpBaXFueHVxaWNTQmJ3TTJ2U3hHd2VSYUdUa2ozS0pzZG1ibDF5Umc5QmVrTFZkbjhXMlE0WER5LVhQZNIB5gFBVV95cUxOWGh3YkdDUndCeTAzYTNYd3JYeFZ6OERERlJDVE5vMzBFSERZRGMwdDh1Y0Q1MXJoY3loNktsNzBCV0VaZTd1R2JzY2VseE85LVhWSlAyclExRXFiSFZzRV9yaVpNdjB2TzVGUWlQa1ZWckNSSFg4YUNwNDNzcnpxWlgzMWNyOWlsYXFnWHdzRTRRdDBMRVNfTDAtOVNmcVQ3S0RCNlhBQS1RTVVvLUdQUlAxUTZlN0xza0Zac2tnVnNUQTF4VzJtQnBKTWNMVjItNzZKOFpxYnNMS2REQXR1N0UyVnlSUQ?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "remio",
+          "title": "Zoho Data Breach Exposes Customer Records - remio",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51S1lQczBCemVveVNkTXRwUEZzNjdKeXJiVlJvSXd6WnFvaWxUTlVaLUt0TU5FbVo0TFBFem9XSlZKX3dMbkNJZk02aDBMbm02NkxfQUUzU2F4aElaaXlmZWtxdVRBaTZ3Z0tTSjJkaXNWNHlHVTh3UlQxRQ?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "BleepingComputer",
+          "title": "Zoho confirms data breach after hackers compromise employee accounts",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Hacker News",
+          "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+          "published_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "amazon-india-2026-12",
+      "organization": "Amazon India",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-29",
+        "end": "2026-12-29",
+        "display": "2026-12-29",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-29",
+      "reported_date": "2026-12-29",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-31",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed report: Single-source report naming Amazon India without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
+      },
+      "data_categories": [
+        "Financial / Banking"
+      ],
+      "data_fields_exposed": [
+        "Amazon India suffers data breach; sellers’ financial information exposed &nbsp;&nbsp; CISO Mag"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Amazon India suffers data breach; sellers’ financial information exposed - CISO Mag. Documented from CISO Mag on 2026-12-29.",
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Publicly Disclosed",
+          "detail": "Amazon India suffers data breach; sellers’ financial information exposed - CISO Mag"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Amazon India, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "CISO Mag",
+          "title": "Amazon India suffers data breach; sellers’ financial information exposed - CISO Mag",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN3RsSEhrSlFaTUZ1WmdGUnd6MU9ZdEtoVzEydFdFaDNVUzA0TTdES2pWSW9CMzN1empNTElYNXVVa2R1YTljUUNWcXJ4b3ZfdWMxSFZnM2ZobF9mRkpVdno0TFVwaUhYSVNTdGJHZmpRUEpKVFBWZEItQWRCdGRfVUFpMDdLZDYyTkpWcFhGQWZmSXR2ZFHSAZYBQVVfeXFMTzd0bEhIa0pRWk1GdVpnRlJ3ejFPWXRLaFcxMnRXRWgzVVMwNE03REtqVklvQjMzdXpqTUxJWDV1VWtkdWE5Y1FDVnFyeG92X3VjMUhWZzNmaGxfZkZKVXZ6NExVcGlIWElTU3RiR2ZqUVBKSlRQVmRCLUFkQnRkX1VBaTA3S2Q2Mk5KVnBYRkFmZkl0dmRR?oc=5",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "creditaccess-grameen-2026-12",
+      "organization": "CreditAccess Grameen",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-29",
+        "end": "2026-12-29",
+        "display": "2026-12-29",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-29",
+      "reported_date": "2026-12-29",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Financial / Banking"
+      ],
+      "data_fields_exposed": [
+        "CreditAccess Grameen Reports Cybersecurity Incident Amid Rising Wave of Attacks on India’s Financial Institutions. &nbsp;&nbsp; CXO Digitalpulse"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "CreditAccess Grameen Reports Cybersecurity Incident Amid Rising Wave of Attacks on India’s Financial Institutions. - CXO Digitalpulse. Documented from CXO Digitalpulse on 2026-12-29.",
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Publicly Disclosed",
+          "detail": "CreditAccess Grameen Reports Cybersecurity Incident Amid Rising Wave of Attacks on India’s Financial Institutions. - CXO Digitalpulse"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from CreditAccess Grameen, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "CXO Digitalpulse",
+          "title": "CreditAccess Grameen Reports Cybersecurity Incident Amid Rising Wave of Attacks on India’s Financial Institutions. - CXO Digitalpulse",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY2U0YUtyXzRfN21nN0sxZmN3SU5BZjNkRVptZjVLTzJUT193bm85YWJ3VThBQ00tVjBzVU5sRVlja0Y1TDJaaHlwMTROb3NHd3Jaazl4MVdPejhMeVAyamF1LXBSMF80Q1BiNXdwbTViTG9mOWoyNUlHVDRtV1NPR0tKYVFKLW1VNVdqSWZDZUpRWURCS2l0QUptbWVSUWx1SnZITElCVEhPVV9pYkppVFZ5SnRja0xLeDBmRTZMcURoU29yTXNraXBqMTZ0RnpLSTB4NWEzbmJNZHJ5Z0E?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Goa Chronicle",
+          "title": "CreditAccess Grameen reports cyber security incident, says no financial impact on company or customers - Goa Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEZYRnB5RkJtZ0RVT0VRcmtYa3UzR3pqZzM1YUhVRVlSRHNqc0ZVa0kyVmQxV2NTdV9GS0VBVGRjRjVqeFluUEVWSURKc1NCMmVvVEJ2RWdBeUdndnV0T3BvYWlzSnBMREFrTjFVU1hrN3VHbmhJWm13aFVSeDBOMy1NM1VWcmVwYlFTd0RJdkJ3NlVUQ2dxV3BOY2hUY0tjTDFQRUJKNk5KSXljR1gydks2a3l3NV8tVTJuV0xMSExGemxQSFE?oc=5",
+          "published_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "indian-express-2026-12",
+      "organization": "Indian Express",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-29",
+        "end": "2026-12-29",
+        "display": "2026-12-29",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-29",
+      "reported_date": "2026-12-29",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Contact Info"
+      ],
+      "data_fields_exposed": [
+        "Indian Express hit by data breach, phone numbers and email IDs of users exposed &nbsp;&nbsp; MediaNama"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Indian Express hit by data breach, phone numbers and email IDs of users exposed - MediaNama. Documented from MediaNama on 2026-12-29.",
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Publicly Disclosed",
+          "detail": "Indian Express hit by data breach, phone numbers and email IDs of users exposed - MediaNama"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Indian Express, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "MediaNama",
+          "title": "Indian Express hit by data breach, phone numbers and email IDs of users exposed - MediaNama",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2J5M25LYWNyZHRZc2htTFNodnFNMmFVT1VreGp6MnM1M3hmSjlYZmN6VDFOYnVYVlMtMDlqSzVCaDdfeEk4ZkFrSG9ycGRpMUJyZjA5RDRfdGdwNlJIbmlPd2xLYV91dGU5YmJkb1lWREdMVmlhNGp0VFo3Q3g5MEVwT1RjQQ?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Inc42",
+          "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers - Inc42",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXdrNkRqVTdBNFBJNVVLMDlodWN5ZkNQZHFJU2tRdWQ5OFppb09CWkJ6RjU5MFlKYjBQckp1NGdrY0drWlNlZENnTkNkRlZpLVFzS2xRd3VpV2R0QmQ3OUMwTXBFQ3FBSzVwQ2hxUF9wVVgtXzBuZlNsRDE1RWtXcUcyZDc0dFd4dkpmbjB3?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "varindia",
+          "title": "The Indian Express Hit by Data Breach, Readers’ Privacy at Risk - varindia",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazhSbjFVMlJRX2NwTDAtNWRrN3Jkc0g5Q3k2ZVVCRUlERjV1Rjg4bzVDNkc0VzA0d1BzRXlkLVVTYlZXZ2xOa1JYR2c4ZWpLZ2lSNWpQbHh6Z3FDZUctbWNGWGFNeGpUMUluQUFONzl0Q3JHM1R1dmxRS0FQX2dZWkp4a0xjS09kX3RXYXczN0M0ZFBpcUI2cy1ucDFhZ0E3WmZj?oc=5",
+          "published_date": "2026-12-31"
         }
       ]
     },
@@ -325,6 +857,48 @@
           "title": "Info Edge confirms Jeevansathi hit by cybersecurity incident in BSE exchange filing",
           "url": "https://timesofindia.indiatimes.com/technology/tech-news/info-edge-confirms-jeevansathi-hit-by-cybersecurity-incident-in-bse-exchange-filing-company-says-incidents-involved-unauthorised-access-to-certain-systems-and-information-pertaining-to-/articleshow/137133753.cms",
           "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV Profit",
+          "title": "Bandhan Bank Reports Cyber Incident, Takes Number Of Affected Indian Lenders To Nine; Jeevansathi, Zwayam Flag Data Breach - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX25BOGVIOG5WZUctVm54aTBad3ZyamJEd0NPY3NTazJaU1VjbjVhbGozZmhwQ3NpRFlkQlVlc29BcEViT05rWFZOcFI5YXBjdmJGdWFNQnRaUG1hN3lsYWs4UmEzVGZYR0ZkY2ZMNlNmX0xrSVFjSFBDWWEtT1BsM3ZfQ0NUVzVsQWRlSV80NHFMQlRRUVJycmFaRzRHVWplX2E1X2U0UGVpdE96UzJaLTdGRFhHVWRJSVY2VDJxOVM1SFNRT09fSURpd1lxMDRCamRFb21Ea3Q3anZ3WENqSDFCcGxqTnRTZGFHbkw5enNtZVlXYkRLU183NnNUamV5ZGt3WEhzOWrSAZACQVVfeXFMT2RKZF9aZG9FNjA4NlQzRlNFYjl3STFuX0YxQXNueWlkbVZRd3MwZGhlVllNUDBHXzhtcThKZDZQODNjRi1HbjctajlrUEo0dEtkTVNIRGZpbXFSbUk2eHFGVVF4X2NfdTJZMG1IeExvc2ZCTkVMdG1QWm1zUWN5STl1aUpmMVNzYlpXOC1ucUtoa1NJdVlCc3FCeEQwb1ZzeDJjSlZmdXFQRWpRc1EzRjJsM21pbVRNczdyUUpzRUd6TWdrNmNZUjdiZS1hRXloN0xsYU01aTR4OHdQZmRaTkF6bkxLWk5kRDdnOWE1bDg1VFkxLVU1R2ZZcEpMM0R5dDF1Q3p5Y3RORlhUS0Myd1o?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Info Edge confirms Jeevansathi hit by cybersecurity incident; in BSE exchange filing company says: Incide - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPTHFDRHlXN2dHaXkzUGxUVEZ3TV9VVlZidU8zQnVpUGJQM3RERUI3a0UzaHF0WkY2V05mWmFCdWFlOWRnZXlpMlk5MFFCbGdKbmd4YS1SallKMVQyOThBUnB5UElUWUZLNGo0ejJqMzNLSEo3TG9YclhrVzQzbXBPQWdaWTdycU5BMzZ2UmVHc2lRRC0xWHpCdGQyRC1FT1YtU1NVRHltNG50cnV6NGg2NnFGaTZKMDluUVdhUTkyT1o1a2VnQnRFNUlHMnVobG1GM0RRSnhoUWhiZ0FHYnFlV3NoZjQ4c3F3N2FmdGc2LWZ6bVZPVG9JSFZGenRnb0NsZDZyeE4tWHNJVDBSaUVIRVN0MjEyMVMzUG1oeVlPR25WOG5jUDlYTTlLa3dvTXZrang4ZmlpdDhBaloyLTZhaDJTdVltcjhhWmRBUzMxOVFVbFF6Ynk0VldiMnA5VEx2a1ZqZk1BOXYwRGhfeW1sNjZpRW5QbmtQRGV2U1F1bDc3UdIBhwNBVV95cUxQYWZiWV9FQUhiTFVORWQ1dG56YmhPQlVvNzJrcUdyYlJDSlA1RkZxNzhZUHNEQXVBY0Yyd0p0NlVza29pUG5NclhZempzSEpkcGpFd1RjYVA5Q2V2RXF1ZE44R2tnWFlmQV9GNXJSZHpsVzNiNV96VWREVDZncnRKNXNRVi1PZF9hQ0gwZ1BINmJwUldSTWRKSjN3ejVqM3hHQ212UzMybkVVeHU5Z2k5Y01kSTRLdE1zUXpQakVPTjhOZnowTWdtUFpyMDE5QkFMajBsczdtb0YxUHdTUXFXQmxJZzlmZjhlNXlTTmx3VXduSGFUbkZCVnI1NWJjbkJSOFRlajlIcnpwRXpNZTVsYnJQMGlDcV9GeDZudjktSGJIZENNeVp6UjI5Rm9yeExQSUY3U1c0SHp0dHBWWVdJcGJ6LTFpY1dzOUdVMkE2cndtNnlkelNJUHYtUGdBZUpqVjlKY2E1N3A4UWY1ZFhLbjBqNXVMMXlOdnlMVWFscTNQQmlEbGZn?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Goa Chronicle",
+          "title": "Info Edge reports cyber security incidents at Jeevansathi and subsidiary Zwayam - Goa Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMW9fbWlPR0EwOUhBMHlWZERjckNfTEZnWHQ4d2JpMkNScE0xdlhHazdIV2hkSTJrTHN0Q3NvQWRSaTVKWFhWMzk3ZUVEZk5UMGlFZUJVWWxtd1lpN0lMTzdEU3NpcUYyR0l4c3pmMU9GM2tPSXdjTUEyRlAzZmhEb0NrUmZHeENFQ3llRlZoczVuWVJSTXdNSUxSX2FGSkxPaEtBZjNBSTk?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "varindia",
+          "title": "Jeevansathi and Zwayam hit by separate cyberattacks, Info Edge confirms - varindia",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU0ZtaThxX1UtWndZSjBNc0dudXhkZGtRQzNsRGxKRU5kV3p2VHF0bnRQOVRXV1ZkZ2xKak5YVlBTdVVlOWJDTGdmam9wbVNULXZFRzFUVGJ1QkRzSWQyY3B4OWNLOFlHTXVGcU5MRTUwa2czUUM1d2Y1YnY0RGdEak00TG9IdXphODBhV01xYTRNOHBiSnJDc2M5U1ExS01PbHc?oc=5",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "Business Today",
+          "title": "Info Edge, Bandhan Bank, CreditAccess Grameen shares in focus after cybersecurity incidents - Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU0IyMXh1enkwbHlEaE1MTWR3cXJNbk5mQTlLMEZ4dU1BaWUwbGxxNzlxc2h1YmJFY0k4WEFqM0ZiV3BBaHJsMmdOcVhRZ2k2QUZMMzZsMGxHbm5COV80NlNvMGNGVzdNel93YmR2X0tTR0VCRFYyRTRvVnctcGVPRWRvU2ROWVY2Yjh3bS1EYzVzVXNqZF9JX2t2WEtjbkJNWVBONUcxZ2VWa3NyWDB1c0NHMjJOWmF1OUxWMGt3N1JIWFhWSGZYLVh2QnB2c0FKSjFGcFZsUWVyNExhaS1pcDc4TXpzdXZNWTJWREZ5ZTNBSlHSAfMBQVVfeXFMT1NCMjF4dXp5MGx5RGhNTE1kd3FyTW5OZkE5SzBGeHVNQWllMGxscTc5cXNodWJiRWNJOFhBajNGYldwQWhybDJnTnFYUWdpNkFGTDM2bDBsR25uQjlfNDZTbzBjRlc3TXpfd2Jkdl9LU0dFQkRWMkU0b1Z3LXBlT0Vkb1NkTllWNmI4d20tRGM1c1VzamRfSV9rdlhLY25CTVlQTjVHMWdlVmtzclgwdXNDRzIyTlphdTlMVjBrdzdSSFhYVkhmWC1YdkJwdnNBSkoxRnBWbFFlcjRMYWktaXA3OE16c3V2TVkyVkRGeWUzQUpR?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "Attack after attack! Info Edge shares in focus after firm becomes latest to report cyberattack - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQN0VRcHUzTzZMdDkycFA0STRvbi1PTVpIVHdzUlhKWDVqY1BabEItcFZmcUdOeHYxc0QtbEpTdlRuREVCNGJfeW5IYWs2S2o0VjNBQ2ZXdjZUYXlZNTZhZE9tQl9BekwzbzV5dnNsWXJTSW9WN2JrbDhJbVVfbk5xbmZQWE1HVGRpVTdPeHNYVHc0UmFZbzZsLXF5bDF6dmhTX0JQOXZPcHllRTRBWHJZTHZMZnRMRG84WUF3a3BxSUw2cG9IYjAwQm1FWU9kT2pfOG44c2NsT21DQXU2TjZsNmo0LXJ5NWdSbUVhQ2g5Y05IaHhnRHZpN2JxY9IBgAJBVV95cUxPM1BMdGZFcFBNTi1kdUxYY04tcGZ0Q1VWQ0duWVE5S3p0YVNFa3JySi11ZzBZWnVPTVBydEI0aEE3VUIxZTFIN1VzektZeXpxSkp6OXkxaEFNSkdtNks5ZVdiVnV1c1RGcm5FVkdiZkE2SGYxVlZrV1hYS0FiOUdvUDllVi1uQ3BMWTBjWTh6ZElyRmJaR0wyaU1hUGZTQ29YOERWMnk4ektRclR6bkR5QTc1R3hqTVZMZTdFQUk1ZkU4cTR2MFFiZW0zaU12dFExQmY0dXc1NkFrSXFma3RVVnNRS3F1eFlHOTY1OWZKLWF1NDVOeUVKZG1hSl9jcWR2?oc=5",
+          "published_date": "2026-12-29"
         }
       ]
     },
@@ -421,6 +995,83 @@
           "title": "RBI issues urgent call to banks after Bank of India, Axis Bank, Bandhan Bank and others announce cyber incidents",
           "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-rbi-issues-urgent-call-to-banks-after-bank-of-india-axis-bank-bandhan-bank-saraswat-bank-bank-of-maharashtra-announced-cyber-incidents-here-are-two-simple-things-that-every-bank-user-needs-to-do-to-protect-their-account/articleshow/137190760.cms",
           "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "News18",
+          "title": "'Operations Unaffected': Bandhan Bank Reports Cybersecurity Incident - News18",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaUpzbDhjck0xdm1TQ2xnejU0c3VYd2lha3Z4dFZlSW9MQVh0bkZSZ2tnbWdvVWtDUmtJVkdiWWZuNkxZYVd1am1KYjdMRlYtWDNaZEY4ZktmU2pGVjNnWGQ4NGU3bVdHUURBMF90cVpOVExvZG9pTENwWHY1WkNDdUduLU91V1NmMzVEWkRqM3VCSzdWRVVVSUYxMjlNTGE2OFNnSnpJVFh6SXVZMmVQREhuc1lkWXNlY0FkUmFDcmJFMDZLMkJvTnFVR0o2UdIB0wFBVV95cUxQWktHZHVFREkxUFB5dEc2Y21TYXFZVTFoT1RGUVU0WXZ6VXVneEdQZ0xPZWhFUFZyc0RKaXU5NjdrV3VvZ1lkN1c5alpmSFRsYjgzYTJSclJiZFUzSlpIclkyOC1CcmtOeVdzWUtEUWhYYlMwVnJkdkNjTWFESGQwMlctWExxejhLSGVFc0c2Yzc4VUkzRDRvTUM3Z192Q1huOGVKTG5iN0I1VlZna01kdEhwWXp3QW9qZFNpM0hyeG1vaXM2ZVFOZTFrYzZrVTBBclZj?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "IndiaIPO",
+          "title": "Bandhan Bank detects cybersecurity incident, says banking services unaffected - IndiaIPO",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUjFnaTdaWmhGYVl0UjdybzNqQVBMWElMNUlhV3NFdWFUR2ZSZUxSRE4tQWxBNjduNzM4WXQ5VmkySlA0SzlZVXBvbWpZTkpNZVZGc2lpT1dwNXNma3RIc3VLaWp4Rjg4VmVvUmRuelAtOXpKSHJWWnNmdW1rNS1JTGZwVVZraUsza19xeHZWNFEtc25DdHFMMW5vNk5hRXUxdkgxME96bmpEVTlkc1ZCdUJn?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Fortune India",
+          "title": "SBI, YONO face digital banking disruption; Bandhan Bank reports cybersecurity incident: Here's how banking stocks reacted - Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOXlEVnhQTGotU2JSRWVqZmJLSnI5dWg0VWtySXpGVXo4WV9vMTREN1A4MHhPRFJadFRvdE5Yd3E5THAyMXU1QUMtRTNvU3JSdHFKX3JTbmFzaXFUcm1lNW9MeDg3VGRmUjB3cEtIeVViaEZsQTJpanBkTXExSzlxSjg2OXp1YmpwWGhBRW9nU2djSG11Uno3ZXRHNG11SWhRMkdFUnNlSjNZTjROSVM5YWVZdjBGM1ZxNk9DSWdETEtvQ0NXek5DT1BDVkQtX29SaXNvcUMwOG9iUmM5ZmFETWVRSkNic1VQLWlCOUpTMkE1a0XSAYACQVVfeXFMT0RCNzA5QU8zU1pkTnluakhMd2pmRjFLZ2Q0TVJGNjZpY1ZULVItQ1NQWEFESFZISEtvcG5NaHdUazE0RHFGNWg3WVA5SHBvRjktMXVXbVpzU01Wek5WZDQ3Q1E2d19vTzdkVVNtMXBkQXBjVzZBaVRZQ0tjQlhib2pDYWZiS3FtVmlQYUQ3QlI5RzRUd3RCU0hYcFBOTEM0elZ1RkVvaUtJQ1RYVnZlSkFyVmIxczB0a3hDb2YwbzdzLVNnNktsXzdGQTJjbHA2UlV1NWR5V3p6dWNYRFYzMTZsV0ZaRGhSdkJQOExmNjNENzR1eXRYZ3BWVFFKVi1hVw?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Bandhan Bank reports cybersecurity incident, says operations and banking services remain unaffected - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUjduOHNZbGRNX0RxUGFYSEd5cWhlbHpJZU00dG82NFpJQjB3S3YwZ2RlY09lZzZranBqaWJ4OFZ5VnFlMTc2YngyQ2FYbFNCenJjOGdnNVMwNC1tUEpQWjVXekVPWWkycDMxY2dLMVdiWTJsUklMS3U5ZkhGenpvRDlFUTQxd1lJeWtVc3N3RzI5a2RlbVpSYXJRaEd0eU0tTV82aHN3dUdLMFdMRU5sbGVyUmZHVmN6ZHo5V05ZZVpiYldDck05MVduV2w0T0tYWEQ4ZlVOM3FQaG4wTEltNkVQdzdySXNjQVFfQXh5NW54UEVPandLQ2ttTW45R2t1Y1lSR1ZkU2tUWVBYQm5qVnF30gGXAkFVX3lxTE5sUFJEQnlkeWsyZkVDOUZXYVZJYW1JTGZEVDlXY2NJc0tRRURGUFAzRXpaTU9ibFZMOEZVT0lseXR6ei1lVXJIUjJYb1M4OU1GbkVPVzNmdmp4dFc2LUdyc1MxWkVwaE1CQXlxY3d0Y2pNUUNraWNrb1JrMGNiSjRNQVQ2WE92X29LWDc3TFY4LW8tX3BsYmVBRmd4c0JtNXlYbmJ5eC1iZ3NFa0trZDNCbUFWdlpLVGtmUU4xOUd2VHJNQURiQlU5RUp4bldPOU9qVFg1anRnT25jRXY5VXowQ2oxTEp5eE16ZnV5SUVPNWVQMHNzQVcyYTVNVDIyQjB1NUdjTGZwYnpobUJnZEw0TFY3Yy1kbw?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Telangana Today",
+          "title": "Bandhan Bank flags cybersecurity incident, assures uninterrupted services - Telangana Today",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXVMTV9mTU5RRGNhYU9lWGhzMWNXNHNRRlFYTU9lRWJEN0pObGI1RDFmM25jUVcxak95aUdha3RTZzloUWQ4SG45TGhtWE12ZUEzRmdxSGN1X0llcG9xcXJmNTJ5RkNGZGtGTHpXV2NVZ1B3SWk5QlhzZl90YTNteHkxSEFTUHRqZmk5MnhCenZKVjd2QmlTdFNwQktMMzRD?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV",
+          "title": "After Axis Bank, Bandhan Bank Reports Cyberattack. Services Hit? Key Details - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZnVIX3owRENfVnc0NXlzNnY5NVh6ZUFPM2hiOWNjQ1BJU044NG5xdVpDUGhWUEUyR2FSTWhGWHJyYXFuS25ZNUxydlNFUmd3TzVWNU9tNzdzMXlySTFWOWRaTmhRYW5lSUdaOVVaT3pLMjg2aWpHNFJfclh0dFo2dmU0ZWt6WXBlcjNWd0tHdjNrend5UVBHcS1GcG1BUVF3cGhsYkJ5Q3NLVXFoekpZVHpmN04yYUwwREHSAcIBQVVfeXFMTWRiUnpwSVpuaGlhMTc1ZlpFd1JWT1dCUEV5Q0F6RTFNanJGMjdwSXZnVklFejdhRHlwdmdfa2Juc3RiY0VQanE0RHNkdE00WTJobGZHOTB2WER3OUdOSGNlM0dQSmhCaWxLbU9XMG9OcEptRjFOQ3VJQ2lqRzVlU3QtcFZvNUg2Zl9HQ3o5OFpHSGdQeVlqTjR0Q0k3Q1FzNkNEcVI3NUluUGdZcUM4dndWNXlVeExoT0cweDF3NHFiVVE?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Open Magazine",
+          "title": "Bandhan Bank Under Cyberattack: Fresh Breach Sparks Alarm Across India’s Banking Sector - Open Magazine",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWRnUHN1S2RrOXpmdDdlV2lMTU92SFR1TnpzOE43Z3NhdGRmcTFjb0dkS0t6VDROYUVETURsNGhJdUNjdndGNUJuZnFtZF9CeklOR1paN1hVWG1UNzczS1QzSWVrbXlia1lLU3VjNGZWa1lLOEZQMkZka3hBczZ2MVJpaUVTSWNrTklCSGJIZUx5Q18xUFpKNHFmbHNsT0tuLXJYaENsT0tiZzVfV0ppSnJNWHFnTnJ0WFRYeWRuQQ?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "NiftyTrader",
+          "title": "Bandhan Bank Shares Fall After Cybersecurity Incident: Digital Services Unaffected, Investigation Underway - NiftyTrader",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHdvMXJHenl6Vkx3YUhwbXJYNWlXMDIxWDdBNURQdFR5cW5YZE05d1NLbGczb0k0MmVaQjZHdGF4cDZCQXdZeVdJS1J2V2RDTTVvejRkOVBWZEZIMEd3UVFZeTJGME9vSVh4Yko3czFGWVRXRnpTSTNIRHNJYUhFVTdyaWo?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "G Plus News",
+          "title": "After Axis Bank, Bandhan Bank Reports Cybersecurity Incident, Says Operations Unaffected - G Plus News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQam9zQlk3N2w0eVRyT092SEp6X3gwR1cwVlM1NlZkQmRpelVFc1ZUWXg5MWhzNFN2SU1WOGM4SmRFanFIaXhNRER2d19ycnAzRTdkSmVIcVhSQkRVM3RCd1VUdUFwOERSazBnUDBDTm9xaXFUUmktc3ljT3l6TnUzamo4WnplaEVQdndlN3N5LXpmdXdJTmFIbVJvNFdXdmZQOTViSllwZlBETHhINXE2Q1IzSkxXY2xOZXJVcVJB?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Moneycontrol.com",
+          "title": "Bandhan Bank detects cybersecurity incident, says business operations unaffected - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2c1Zk4yQjdiUFJaUU1JM0RROEJuMkhNV0R6alFlN3FLM3hOeEprTlNuTi1SWjlSV0k1Y0s1dFdIOEpxWkdfUjF5SnBvRUhqOFo2cGs3RWExOXlzMUNaVVdYSWh5RXR3OUZ2ZEdFTUd2a1VhMXNNcWdaU2hNX2I5X29TM1pDZFpoeFhIWWIzaTRxVEpmQ0E2cU5PUXRsSndqc0VaUFNKbl9oNlFOMjh5aGRMUVRVelZoQzRrVVpLOTlUd1Zjb3loNXBuYTBHa0h3bk1seNIB2gFBVV95cUxObGRWaGZtU0JWZ3pkX2pzU085NFd0VFoySFJYU3BsTlhuaWdNcFpOVWJ1M0UtMS1kc016V1VoUHlDX1pnaWFUN2xud1RKZGRrMF9fU24wYnFkYmZPdDg5LTd0aFJfZTktazlBWVVPeGxuVjBEc2lhOHJXcXhpNFBycXpHaHktSFBnOWlDRUM3dUFfTGVYQldHLXlTTUgydGhqVFRGQ05taFpsV05qYVpaQUtVVzBJSlE1RzNnX3FkWVdmbFpfYkRndnNmS2Y4a3lkb3duelpIT0V4UQ?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint — Technology",
+          "title": "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine",
+          "url": "https://www.livemint.com/technology/tech-news/cyber-attacks-on-bank-of-maharashtra-to-bandhan-bank-is-ai-responsible-for-alarming-rise-in-cases-cyber-experts-opine-11798533865863.html",
+          "published_date": "2026-12-29"
         }
       ]
     },
@@ -511,6 +1162,249 @@
           "title": "Axis Bank Cyber Attack: Are Your Account and Customer Data Safe?",
           "url": "https://gadgetsnow.indiatimes.com/tech-news/axis-bank-cyber-incident-are-your-account-and-customer-data-safe/articleshow/137095152.cms",
           "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Reuters",
+          "title": "Axis Bank says it detected cybersecurity incident but no impact on operations - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5",
+          "published_date": "2026-12-27"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Hindu",
+          "title": "Axis Bank detects cybersecurity incident, shares slip 1% - The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2FPckhwZ0tMWkRJQldlRmJlNHZ3amgxM2wzQ2Z6S2t2cXR4amdzbE9UVmZHM1V1bUR3bWo3U2JDdmVENk5sMnhYNDBhUVhqTFJyVVdyaGZDSkk5VXlIdTY5eGxlN3VVVHdsTUczcnNYYy1DVFp2aE9zTFdRLUNoZURyT3pCNV9QeFhmdVE2dXp4Q3NBMHRad2U3d01INWVTbUJibjhKc1YtXzR4bDVIWWp0VnR6QW5feWhaOGpCVXVOdldjdUU0c3d0RW5jS2UxYlFMZGtnd9IB3gFBVV95cUxOYlpyZVQ3OF95Ym9jVnBVRDlTalA1S1l6MUFmQnRIcGZta2hRaTdJckdDdzNfRWJna0lackMzQy04OUtFR0xITVZzajdPLWJ4dEJsZDk5UHU2ZVdkUXFKYzMxeTh6ZGpPZzhQWjNXUFRVU1lZdEVHWWllVlRZUmhfa1R3aFpBeVM4WkVxYjJ3MzdKS3lnZFVUZnZqSlBjY29uTExWZHd1NXNMeENlRTVXWW1KZXA0RXpHZ3IwVnQ0TkwwR1hwSW0wdjNwNk5mTE5TRXNpYmJnRi1JaS1Jc2c?oc=5",
+          "published_date": "2026-12-27"
+        },
+        {
+          "tier": "news",
+          "publisher": "ETLegalWorld",
+          "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected - ETLegalWorld",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeU1HdzU0Mi1uLTZiTU14Q0w2WVRGck9yZWZ0LVlYX2g2MjVnQ0hnZV9BanNrRVk2aHFKUThvbnVraEFOeE1iQi1ZUGM5U2VVSElmZ2xPeW5xMkt3QmxRMWNzRHgwRVNNNkFfQVpQRzY4b20yQWVfSUdxQWFvUGtVanBlZ3hKbWhfR21ldUJZcHdmSVpvR0hYX0RNYS1YSFlJRmlQTnVNWnV5MlVHMTZBV2JhaXBrUlJlZ24yY3pKVV9HMUtCS29QV0VQMVJYNGp4cENLa1kxaHhJeFBwdWhKcUQ3QU9kRzJkTFo2YW9R0gHzAUFVX3lxTFBTa1hLV0FRX2JJeFZHakFQWUtORVVUYnR5UXhEaXFYQ2duWUlUUElSVmg2N0FZOFZOMWs5ZUlNbU1scGhkbUljODQ5dDBrcjZuQ2M0cGdNai1Ed3hweVp5cWl4cER4VnVoMnRuaWFXcHY4T0RObEttd29TQ0o3QllDZzdPRXlkdzFoOVBSblRzdGFTQXZIVHFZVmVMb01HeXloSU5VSWJCV0tyZXhiOElJbWdEQzhudXctc3hKMlNreG9lRjg0ZUdLdmhpNUhyNjd6NWIxbjl5b25ZblZFcm5zNFJpWi10aEstZlI2bF9HVHNJSQ?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Axis Bank lates to be hit by cybersecurity incident - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa2xaV0lOcjRFWXRXUVhTUkw4dTJQOGF1dzNia1NUbmNIaUY4MjR0LVVBVGtPSFJ6QWJnSjhJYjcyN0toZ3oxS3FaTlhnMVNGR0pUbXZTUjFaUkVrQWN2Z1h4U09odHRiLTJUQXNxQ0dqRU95RGJJTkxHWi1hZVB6MGJYN2laS19vNUw0aWNxWWlGejJDb2lLcktUdjcxZDRYMjJ1aFNwQjczT3AyaG1wVWtvZlpNMWNJUWRhb2o1RjhJZ3pfSzI0ZndCRS1YdTUyN3M00gHYAUFVX3lxTE1WbWVLS0FiemlTQlNiTW5pN3lkTjJSQU1MQml3YjJPMUZuUXJiNS00Rk1aaEJZQU9xcFlucVNqd3B4S0EtX1g1dndIdnRPeThnUi1UQ2NudUZKbl9MbWZxUU96WXdmQmFNYWhmRmxxVXNaU3E5ZU5oLTY5YTJHSnJ1UDVhQlVzc0d0VDJCNmtnZElaSXlnemtBT1dlemhubk1MbFlUeGlYVlZOQXpWRm1LZWZ0VjRJVlNXdERzeTBlRnhybDcxYjZCVjhNQWJMU3BoSjNOLTk5cg?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "India Today",
+          "title": "Axis Bank reports cybersecurity incident amid wave of cyberattacks on Indian banks - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMF9BNENub2hLa2pCeGdKN09paUFRcVpra2FKcG1YS3Q1MW1TdmUwb3hPYzdVRnFMTmJZdEZReGlfNXhiYlV6Yl80RGg0amhhTkZITWJJN2xrcThzRTdhLVVNcVoxMXNFbUFUNVY3U1R3TTZXNmV1czVsdkFaaDhIeVctZXE1SHN5dmFET3dfQXYwZGhoZXZYdkQydmxpMzhCZF9FeWFGUEZTY29mdU9BZDNtWXRHaGVkZGxnajdsM0JSazRtcmRSeVplSUJ0ckc4bU8zMtIB2gFBVV95cUxPZWE0M1U0QlJlcldQLTZXaWdlMm41UkZQZV9tWjRXNWpBQUxYbjZWdDhYNml4M3dKVDBMamtRaldWTXBmUWdQQ3NYZmkzMlBJSGN1OGxTcERZR0xSWnVBTUNyZFJJRnhZTkhBM2EtRDlSX1JPcU5SWHNzcjBRM2VESlpmLUlPUEhXQ1oyTlRRb3l2RUp0QVpTMkZ4Qk0tN2k4azRKLUNoeTBaWVNyWnI5V0h0Y0dMTldwcUE0bnc4UXFQaEV1Ql9LVUxxY1laaXRXMVdfQ2V6T3VXdw?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Axis Bank discloses cybersecurity incident, read the bank's 'disclosure statement' to stock exchanges - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNb2tkRXJRN0ZaLVBlaExjTWdXc0lfV3dWdVU4OUhoLXBHeHh5SHVYbWVKUlBjblJ5Zno2S0l1dGNialVWOC1maGstNzhGSUJPWm5YREpmaXpfWHNqV3ZYbHpUTzAtYncxS1h2M2ROV19FT285NnN6a1E1TFVwMjhaOW9vT0VzTUdFcmhmSTdMNDFwV3VsZ3pQeFVFcjVfbGtybmwzWThsSGZjUFdPenVOb2k1eWlUbjVVZWRralV5LWhoUUFueWstWERJTXQtTEQ0RVdIM3FDdm5TSHBaVjhRN1NKc3F1WjBpVTZTbnhnNUN1UlhuamJYdktqLUExTXRidEFVNEhaaERtXzVG0gGSAkFVX3lxTFBZa1IzUVpyb0JUaVFkaE1ZR3hJWXB3SE1DeFM0WGtXM1hIVmxsR1FqWlRtN1ljZExCcnl3R3J4Y3RkQjE0MlA3NGNYN1dqaGVyeUpfN0ZYblVyWmhTTHk2QmM4NUpORE1nSXdBa0dMUjFQUlhmTnNyYllBT2ZmMElWNDluQWlweF9HNjltbDVnNXY2dGZNMVlXa2V2Y2tpdXFEdEFnSGhvLURBTkR5T0Q4VVd0UUV3em16SHQ2OXVRT3pET3JlRzFreDljOHdmckNabkZxYjhnUVZ3UjZRNFQzRzMwRlh1dGhSWjBONFAwSzlkLUczaHZJVDRwZDBXVWN4MF9GU3EyX1hGblNnX05uVnc?oc=5",
+          "published_date": "2026-12-27"
+        },
+        {
+          "tier": "news",
+          "publisher": "CXO Digitalpulse",
+          "title": "Axis Bank Reports Cybersecurity Incident Amid Rising Cyber Threats Across India's Banking Sector - CXO Digitalpulse",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdy01Y0k1eGJ5MmJNVlIxUDcxQUhMcXpRanRpeEo1ZG8yM2JYMURZWXR1ZkZ0a3l3alFnZzZwbllZcnhNN09pRnV2aEJzU1daNmlqZHpzMjF4azJhUUpmRjVaSm1fcXFLcDQ1eEdTdHRmOFRsYkFBM1NLYVVwVUVxT1lrTGJtZTRmcEhnWHA4Tkh3YkR4em4xQ0hqZHBVdlZ1Rm93REZlT05vV01qem1oN2daYzlqTkdBbnFQSnlGdDdDZ0RESng4?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Goa Chronicle",
+          "title": "Axis Bank reports cybersecurity incident, says operations not affected - Goa Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbzI1dGYxNmNBMGVjRllLY0QtZXAyLWdWVWRoWjFWbGRUR2Z3aEVJZHVYcWJRakNuYjYyYzVRT2w0eWJEdUVqRnUtaVhKaHpWV0U3MmNzQ1ZZRl9JYTB2Q2hIdk54djI0WmVVTmhsOU4wa01naUFxa09kNFBRc3gtQUFoR3E4SjJxaHYtZGdRLWpjc1JHRzRMNmdpZw?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "ANI News",
+          "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTV1YzJYUEVrVmpyV1liWktsV0ZsT2tSNHNYTFNCRjF5YVRzc055WlV1VmJIZ0FKT0x5dXpJaC1wWTBDWFU5MzJWVUNRSHdwVnlPeXZFejdMaEFPcVhKQUpDS1VjRFJES0lDcV9KMFUzX0VEcTBqZWx1dkhPbTFhT0pLaHdyNUY0OElVVm5yZ192aFlJQURQQkVucjJnMkV6WEhSN00zZm5ENmFnUnMxZVh2azNkSjdOdmludHU4OFFxTkw4XzhmTWthdV8?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "Axis Bank says it detected cybersecurity incident but no impact on operations | India News - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0plcFBGRVExclRHMnpjeTZlY3lCXzFxcXQ3WXdpR1VFNGVEZXAxNTFIU1NWQlJyVEJVdjZBVFMzczFpS1VDYVZhR2NIcXVyNmpSdXhJQ3hZd3luNzN0d2Y2Y0REbUlrYi1oeGR3cHZvY3U1RTA2MzNhc18tX09JSDF3Nmo2b2I5OTMxMTNBbTh6cTUxakg4bWFWVjYtd0luekxpOEVOMEdUSEx3YVRhaXVuMkJUandrY01HaFJ4bVQ5ZXk4Yi1GU0Y0MXo4S1V6UUpLQVA1Z9IB3AFBVV95cUxQUjMyVk9yQ3JTcGJIOTBIWGxON003emhkTFpEN1NmRWFIeDRsNS16N3AtQ2J6S2paZmhDc1RFU0pGRmRwU0hBczZmTVBHZHhZR1k5d2xBc1FDbGt2Sm9Ya01Fa0VIbHVPcG1Nbkx6MEIweGdwRzhRMmNZOEotajJfalVPMHdTOVNVNDFaaHhlSm4tbjRVR3I0Nk82OFdjR040RDZoaldxeWVLdkQ2Ri1Hcm9GQXdJX1U1UXJSSWVLbTNzaTd1Q0N6T19sdFFjY3JSZmxnU3JIU3RkUXRf?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Week",
+          "title": "Axis Bank detects ‘cyber security incident’ on Sunday, stock falls on Monday - The Week",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnIxdlRhZjEtR2RFc0MtOFNabU9TRFBRM3NlS2dTRTc1OWFyS1lwODFKbkNMVkt5d1Z3cWx3MUlzNGtDMWtBaDFqR2Fub3VjZHRGMkJMVTBJV2xCbDA5LWV5U0Q1d2NLaGRBaXc0YkphSWhYMm1wd3lDZ2tWQlFJLUhaRk1fcGp1T0FlMWVUONIBlAFBVV95cUxQR25mYUludDU0RVFSRldnN3YxVnVoNmtNb2ZZTHB3bnBsamxscE5VV0hBUVd1N3N2cWpUbk5XdXJ6N0FaMXNqRG02QzhDX25xVkY5STFxbVFCdGE5VGlKQzZvcVpjUE95S211elRISzh6aWJ2SFNKOWtoTHVtaGlwLVFNVHFPcFNrUGg5WkVPVlpkVVFw?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "G Plus News",
+          "title": "Axis Bank Reports Cybersecurity Incident, Detailed Assessment Underway - G Plus News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYXAtYnM3dmtldllzQ2xmdE5GdEgyNVkxWWZHUEQwUjZTMHVaaTA5ZUY3dmNmUTdVTDM2VV9Sd3IzSXZFcWltS0s3aDRuQ0RGOXM0eHVDbzNEbWRYRVNuOGhRNXZPbENFaWR2aGItY0hCNmFiRFg2TndvbjNCZms2MzRLbzlvaWVfZnpIYVdzM3pVaFZhNnZNbmtn?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Tribune",
+          "title": "Axis Bank reports cybersecurity incident; says operations, customer services unaffected - The Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamdTYi1NNVJ1c1JCb1pOc1lEcXRTNms3NE5IVTRyOVlTQ25McEp0bEVEeVI1T2J4c1RJVmxjSzZmNnNlaG4wYXd3OEsxRHJYM1hTMWE1UXpLcW54OE10NFBRNzYtZkNHQ2swUnVoTXVaNW95cnQ1TURfM0VVTTg5dUFKb3pJV3NSUW53bWhNc1NqdXVsLWVzNG1UOThQdWNseFNZaUpmdGsxMXJWNHEtMXNVUTdpSk5kemV0Z2laMVlIZVg4eGFxYdIBzAFBVV95cUxPV0oySU1Ma2N3QUZQSjlOaS1kZXdVT3F4XzRLQkRvaG14STczSHl4LWpVNUg2ZmZUUmJUU0V1SFR2MWpDalhmUHJsR1FSR3MwRWJ5MUdsVGRSSHJkMVJFQXpYQUFqcVFBU01YLVZSTXhfc0pKVTB5NFdneXhCYWZZN3FjZGp3QVFTOVRjYnhra1pHV2VETzBKdDBQN3RyVG52UUpZODlsaTlsRFFfek9FMjFoQVVkcTBSVU52U1RVa193a19ISUdVRWJKaTI?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "Axis Bank reports cybersecurity incident, says no impact on operations - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXR5eF92ZzI2UVY3QXVDaTBsZmN3eldLMTNDMU1OeHhQTTBZUU8zcnFEdzZLdHpnRzhuTDlzTzFBM0tVdk9HMWtxN2ZDNGd0UlhrblV0aVhSUDJ6bVdIZXF4ZVR4YnRMcGpQR0ZBMWRNbjFIbmlSQnQ0dVFlLVE3eE95Qk5sY3FfRF9SVWZqb29jc3RoNFV6UWk2bUxacENhTkJmanFid3o1YWpZejdIaGwtVTFsWnpWN2lCUUFTbzBCSER6dXd5bEVhemFKeW8yZHpOYWotUW96ZHPSAeABQVVfeXFMT1RyMUg1SW00c2lsdFJFakFIWU5NQXRraFZ5OURYMHJGdFlpY1ZzcVk2VzBHY0IyYTZ6Vm84S0JQZ3Fqb21rUjBIcnRad2dCc0piRVlHeGpJUDE0ZWs1SXRWYmJReTNUdlpYMzJieDhMN2pTempiUExaX19NVklhVzdEQXZJeG8wdE1DM1dkSkdoMndUZmQ1RlhRaTN3OEFfWEFMc2ZjQUlYVEpGN1pST3JlTmxnNW1EWmxPcm5LUlhEb3RtMVlmek84c1VZVW9RU3VUdEtrV3JkQTZIWnFEWUQ?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Open Magazine",
+          "title": "EXPLAINED | Axis Bank Reports Cyberattack. Why Are Indian Banks Shutting Down Digital Banking Services? - Open Magazine",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUFhUTEkxZ0Izemg1S2t3ZlZidDhTRHotWTlNWWkycmFuZWlkZlFua19fc1lMNExKOW1UeFAtUU1kUWU2d2lqU3plREI2a2NaczVFWlp1cU1mTERpQVZQSEw2Y29yVTJDVDVDZGR6bnhoVFV1VVBvU2djU2x4RmlwRUR0MDViR2g4LURUUDFwcHZKeThGbkZpODVmY3llLUg5dFBCaXV5dkhWUEl2OG5HcmZsR0Ffb3E5NkJTckc3dVV6djY2LVFmMnR4Z3Rpbmw2Wmc?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Hacked.com",
+          "title": "Axis Bank reports cyber incident, says payments continued - Hacked.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkgzSi1BeGJmMEZnVkl3Ui1FcWx0dmdmMGtsQ2t5cWl1Vl9BaDAxajUyOW9UT0hwdGFKMzRZclhjRDFhR0VXaGlqRHdaNUswZGlhQ2gtNzhTcUFscDJNWkEyallVWmxxMzJLaDd4TkNhZGM1SmsxbmdVc1NZLWZsSA?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "TechGig",
+          "title": "Axis Bank reports cybersecurity incident with operations and services unaffected - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDVUTThTa1dRajJjczhfYV9ndzRtbG4wZHRfLXRPbE1SSEhEMF9GY093MUlFbkRsWDV5eEl0VlNKY005NE5DMnhvM0k4UmJaNVl4WUJKMWZTd1FxdVRDX09xd25fNl9lc0JxakVnekpLZTFhaWI1UkZJTFppS2J1a0pfNUhOVG11VUFKTWRzcjk1NEVpZnRfcHRqU3pGZjRHSWZXc0FIUnJqT2lSNk1WRmFGT0hrb05BVGQ1WXdvZ3k3anNNODlHetIBzgFBVV95cUxQbU9yVy0yVGtxNDBNRS1ZMVlTSm9qWUhRZk5MLU9SWDJzUmFJbEVXb0JCUkRPdDBVbFpOYmIwVmN6X01qaXhESWNzR1Ixb3NXTEZZTFExVm9hcWpsYWJvQjluc1lQZkFHalc1dy1lS3pRMDBVLU1fUUl1STFHS0JwZTFTbEROT1k4bUttY0NKZ3FNLUYwMnNkbktrYWU3dk1UcnRlTHZ5MklNOF9CVjVWSlQwMG1qUEI4dFkzOElVYUNpTlBvcXhoZW9DbFQydw?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Pioneer",
+          "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected - The Pioneer",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWW96MmJ5dVFVNUo4cDg0QWhiR1ZiX2w1NFFmbEZMS3B1WDZvenNLUlFkN3hKZTl2TWprSTEwOFFKeE1fVko0LVNrMDB5OHpGbXVuMVhPdG80Nlhxc0F2OFNqRE1mNmIxcjRFRHpaYkttZUxmNWVKdG9PbC1xdmE5Y1JPSHpxOFlkdnh1a3ZsTnpnakdObHA2R1RB0gGnAUFVX3lxTE5MWmQxWXNUdGNoTWl1bWcxUTVQN2NoOTN1UWRHdUlnT3lDVnRVWFA0ZmZ1eTQzTjM5MFQ1dHZpZ2ZUX21wOS1mWmdEQ2JodGJEUEdZVjY1bXE2UGtpYVF1cW93R0ZQaW1wWGZsNnZpOU9EcjZfODZ4ejYwa1IwOUhTc082LWp6U014RFEzNk9FX0FienBZUXF4VFlZQUc2Qi12Rzc5OGpB?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "Axis Bank shares shed 2% after cybersecurity incident; lender joins growing list of banks affected - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSGFUTFhRSWVDUkZJaHVJTHdfX3NHYmZVeGx6WHozaFhrdmxkZFdZZFJGX0lNTXRyY0NkNWpndzB0enBJSjhlc3I3M0puMDZ5SWtaYTVoVDhPNUt6SXp4LUJuX19YRk5BSDlxUzlZTGhUblNEVldMZ3V2c0x4cXg4MzNWSi1wdHB0VkFHMHpDdEZ4Y0ZmbHZmcmlZSktFX1prYmlzM0ZpSUhpcWpSRmR1ektNMjV4bHJUdW5adnRQS2t3anUxazFUVUQ3bXRiNURYcUtEME0taXVPMkRENEpUdE95dlZKQjRUYjEweE5jZnZqYUhXVkNwVGdKS1JMa2RwNlHSAYcCQVVfeXFMUHd4YkpacUwySENTUEw2cWVwbGtkWHdnNzRtel9QWEdqd0J1YWZMdUNIZkVPRzRvTjRDTUVzeUtlNFFDekd5VlBCRFh4WXQ3Uk96WlNKN3ktb1MwRWxXSy1vblA4LVU3WXhNeXNOcTN0cmx4Q2UyTlhsZVFGaldQU19MdlJ2UFdZRW5UYXlLWkF0dC01NnI0YUVGNFhRY0liajZUREdUNmpObG5vdVl6N0RGNDlfa013NzI0NnBNdjNGelR1NjZhVFFmczU4Z0pJck1XcHQ3azhqTmMwSHlFYXVuVHZfZzUtWmxjdWtCYzJsNG5UQmozZVEyeTFyQTE3U21IbkctTE0?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRGNOU3V5d3VXLVJhbm9EbC1OWFRDSEQ3cnl3ZnBYOW0tQmJpaEZkMlNxMUEyTGVvMXVDUUQxUEN0bmd4SV91cWFDd0VVVU1NdUFydFlBUkVkOXRicTNCbmdDWWVMcUVvU0ZicnBwS0FLTnY0VVR4Wk5JcGh3cDdsNFA0WFU5UjdYenhHd3JvXzhVaFhNYnVMN0ItUmlfb3NoaUx5OXZaUnZVaE1MWXBvS3NVaGRnTVhUSXZpb2JiYlB0c08xbzRIRW5BUGpDOXp0T2duVmZvZ09OU0duVTZ2MzR6eXRyT2pONkdQZDlwWHFOU1poNXphNE9qSGRhN25vOWp1U9IBigJBVV95cUxQSWJKUFpDa2tLX2ZMbTgtQjVaRTVDYTdNcVJGSjFSWXZDenlWRHQ2QmVrQ2lIeFBRSWh2MklkMGcyLVcwT1J1NlUzVEctX2ZOU2FRVUR2VjVMTnhyYmJhTVZlUV9QajFsSnVCdWZCUjA2Q1VDMlpaa05WcUM0bjBrU3dyTG02YVVTRGQ2WFBvZEdCOFNRYlhoYjFvVGxDWkZLYnFXNjVfWVhMbXVyX1RwZi1tVEpucm80T0FEcGROckFhajEzVGtJbG9KS1ZCNk13eGdDdzZ4TWZVUmNjT25LcnVVdVNqUlEtbDBySjRmamVXSVpZRWVPZ1Z2ajhZZFp4b1IwNjlfa0o1UQ?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Moneycontrol.com",
+          "title": "Cyberattacks at Indian banks: What happened at Axis Bank, Kotak and 6 others in 14 days? - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQkR6QmxjYmZhTjZra1dwSHloOVE3MTY2aXp6VjQtQzdPSkdLeEtiWmQ2YnF6eERlcS1DR0o1U2UwZjZVWFJrVU5PMlJsclZVTEZ2TXQ2T2hpOWRNbU8zNUNWUG8ycXNVTkxfMXlUSmJPSUlrRU9MWDlqUGVtZ0J5WGdJZUdTdUtkTEZKZHl5aHB5RzA1ODE4cHZuTE0wbXh6ODNXZE42dm9mVGVLczNrakJpNWt0S016RHY2dThnakQyMnlJd3VNSFREVktxYUhDT3l2bXdGcjFsU2ZNSmFYZFBRLWlvQlJwY2xF0gHwAUFVX3lxTE9Zd2UzYVhvVkNKcmYzN2Z3elk2WWpQbTdJQWkwTTJBRDg1T2ZLdVA5TUMzWW9zZW9fbXdpaTNJZE1tSEx3VktUM2JEMzlGdDdUNUVyX3lOS0NBTEZ2ZzFVaXhJaWZsTXlkSmlFWkVSckJmbWZHXzdtazlHMWwydG1WSm55NnNmMW9qUUpmSmN4S1hEVEo1aUtVd1Atdl9Ob28tb2hWZ0VLdXpkblYwSU1VNHNXUnFjazBJWEdSMWJULVJrVzFiSS1NQ3ZzQ3BWcXhrOGhaOXlXdzFqNzd6TGVlRlE4S25jRFd4YThvSlhKVw?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Mathrubhumi English",
+          "title": "Axis Bank detects cybersecurity incident, says operations and payments unaffected - Mathrubhumi English",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSURjbzhlRW5xMmJrc2NtSlY4UWxzQ2gzbDFLbVpwY1BTanpPQ3VtV2ZXY2ZMUVVYNWtXbDJwekJKZDRVeWxXeFZwYUlaemU0WFdzTGpCR2ljZlVBT2NuOWJ5SjRRUTJEZEd5bUFoRHl4N1h6ZTVfcWlDZ0RBTGdOeU04UmxjazhsMXFhX2hLUHRHU1ZaYXN4Y3JrLTlLQUdpRk9xMHFnOHozZFhTNmpZMzNOX2dNM1RyazFTY2plQVFxZTg1bTFxaXBnWDZfeEVW0gHWAUFVX3lxTE5yNGlsZHJvakgtYVFaajR1Q3NWN0RWOUYwY0VvMWg3RGdDdWEyZjk1LXZuNGtNRDNWSHBIVEF3eExoelJJUFNSOEdOU1p1azJjSGN5VXlUby1zYXlCSnFwNHhzTGJDcC1ReHVtb0FHaDZTWWR2VV9CLUFkVFJlUHVKYXo2MnoxcVB4VzdCUG55T3h2blV5d2o4UlU1TFhGX3luOVJsRGs3X2toQmlZVjkyWVV0QjFkcEx3R1VpWTRxM2YtbTQya21WLUlfWVBlWTFVRklSSWc?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Cyber Press",
+          "title": "Axis Bank Confirms Cybersecurity Incident With No Disruption to Digital Banking Services - Cyber Press",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XY3AzcDFpMzNUdzg5RUtPWU9VVlRneFJXU0lCYWd2X1NWNVVfZXYxTm9nYzVhYWx2dDlvQ2pPWmlNSVZVLUZRM2Q5SlJkTG94dXNGYUZ0NVhuX0xTUjNmZV90Mkkxc1ZJbkxLM1hWVlh2Wk3SAXNBVV95cUxPV2NwM3AxaTMzVHc4OUVLT1lPVVZUZ3hSV1NJQmFndl9TVjVVX2V2MU5vZ2M1YWFsdnQ5b0NqT1ppTUlWVS1GUTNkOUpSZExveHVzRmFGdDVYbl9MU1IzZmVfdDJJMXNWSW5MSzNYVlZYdlpN?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Hindu — Sci-Tech",
+          "title": "Axis Bank detects cybersecurity incident, shares slip 1%",
+          "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+          "published_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "bengaluru-power-utility-s-server-2026-12",
+      "organization": "Bengaluru power utility's server",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Critical Infrastructure",
+      "sector": "Energy & Critical Infra",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "display": "2026-12-26",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-26",
+      "reported_date": "2026-12-26",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Bengaluru power utility's server hit by LockBit 3.0 ransomware attack, FIR filed &nbsp;&nbsp; Deccan Herald"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": null,
+      "summary": "Bengaluru power utility's server hit by LockBit 3.0 ransomware attack, FIR filed - Deccan Herald. Documented from Deccan Herald on 2026-12-26.",
+      "timeline": [
+        {
+          "date": "2026-12-26",
+          "label": "Publicly Disclosed",
+          "detail": "Bengaluru power utility's server hit by LockBit 3.0 ransomware attack, FIR filed - Deccan Herald"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Bengaluru power utility's server, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Deccan Herald",
+          "title": "Bengaluru power utility's server hit by LockBit 3.0 ransomware attack, FIR filed - Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmx1eFQ3dDNVZ0ZSTGtPYk9vTnI3RmVFSU10QjE0LXFsa20yS0NUUGZOZUVmamotdVJJY2N5OTlkRUhWSmN5U1lHTU1sTlR6T19Ub1FSbVRrOE01MFhFdFFrUFQwbEpzZ1ZHT2NicjdPU1VVX0tqSnQxR2hfQjRyaE5TcXl6cmJyMTA5N2dIbWNGcEdsRWZhWl9waFpNS0VnOVFSN3BjbzhtVlJQakF4ZUJ3WFViSHlsUGFaM2c1U0xicFZGdTdXbVVEeDdEalNlN3pVOVRCNA?oc=5",
+          "published_date": "2026-12-26"
         }
       ]
     },
@@ -692,6 +1586,34 @@
           "title": "Cyberattacks expose growing vulnerabilities for India",
           "url": "https://entrepreneur.economictimes.indiatimes.com/news/cyberattacks-expose-growing-vulnerabilities-for-india/137102878",
           "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Business Standard",
+          "title": "Cyberattack disrupts BESCOM's solar rooftop services, FIR registered - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5",
+          "published_date": "2026-12-26"
+        },
+        {
+          "tier": "news",
+          "publisher": "The New Indian Express",
+          "title": "Bescom website, solar rooftop server hit by ransomware attack - The New Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5",
+          "published_date": "2026-12-27"
+        },
+        {
+          "tier": "news",
+          "publisher": "varindia",
+          "title": "Ransomware Hits BESCOM, Exposing India’s Digital Infrastructure Risks - varindia",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1FIOWloeVkyZ1RCMTMzVEpMZFNaekhRM01zX1hLWDZrbTNVY1lteHBHOXRwZG9LZjA2MmlHMkpKMVJKVVA0bVU2MGVMZ2tjV21RN3g5eE9YaTlLcGNOMHVOWlpuY21NeWowdzQtM3hJYTF6UjdPeHhmLWJ0VHRpVFJIamg5dGtJdG9wMnFaeVdkZjlIN0hUY1BqVXQ3cF96bUI0RERLWUh2Vm8?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Siasat Daily",
+          "title": "LockBit suspected in BESCOM cyberattack, PM Surya Ghar services hit - The Siasat Daily",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjVxb2lNZm5MUVBKTDBhOHZrdG9EX1YtLVM5VUN5U0NqanpIbTc1VGV1VEdSb2dRdFJzQ3JMbm5rUmpUdlZxZUsxYnBYczNILVhCckZtQ1RfRmc3b0ViZVNIbVJBMGN6alpXVUp1UVNqYWstMU9LZWt5Y1ZJZ0hjRU1vQzRjYnpGV3RCV0d1VktydXZoLWxTSFR5WjBfM2c?oc=5",
+          "published_date": "2026-12-27"
         }
       ]
     },
@@ -877,6 +1799,34 @@
           "title": "Bank of India, CSB Bank, Punjab & Sind Bank and Bank of Maharashtra Cyber Attacks",
           "url": "https://www.kotakneo.com/news/sectors/bank-of-india-csb-bank-punjab-sind-bank-and-bank-of-maharashtra-cyber-attacks-raise-concerns-over-digital-banking-security/",
           "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Jagran Josh",
+          "title": "Major Banking Cyberattack Wave in India: Why Are Bank Of India, CSB Bank And 4 Others Under Scanner? Check Affected Banks, List of Tips For Customers - Jagran Josh",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOTTRKeERLOGRmZEpjNTczcFl2VTZLRjVyZklnRWR1am5qdldXcmtLLUI5MUVGUThHbzgwUkRmcWlKNXJyU2dPUE1UZVVnMWJ3MGNlZ1lHQlNLOGlPYmlxLVl6R09mczlWNW5UWU5RTmcwb0h3NGRuOXpHWlZHRnZ4RkRNd3NoeS1OSUZQX3cxYWJYSkZWVkM1T3M4NVE2TGFiaWE2VkUyZFZQeUZDaTlfY0JPMzQ3NE5lYWxEeF9xVXZLZTlzM1BSMXpBU1UzNWhOMURvUXFNN1I5YjBmU3lIaEw3dWVIZElrb3paeEVWcGRRdEpQa3ZXSTBpSEJwMks0VjY2TE5EeDcyaVBtME15anVR0gGYAkFVX3lxTE1DT0wtaU9YNER2MjdZNU5oQjNHWFN5SktmTUJHekUwLWdZV3FyWDNCeHdtUk5zakVUZkVEanJIbDBjd19IblV1ZU1SQzVxdE01MTlJczZJRE81ajJCVHZ1RzZRNHVDX01NV3BhTWNzVUJybDVaVjd1YmNWUHBwVVFPd2NPazgyOXNWMXVLb0tCSW9ib2piQ3Z5MGkzUS0zOW1aMWJmOVBSbmU3WUJwQlJjZ1l6TEQtb1lZU0t6TmEyUUpwQ2NXWlJPSDd3NmxTNkhPY3g0bWxUY0ZraDU0LW90X29NSWZ5MDN1eVJsUnBTRnQxR1NnV0dBakRFRl92bkJFUGR5bnhBTzk5RDRqdmFRY0tnbTNTSlk?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kotak Neo",
+          "title": "Bank of India, CSB Bank, Punjab & Sind Bank and Bank of Maharashtra Cyber Attacks Raise Eyebrows on Digital Banking Security - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcUxqOC1yUzNPNDd0cERDZkl4N1FWSURzSEwyVjRfa0gtdFpIZWdWX05QZkdsa2V1WW45Q2ZTTW91ZU5TcWdmSWFQMEprbmNWcm1FekVnWWFuOHA0WnN5Mm9Ja002QW5zQzJQMVUtRUpLSjNMN2FyVzkzVHVJWndCSy1WZjl5Q3dLMkYtU1FoUGU4ZXhGak9kaHYySjhDLXczTEUzT0NCYXJYeTdYRmFuY3doa1E5ZnJEUlR3bFhpRVVmaGMxd0Fzb195SlJkTHViSnJXREt5RTl2VlF1NWtVUkFHMnlwdHE4OEhQZHRSRGF2RG8?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "CSB Bank flags cyberattack after suspicious transactions in customer accounts: Are your deposits safe? What to know - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVl94cjEyQlRGa3BwUTRWQzVENDlHQm12akowYzFlMFpoSjNIbko1N25WcXEwRkpidnIzRW1hUW15aGVtSVQyYmhTMTg5T0RqMngwNTcxMWFBMzQ3TzVTeWtNaFV3VVFEc1dYNTAxZ2w2bTFPVXhjRmZsbmY4NVlPRkI1V1N0TjE3MTRGWHhZaDhNUzhrTlBJd0s1ODBJMm5kZ3FjeHJ6a1hFRTRjNzJ2UVZtZmlVTGx3UWpsSW5KaHdPZE5sc0hWTWExZ2JNaUZpa2RFNTJrd25OS3R2S1FicW93WV9HZXFuUzVEMW1XQ0xtWl9zVWlWdE5PMGhGekNSRHR30gGIAkFVX3lxTE5yU2NtQ1JXTmpRVjE5SEE4N1E1SDh0RmZBT3kwTlI4eFcwXzJHRVlpanB4ZkFvQXRpaU16bElac2FNbUtVUzVLQlhid050WnZLY19wcGRnRWdjMUNvY2FkOEIxNUtEZzBHOUtTeGo0SkNRcjhSQzhpMnltcTZVV3BzR2pjOFJ5eHNtd0h3aklUUDFaTEJycDM3RFJwUFdCNHg0WFkzQkpLaTNSbi15X0FMUFZmcnAwU3I3eG1WNmN4QWNkSFZPUE1GTGgtYks1ZmUxcV84VS14SmtjN3dkT01sbnYyMU1EN2lpSG1CQ1gtWjRYbnVBSmNCbHY3Y1JEc2w2UGFvaEh4aw?oc=5",
+          "published_date": "2026-12-24"
+        },
+        {
+          "tier": "news",
+          "publisher": "The 420.in",
+          "title": "CSB Bank Detects Unauthorised Transactions Amid Suspected Cyberattack - The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVhvdUU4UV9jZ3dFYXlERjNibUN5V2VqR01yaE43YzJSblA4TDZpakdqdFVJRlkyYVh2MEhGcGZFV1kwd2s5dzRJa2VlbTE4cGhyVVBoYU1hbGVKUXBWTDhuQU56VnhhUGtxUlVtUFJjV1VyVFJndEFiaVEtcTZoX2kxdmhhUFZzOC0wMF9iT1hyN0Rv?oc=5",
+          "published_date": "2026-12-24"
         }
       ]
     },
@@ -968,6 +1918,454 @@
           "title": "Bank of India, CSB Bank, Punjab & Sind Bank and Bank of Maharashtra Cyber Attacks",
           "url": "https://www.kotakneo.com/news/sectors/bank-of-india-csb-bank-punjab-sind-bank-and-bank-of-maharashtra-cyber-attacks-raise-concerns-over-digital-banking-security/",
           "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Bloomberg",
+          "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "ThePrint",
+          "title": "Bank of India filing reveals data breach, temporary halt in fund transfer - ThePrint",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbVNvZW1NdS02U2liWnllNHFFN2lHLVZqd0lmRkxHODdPNmZ1anFya0NMazhqU2g2a2xLcUZIV2ZlRTl4WFI1WUdXaFFncUdSQldnVjRqN1ZPWEIxSENVNDdSQV9xT3NOeVpmNnhXU1NBSUhzcFBQSnByUXU1Y2sybXV1dGNjbGQ5XzlrV0Z1RERHbm9LdHVHZDdMOGg2ZWZQX0JHMWN4VHZmVDDSAbABQVVfeXFMUGJ0NzFOdFpZMzZjeVRwaHM1TGYwbWpkcmk0X0YwaU5jTEJTQ0tuYlAwZmx1TWlmVFNuY2VRMDFTWG9YWnhrSjZ6ZHpQT1IzN00tZkZUQzdBSlZzajFkMjU0M09BeEZDdnp5cTJ3Tkw1a2xkT3BHX0RGX29FYXdDUDFfUzZoYlRmRHY1X0ozU182SFNfcF85NXdYNEVtUjFBSld3WUEwb1RyMkxWWlV5emc?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Business Standard",
+          "title": "Bank of India shares fall 5% after cyber incident after likely data breach - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbnN3RDRKdks0bEFXTFdoMnZUY3hrTzRHTnM0QlMyM05QU2VUUXBhQlkwR01MWjRFeWU1dE54SHE4NUNIZzdNY3RIOTZleFNmdl9uanMzUDhiLTVrLVpaTTVtUWVNM2NibUtzNzFhMkxQaEVEZU9UMzltV25XT296MTdiOXp3Uk9LNWNHZFVSLUJkTVlIcTJiaFNzb1MwN3laRWIzQU5HZEdUMGxmV3NhYk5qZ1ZkZ1BZaGhzLTJ6X3ZQTTZKT1Nja0NUbmg0V2RZQ2ZLT9IB2gFBVV95cUxQcGZrbzIxbDdpSXA3cGRYdW9pOGg2X0MwMDYwVW92enJHWGNzNDdsZS1rc3h2YldXOEJUd1lmNklHT2VoOW9BQ21nQ0ZHdk5qYjB2dVpiRENFNjR4SnZQQy1reFo4UGdwTUREMjlLOV91ZGxOTi1uOGxlVEl6X1ZhRFBlNHA5LXNrbVBYNDF2TV95OEE0UWFWbHJVSG5JYTFoOHFoR3QtUTFTaXc3OG9sRTJPczB1SGpmMG9RZWJRcnBBMDBDWlhXd1pwVUtSeVZJN0xIRE5LeFBOQQ?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV Profit",
+          "title": "Govt Gives Details On SBI Data Breach: 3.75 Lakh Records Reported, 4,280 Customers Affected - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd0M2SHZQb1JaM2VqLUFwQzFKeW94RjYwYWx3RmpnM1FKSXBTcWxRcTNpam94c2cwZnhRQ3RDV0JCUW1kbWxWOXRySlY0RGhjcWE4akUyOUU2VW5NMEhJWTExRjk5RGdINEZtTG5NRjF0MDZuTU9MbzJibXZlME5GNzNYNHZiRE15MGZpeTgtM05ETnA4OGhXaTZlYlVXdjh3S0tCZXhub0E5Tm0zbGM3MlpWTVU0bDZiVTE3UXB3d0sya0wyaDJCREJuMEg1aTBTa2Nn0gHbAUFVX3lxTE9abEJoTFlXY1NnLWNzeVV6SzVwRVNWNExiS28zWTl2MXBhMTlLclkyTnh0eGQ3TkdDUkpXRU1mLWEzelBUSjQ1NjRkMG9aTmVNV1ppMzB1U1poQWQyRmJ2NThZWEkxLUVYTTNNSWFEOHpQb0FyZWRXU2lqR1lTQkVpT3FVUFNPZFhjNF9KcTZadGdUaDFjRGtfdXVFQlhrdVVtQTg1OXpkLTU5cmhWSWpmeGk1MVJTRUg0Z3gzbUJFaEZCRVdFODNNcjdPZ2xkWllDUHp2Q1RzdnlQVQ?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaWFBS25PdGxDWkdRRHpWajdKaHJ2S0doVG5zVWhIX3lPTnczSFhTMXhoMTYtOFJNUkNDTjRwb2plZjFwUjdabGFfNFRISkdBRVZJNGNTSGxjNWtGRkhMU0JrUENoMHFnTGdNLVpWUGNobDhWSUF0NkNCQlhGcm1vT2xudVpSYkVJTE1iMzV0QmpnWThwQ0RyMGFCOHFkY1JhN0xXVkxiM0RmdGxfdzZ0Q003TmRTVUZpOTNIaVBNUVpIQ3pFS3FoS2FLWGtFRVRudThqQkJhX05RMjFGcjQ4ZWFwQjN4eVF5QU5Sd1JBU0YyanctczEwNmZMbGRIWVBHelFhTEVFc1Y5WGZwaGNZ0gGUAkFVX3lxTFB2NUMwaENFNzVreW9OTjR0NlBadzRsODNXN2R4SHIxYXB6bjdnbkp5LWVlSVBJV2t3d2tjWnNFWWt2TWNHOXdhTUV1LUhjeXRNOUZaTU1PZkFGVmdLbGhnU0huR2N6V1BTT3NZZmstU3prVGd4MWpsUGpiYnlpRGNNUjNtR2lFYXhjMThjSzlzQXk5dU15RmF4YkhlNFRjZTZyMFNMV0R6N1h6SzlYQk95T3I4Yk5wSWd5TlZGUHpyRXdWXzk0SlNRenJoSERybFFJTUlfVTNRVGxQa3JzUU9vV3lQOWlFVExwWW1FUXFMSUZ0enlncVo1cUJTMjl1VEhyaXhyV0V5WDRram5CeFBtTVczTw?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Firstpost",
+          "title": "SBI data breach: 4,280 customers' records exposed on dark web, government confirms - Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnFBYjBVNVpyU1IxaDY0azVjSWFuUVh6OGEzX3JTdXp2Z0pnWEhJb2hXUTU0T1ZUSV8tTXF1Rk1YQ1Zwd2xiaGdzUTZOalFCNE9HZnBaSkZoZVRkOEJrc2VuNi1FQmVGelBvbkNXUWFwREdRRGFuZGJxTEhYVlpJUDI5N3hUc3VnT25DcWk3WlpkUnp5cDRBcDBQOEJSSXV10gGmAUFVX3lxTE44d29qaG84Ump1MUg2V2xvRWd3aGg2N1ZwTVpYeGpCcEV4aHhYNUI5N1NvbV9zcWlfbU8yNXd0NTVYUk1zNWNBVGtLZDFBM1BITHo4aldvYVZMR0NncHpmaUVLbDE4R1hlbFJBbHB6YWVVSktSUGNieHVoc3RDVFNhVFpYNW9Yei01MTFkMXVMN2hiNkdDZmJ4RUdCa0hlQU5TVXdRQnc?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Insurance Journal",
+          "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Insurance Journal",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uN21kcU9Jbk4xOVh3X2UySTdobXRYenhrSkVwVmFSTFFYTjRFVnk1THdWdFhJME10dzUxVVlzN0Jvd0FVUXJ1dHA0SHhWM0FyV1RCLTF2LTV1Y0haay1wSl9kWVo1cm96MWxuUFgxWFpaajA3b0hkQmVNNjdrQQ?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWkVMVUpoY3cxdkZvemNmWElvVUNreWsyalBDa2NHSFRYQjk3eEZVd2RxM3AtekR4bVNRanh5Y0hrVFEzd2xlMmJGcV9Ec1dDOTg4a2RkcDVnOU9WN1NtdURRcm83MmxkeFBXN3M4Vl9QeW9sNGNlcG1fSzBTVmxyRG5wLWtkcGdFMWhfWnRLUTNxQ3dRZlJDaVZia2F6WWJMa0xVbjBiN3BjZy1DVWppdlh6S1VvLXZmTnVCaDQ1UVFKMU14djhBV1BLTmNfU2Zwc3N2N0pDdEgtR293T1AtZzhQWmZaSkRPR19FWHJCS2Y1ajY4am5lN2daQkxvVGFna0xYNdIBigJBVV95cUxPbTlKUTNBV1hVTmlmSzlZcEg2NzdRcG03Tm4yZFJMbVZkU2hYQS1GOGoxSnN6VzZpYzE1UlI3YTRwX3ROeTFfdHdVY0VmMzd4WmFhRWlpdDFrNG5CQUJ0MTJ6ZjNVYkVCTHdINmZJeVp0bHU4a0hra0JOMkhCOENyTnVwdXY3NG9TY2o5Wm55R21FVXNFZ1ZrUkpyUk9tTzlqUmgxRk14Tk9PbnExeXpuLVJ0bWlWMzlJaHlNVE1YR2U4cFgtbl95WTBlZ1FKenNvbGx3NWR0cHFDNFNvUy1LQkJqMEs2TmNtQXhycXFzZXRCYnA1dXpXNkt0Z3BCeVVnU2xjNU5YSnIwQQ?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "CNBC TV18",
+          "title": "SBI data breach affected 4,280 customers, bank tells Parliament - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkMwd3I2bWVCZmowNnpRUXJCdkczdGoydUhpby1RS21hSk1Cdy1SMHR3NndEUHJGQmM4Rm1yaVR0cEQ5UGE3QXVieWp1UEdteW43dWpVVkdzaFg5QVRrWlQ2bGR0c2ZYOTNpcXdQTzhha1E3NU5PVnNYU3FkN1JJZXpXcU5ibzJiQkhiOERzejZhWEw1SUVYcWxpdHRBcU9jOTVIRlJ1VnNVd0g3QVV4RE84dVRBaWPSAbwBQVVfeXFMTThPaTRXQVNhNXFOckJGdnRwOXdnNS1YckhWVTV5UTliWU9iaGhtVjkzNnM0WGJVd0FPTkt2QUVJOWYxYno0ZEpFSERNTmlrREpsRjVNYXZiYzFDYVRlWkxpWTNvRlcyWUVKem1sczZ1R2ZxdHpuVUJXNUNZUHhGRkpHNHhYdFZvZF90X29yeGZmV1BOSUt1NjhLMUc1anBVdi0xM1dLV0xsY2JBTnR5R0tVLS1aS2FGNHFIOV8?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Anadolu Ajansı",
+          "title": "Bank of India halts digital fund transfers after suspected cyberattack - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlVmY1kzS0x3U294eU9KSXpkNjEyeE1NOEJWSUlBUWd6RzdGdVFrVTV6ZWFyTm1CMVU1UlVVaGNwdHVFYnRubjlTS21WYlZzQXQ2bHp0c283Tmw5SGJ1ck15N2ZOUHRSWW9TeTN6WHhsMEZUSjFIb1doWE5nQ1VQVFk0N2lteEVQMkpFa1ZGR1lBN216V0VFczVtcUczck01bFpjSU5NUk5DcGdnS3l5QQ?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Pioneer",
+          "title": "SBI data breach affected 4,280 customers, govt tells Lok Sabha; 3.75 lakh records reported - The Pioneer",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnBKUEQ5TVJFMjFzSUFQdWdZdHpXczRTNlZydTZSTGZEQ0tuemc5bUVKd09waEpzUS0xcVA5SjgxbGZUSElrNVU2UDZCZVZxb1pwN1FJaEVqNEYzMFZrRlJnQ0tmWmhkcEZSOFJVT1FOelVydDc2Y2FkbHVleDF0bWdzdjUyNThUaGg5em12ZVcwUl9jSXZsYTd2X0xtQ2hoVGhhUW9JaDJYbkZMbDBz0gG8AUFVX3lxTE0wdFprRWMxdThIcmluN3JkMDY3OG8xZ3ZHbFZNSVJRX1N2UW96aWt6dXNYeEpwSjV6LTZYd181QnFFUGh0aXMxelUtdEFhY19wZDNWTGZ0NmloUUlWM3lHcXZMY29LTTVZaTRvSWNENERVeTVWOXdMVEp4UDVrT2FpTF9SR1lleHgxVU9lYV9WRnNZWE9rTmpQRkhHNzJVcUlyWnhHN3NLRDNIUktBWmdGT3BQZFhSQ0FKWGx5?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kashmir Life",
+          "title": "SBI Data Breach Affected 4,280 Customers, Centre Tells Lok Sabha - Kashmir Life",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYzFrNTFmUkZnUUhxVmRZam0zdDVxUHlzWFdPYnVQQjlTZlBYUHBXQzFBWkI2b01WeUZkSGh4ZU1VTS1pRE8yZ1FlMTRCS0lGNlprXzdTTE5IS18yLXI5RmVXcnRuMkQ3dXgtZzZIZHlFRTZZTmVaTWFnT3BOM3RHdlF1bXRRbVZaSmctQlN4VURodms5RXE5Q2l3?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Rediff.com",
+          "title": "SBI Data Breach On Dark Web: What Happened And How It Was Handled - Rediff.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOEpLYW9feVFPUnA3aVh2NjdVLUFtX3NoRXdQMktXQmdpOXg4RWpsMWo1YzFyUGt6VXNfQjdoTlNfX3JBZ2NJZE9DRFVOQ0ZnZmFYdjhEWTJ6WGFOZDhPdUhoN1NTWS1PM1llZTZoLUs1ZERfVmctSEw0MExPck8xZnF1M0VXX0VZYjgwbkVmUkY0QXRfcVozNkVKeDZKbmc4dUc1WERFb9IBqgFBVV95cUxPRzhka1MxZUEyYzBuN3ZMU0RYWVBmUktaY2tlNG9JZ2JlajNIYUR4dVVoSld6NGt5TmJ5WHRiV0tYWXJrZ1FvUXB2bEIxeERqMlZCTTU3Qjc4enlEbGNYZ0c5UkI3TVdTN045N1pxbjdIVnlRZzlFdlFBU0pKVWZHQzVubDFWdXVBZk5rNEsxLXlVN3ctMmtrSXpQTTJnSzFuZHZ2MDRmY3ZDZw?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "India Today",
+          "title": "Bank of Baroda rejects data leak claims, says no evidence of any fresh cyber incident - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTZESmdWZFRJSHBlVGQyem9ueGFVbUpMY1p2b2NjOVJZazZrOVUwQnEtSGE3Z01KakhESF80aDh6bmhxZUlYSG5qRWdzbVAtWU5WanVDcWltNWNzQUtBQTBDbGNTYmZCNFNhNmFZcTlpeEl5U0JkNFU0WXM2MzZyTmI5LWpUakM0U1lUOE4xSndMcjVMYW9VREZvRDBLOW5jRE5Kcm8tcWlrVWtlYmRqMXBQa0VzajlTcEJCU3JRNlNnU1Z1YnQzQXBIeEFGMDVJM1gtRGpLOG9sMW1ERGFuZTF4NExrQUXSAewBQVVfeXFMTVQ2OVdUYmhzVGh6S3FUd3JGVm81NUFFUklabXh0aGFrOVoxR0NiekFWeFNNSzlKUjMtVldxLW53MjdrX2JQcUVDVHZQUkpibEtZQXk4SV9zTjNIak02NVRLZ3NzNzAyRFl6dEhvdXZUd1pxYUh2YWhfcFc1UnZkOUlqckp4SEhFbEZPbzV5SjZJM250MjVZMjZ5cHloZzhqUHprYUQtNm5RalBqMjRreXJnLWVEQl9ONFV0MzdUdnRJS0hzaTJocmU4VDhBVUhUaWFMRWRXZDdRRDVXOFI2bUIyMGdxcjZhQ0tLN0o?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "ETLegalWorld",
+          "title": "Bank of India suspends fund transfer services after cyber security incident - ETLegalWorld",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaTB2U1JKcTFpUFJBeXVQVW94bzRIYmhGd3JXcXU3TzJNeDNMOXVXTl90RlY2UzVtN2NEUkRnMnAtRlNCeVBRdk5laFdaRG51aE9mQlNxbDQwbXJKa0QyLVF3R0xVU2I3UV9Ec0tuT2IxcWJVdzhKRDZoWVBieV8wWjlsVFh3Rm85QzA5WmJ1Yld3bHhNaDg3TjhuT3VhSnQwTXlNZHJvcnlyMFNNWjdOZDZMVE90SEVVOWROY2lyRThTVE5MZ1VZdXlOYWxLOE1mOHRIUkhUejlxMkZWMzRRQ0dObUVlclXSAewBQVVfeXFMTWJIZEdaZmZZNEpJMkVXdGxWbmZaSVg5c0p6VWZybnNsNEN4NlpKcXZlaDlQOGJxTk5fWTFtM3hyLTBBQ3pqTWFBUkUzSmdNdTVzMGkzRG4yYW5RU0JPby1xWGhCQ3lBR2wtUUVnMXk0Nk5yeUMtaVZwdzhWcXF5QTlwd0VObnRIRXliZXBSUlRUeS1rWV9WWTM4dzRjTExSb2NnWjRiUFhIbkttNkVqd0x5M3lfWE16Z3Zkai1rcUFsOXV5YW96ckVYSGpGZUs0WmtQODJla3lxeVg2aWlZMGxFUE1vM1VFWjJmUHU?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kotak Neo",
+          "title": "Bank of India Cyber Attack Triggers Temporary Digital Banking Shutdown; Retail and Corporate Online Services Suspended - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExzR1F3SERoTklBLUk1VGptM2dyT1ZXdlowMUNqQTJ6OWVsZjZyMGhObUhyU3J2VmktbjV2YW1NcTE5bFVIU3J6cTF3M2FIanlvSFhEUWRtZmN3Q2xzbzhVcEdBa0ZfNFdqM2txejM5dkN5VURoaU8teVlzdHpzeGxqMHdPSzB4SHpPYkgzR3dqbHQ3b0xiSG14Vm5uLVRweWFDRDVKNzN3VWs3YUI3cXdyUmx2NzV4M3lXZ25GdTV4U2tQemN4VEpMeDZGUHYybW4yekNhckRjZ1Nsd2dmZm4tNk5hOVFuR0p5RV9DNF9qWFJZdFE?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Moneycontrol.com",
+          "title": "Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking services - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZENTT0FzVjVjd3VCSFd2N0xkcG9WM3pwUlZNMWFyTFI5SnhZanQ5X3FKODVJOWRKc2ZZY3BtZGJSbVJib3I4eENnWkZ1MFphUFhKZ1Z4c0lYVVI4aUtUSG95RXY4VnB2UmZQbnlpamlzWU04eE1TZW9fY201a1F6dFB6M1RTNXlnd1hTUTlYZi1rTTkzLWZ2ZDBFNmY0V3hXRHFGay03V29QaHNVcHUyRUtZV3NybTk0UWpHVFh3ME1lRlJCXzVaR3NBZnZUUVhSdlVDeThja0NpdEh2TG1ZX3ZRSmdOSGs0U3J4Y052MEpuZWpBN3hwd3pR0gH_AUFVX3lxTE91STItVGlsbmdINUtxUy12QnNnV2VjX3M1SWJMV0tlano3RWtNREp6cTVJS3ZCNm5aU0N4ZjAySGdMOE9vNV8yZjhMTUZoTk9VR3c4WHpOTVFZMjgtemJDNFBiV2I4d244bnVsVV9UbkhEaEc2ck5KeGo3dUprUnBNd2tMVmNoUnh6cTY5VG8xckpGYndrMVY5b18yZ2c0aG53WVFGOG9COVZqMUZGQUtFYVZRZHo3NlFuTTJwZG4yWVpkRGJET2RMdkVLcW5wRE9FQVVQb3YzZjlpVG1qVkMwNVJMLXBKS3g3QzFQRUxGcTVDSEdsbjcxaEM3dEdhcw?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "TradingView",
+          "title": "India's Bank of Maharashtra falls after cyber security incident - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdGRLYVlmaTIzdmJqdHdfdEFkcFFWekdidUhjUUZ0b3NZYlB5ckEtU0tjeUl5NDc1R2VuVnhIRmlNOVNiQlEwMk4tai0tQWhIdUJxRFpWOEQ5c1ROcWNpNUJXd2hZSFZKVzVPUzYxbkxnTnlLdGVLaXB0cTFKTGZpY28xTjRMM0dPMkRMdzJodDNTZGw4cG1XemtfbGFCM1NDSmFNSVFuTTlUUGpkaWpwZlZVZGVSdGpjdWE2SlVFT3ozWl9EaXdwQXZydDJTZw?oc=5",
+          "published_date": "2026-12-21"
+        },
+        {
+          "tier": "news",
+          "publisher": "bfsi.economictimes.indiatimes.com",
+          "title": "Bank of Maha, Bank of India disclose cybersecurity incidents; BoI suspends Kenya app operations - bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVE5mSEV0dEJUSVFrU1VIbFBPUWg3OVhmWHA1Q3NPUWJhOFJCbnNkUGpqRHUwSFBCYlF4YzdqRllrSUFNSURNNHQ1U2JtbWZ6cG4zYUZwX0otSmFKdFFZWTQ3anZJMnJHTWZqS242X3dIS05EaVNwVG5fN0h4Wjh0MHowTUtpSUxzR1hlREJGSjN4YjZLMGxWYkFkZElId3E5cW5qc19nbEZCX1F3cFM1cGlSUGNfbFBTQWFlLUQwcTlvai1WTFdhOHJmZWk3b1AxS1d5YUVTRXJqcWhhTExKQUhLSmRWc3AxVUHSAe8BQVVfeXFMTUVKdUlLV3ZNN18zSjFOakVIWWljRmk2MEtrRXRpTDdOeVM0c2dFUTFYOUY0b0gtQm1ZbTkzR2dqQk5DcS1LR1dfbWlsWm1iMF9hd1JMRWhYd05MZmdRcHhUZ1V1NlVCM1BITFp2X1lfWnlsck1mOG12RUFGandURTVZY2RFMjhOVFFtSnB5WWpxRXI5eVhESFF4ejY0US0zbEdBNHpSZlM1OTRtRktpaV8tZFNpX2dMRzZoTmZGaGdaVG1iR3hzQmV4RERuazA5OGEzZktVbVNSbkRHeHlwZ3c2NmR3aXRnWWo4SmdJaHM?oc=5",
+          "published_date": "2026-12-20"
+        },
+        {
+          "tier": "news",
+          "publisher": "TradingView",
+          "title": "Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking services - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ3p6ZDFWZlRZdkNNY0kzRlVxSV9PTTBuXzlQcDFWZnlpLUZUMEp3NVE2c3RBT0J5QmRvVUEtSUxRRkItSW1QZ3dsOWVTWEp4YW1XdFY1LTREZVRZbm92RXRTUFpZTFUwZE5vY1B0SVRNcnhZMVdkNWtkdlBOODU0SV92LWpTUU1uWWFBR0tIQVQtVHF5R0V5R1BuRkFlb3dVNktJM1QzM1R5elVjLWpOeGZ1ejFxUnFabEdMWTF2Y3R2Z2I3ekVTOW5aSkpRalg4SDJpdzhLSGtvTWl4am0xaG1BWGMzSE5vdG9qSW43a1NNX3RHcUVn?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Moneycontrol.com",
+          "title": "Bank of India shares fall up to 5% after cybersecurity incident: Should you buy, sell, or hold? - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNelF0b0I0UE9GLVZ2ejRyazgxOTRqLVBvcmJ2VHUyY1A0cGhnczYtV1JKbUMzX1RROE9aMlJrNlRqeXltalltc2xIS0xpY0o0dTNuTXRMQlpFZk9MbC1BdE92RzNOWnJyVWlaQjRfSjE1SGw0bjhnYWlXOS16NjVJcnVpWmtUdGdsdjd5Y184dGhhVlVSZ0RUQ3gyVDFnamhnd19ERGQwWTR0Z2FoYnUwenZabjZoSHJsZVpqNFFCRXlaLTdHLUpFZzNMemc0QjgyQWo5cTBMOWNxX0d2b1pVeTRUX0tLdy1zcXJF0gHwAUFVX3lxTE4tT1JVcXBsSXg0V3JnQUVOeDlMbDVNeTRZOUtSWFNVbzN6bDBsTV9EVmNPUU5KZmtNa1FoMHROVnVHLXJrM2hKdTRQWm5kREFTMUhOX1FGSzJlaktNT21Gd190YjNOWjhkcWo5TEk4RUhOU2tTV1NnRlhhNDF4RFFoRGIzRXpKOXJQYW1UZUpwTXMxZGM1T3VaR0Fyd2R4c2RHT192cktQaUM4Vm5JYWludy1zWnJ2RnVoOGE4cjVkUnBFb2ZhekkwVnE3RFM0ZlkwUVdDWUppZTNzbjY5VmMyNF9xN1hCdjM3SDREWGNwZA?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Cyber Press",
+          "title": "Bank of India Suspends Digital Banking Services Following Cybersecurity Incident - Cyber Press",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16WndSZXJhZ2VKS1hVbVJUMGxLSVJnNF9RSHdMS2V1cy11dEpIMldVLXNMQVFFVWFsWFVEN1dDc1VvMXQxYURpV3BjMGhnY21RQnJpUDJTQ0pZRUdkOVJLVkZIN09rcmVjSmFEUzZRbVJWWFFXSk1rb3RHSdIBe0FVX3lxTE16WndSZXJhZ2VKS1hVbVJUMGxLSVJnNF9RSHdMS2V1cy11dEpIMldVLXNMQVFFVWFsWFVEN1dDc1VvMXQxYURpV3BjMGhnY21RQnJpUDJTQ0pZRUdkOVJLVkZIN09rcmVjSmFEUzZRbVJWWFFXSk1rb3RHSQ?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "Bank of Maharashtra reports cybersecurity incident, says no material operational impact is expected - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOd040SmRRaTdjYWN3cnd1SkZiQ0JhSllIWTBGWHpiMXROZkVIS0doVkFiSXlDSWxTZDNQS3JwUU00OEppSDl3NWY4dUROcmF5ZzJsQjY0UXFXajFqMWpFV0JiMzF4aFV3T3EtT3d0SWhsMzN2TEdZdXpXZmRVMG9DNEJ5QmlCcHBWUjNwVVRraXNVZmxxcDFFQXB5YjVnQ1VKWTNYdDAwVUNhU2Y3MDJNejZfMmlxaDM2VWxfanVRdmZ3endVeXJiLV80LXl6TGZtR3EtbVBnSER6ZjE1V2JHS0hqZ3VveGhYSlBLVWxvbUFXeFl0SDdZTkNRNWZrQV9ZZWFYUHJ4czN1clVCVXE2NHJDRdIBmAJBVV95cUxOa3FzbUdaV3QyeEdNQzBrNVRES3c0c0FWVm1JM0hSenZQc3J3WGpmVzNwa18zdDNmODFYZHpFdzJFaWhHRVZBaHhEeDc2elVCQU5wWXExdTNLYW4ybkRSNXRLYkxjZjc5ZU81ZGhlb29kaGtZaGo3dkhKQ2pyUk1aZUZQNFQ3Q19XR2ZaTkloMEt2MkpkT3RDVXdQNGNPdmRVOE1tektRQXBJYk5LWDZ6eGd4S19uNTVIT3llTzdDaXJsMjB1ZnFaTTltMURtcUxkWjVxalRaNHRzZ1dHMF9MalJXc3VZd3hzNVIwV2xnRFk5M01PdlJUX2hTdHRGUHNMWG1GaC0yaFBoOUhQejdmRk1vYVFRSG9u?oc=5",
+          "published_date": "2026-12-19"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV",
+          "title": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Indian Express",
+          "title": "IP addresses used in Bank of Maharashtra cyberattack flagged a month ago: Probe - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUxkbUd4QzRNd1lQVkV6TW5sZHBzdW5Pdkk3WTc2RFcwQjh0YlkzQXhSWi14eW5neV9wTW92cTEwOENDVVpuMFh5QnVQa3FRYVBRcEs3enJlY0hJdkg0QzBHR1ZEcHFsTld2YzVxVjFEMHJ3OHhFRlo4TGhjWW1MNDRVbmtSS1NTb2R4TWlaWE85eGh0ZFFaUGd1YW1OVEczbVgzSWF0TWU1N19qeG5IYlNnOGpGUktwRkJxRDdYNC1sSHVtY1pJaDR0SzF1SV9wQnRHUjEtSdIB3gFBVV95cUxPSDF3dzRSUTdxUUF1aUF3N0U5QVpRaXJzNDgwR2JpalBuSEVBaDNfN1pwa1lub0Fuamp4Nm5uMU9TTExYZ20yUDdNc0QtMEt0VW5Rd1BQY2dhMkN0d1NsNWZBa0lYTkV5NENXWklzTlJab2JMU3BWa0xELVgwRFZnbUoyTkljNW5hMlRMbTJ2ZmJ3WEVVaGpCVEpLVmNhQmZtbFdOa01mdmRrSW02TmI2RGg3enRmcV90RUw3dUN4NnhMb1RpNFdPb0JGVUdMeUh1Qkt4UmdJUHctNmc4V0E?oc=5",
+          "published_date": "2026-12-23"
+        },
+        {
+          "tier": "news",
+          "publisher": "Firstpost",
+          "title": "Bank of India suspends online banking services amid repeated cyberattack attempts - Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFg3QUZaLUZIRWprQ2t6eEpaX2xwZzVKM3loMkRWMkdUQU5pSU9YQ082UUluSUVtQlhtWUh5RjBSZS0wdTBMSnhKNHBfUDJsVlVIQXUzeC1ILW13akh1OEFxQ3ZFQWVOMHFjZ3dLZlA4X1N2ckxVVjVkSDJxWHhaRkRkQ3Z6c3QxQkxsYlg3X2hnS09hTFlZaGs0NkNmeU1ZWW8ySkFldXA4cW1ITGlFQnQ4YVFHMmw4OWExQXdxR25Ua0xx0gHKAUFVX3lxTE04b3pFSnIxVXpKYVVZRXQ2dlcteFNGblIwcXZ0YTdtVlgxcUVhdHN5MlJOcndkXy1zOXA1Y192dG9SZEhBUEpOYUZPdmVOYzd5aWxJeWdCczVXRU1FamM3eHd4eVh2Q2VzNWlMbmFST1VXcDVIUDhSU2k4V2QwcllGbEdteHlWbzdpMzJEMzQ4QXJIbnpOSnlfR2FQYVhZZVg5eUNxUXUzZVR1SThfRUpKNzQzbEFwd1lvLWpRbFhsYnUzR0pDbFJOUUE?oc=5",
+          "published_date": "2026-12-24"
+        },
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "Bank of India temporarily suspends digital services amid cyberattack attempts; SBI Life reports incident | India News - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYzE5bktoN0NCRlRMWXBjRWRjbzVRRVlZcG9jeWRrc2t6SXBNc0pZVERCeWNZc3hEUFBONWQtSnBIR0toSk1lSEtUUHRkeHlLd3JBYUlodUoyTUNocmctRnRpSjJNU0RHeDVuUWw2N2FNRkpFbGFJa1ZQczBrN3VOM3h5em9GWEhNWDA0RmJCeWxzejliU19iLUFPdXBpTnBwQzlETlQ4RlpVVDItRlVfVGx2VHhNY1dRVHhVaFVMOTdiOUVlM0VoRXhNM3lEblVfU0o4UTFSMXkxNldfaDVmeGVLSmpFSzI5UmfSAe8BQVVfeXFMTWVtLTlSOHpRNV9GSng5V0F6eUlyLU5xLXkwWmhVV3FRdmVGQmlrc0NJOXpCdjZIc1RROVpPSDh4RUlWMUx2STNBbTE4MnhCSlU5MmtnWkZqcHdfOTlMYmtoZ1h6UU5UeFQ3Y2xVUXB2emxHV1VkSEt6cEdQTmZ1cTVVQWpWa2pBaTgya3dxQmdReDdpUEloVWk5RzZSdGU5Z2ExY3RqbDkyVkZqMDl6d2NVOHZVWFNCTFdPbHpVM2I5VTVuUmNobTdzbVNFOHB4Uld3eXdCWDl0TWxwQ1Z4S29WcElqc1FYeEdHMm5XMUk?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "BusinessLine",
+          "title": "Bank of India suspends internet banking, mobile transactions and QR payments amid cyberattack attempts - BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSUd4bHJzWlBoYWNUUDZydmd5YVkwa0xDd0k3UlJJS0Y0YzVJeHNBVmNIZ3JraGhrUldta3BDYkw4WTlLOEx5Sk5mSUZ0N0VQSUkycnJUT1RYSWJxUTdjZ1BmZS12Q1kxcUV6X3ZqdUJfaTJXT1ItaXgzZnRBT1ExMzZnUW9iLUwtWkdfQVhiR3lZNUYxbkVuUzMxYkh2ajJybFc0VEJPM01jWDdaTGdqeGxUVjlzSk5lQktZcXZOR19fYlotYUJfbWQzVGVvUHpvdkFlYnpGWm4zZkhTQ01mZDh30gHoAUFVX3lxTE9WUmJUNU5wS0laX05RN2prb3NBaF9QY0pXalZtQnFiTUxXRGlrNHgxaDJLVll5M05mOVN6SVNiZGNyNl84QU45Zk1GeWd6MFFzRW1uTHFEbkpUS3dWQVFONHltZ0RqbDR1QjJPbF91X09ZZjBfbUNER3V4MFNrSlppUm5IZksxX1BiaExMNWZSTG9RblBscGVSQk9iRzJFQ3dUY2RMQWl4TkVWNmE4YVV3ZHpaZVk2NXgxbktRRW8yLXFOb1dxMlJEYkNrRmVham4wX3BNck1HQk80TkhGXzdGakE3cjQ5Wmk?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Indian Express",
+          "title": "Bank of India suspends digital banking services amid persistent cyberattack attempts - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0JuTVdyOUdhdHhDbEsyc0QxNTBMTFpTekRUYzRpQ0hsY0FwVTRGWEVDSWRGRERyeGhURm9Qdm8yMUNsR2dBT2JCX29FUy1PWVBiYTZ2aEhZUGtVVGdLWHJ5X3RNQV9lLXZCRmNBalMxbEVTN3RLVTVEY3BaaFVxSjVRSkVCSXNRb2UwemJFYUhPVTdKUTJIeGJURGlFY1hvX0HSAagBQVVfeXFMUDBwVUpvX3RyVUJmWEtON2w5V1JFTi1lVTRIY2xQZ0VLNndHMHlQNEc0WUJ2UnFneTdfZEZZeWNDaTVYLVM2WnJLUVMtbWE4bEtpaG5aZTdPZmFSaHp6MUoxY2RkMEFlLWdkandqYk9ITUhwVEhfR1liZlFoRl9jMXpqZXd4dndqVHVySjB0eWZZUFZqdUZqVldMdVl6eURrbGpyY1QwcUN3?oc=5",
+          "published_date": "2026-12-24"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "Bank of India cyber incident: What should you do if your account is hit by cyberattack? Know RBI's rules on refunds - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTElIb3JmbDBDaGZsLVdyY3dqYi1feWdTbWJfZFhRYkpoVnZGcG41R0p2b3c3SnBsU282ZllwMEZSanpmcWhFeWV0SUo5Yl9UZHl0TVlrWTJzOWc3S18zS1VfZTJ0eFFjVFFCaEk5TkZhTHgwUDlsQXI2cjhBVlVvZVVmUDZaczgwZ0dFUGdRdnIxSGxHVTFGdkRnWklRUU9YVFBEcENRVmhYQXB0QkRON01fYjh0RGI0MUdTdUZYMVVqZEhvNHpKNmkxcWY4cnJoRU1LWU5pYTdxNFJiS0JzU3ZNeU1VanBMVG9vTzN3Yk9IQ2RkMC1FMG00cFZCMWtickh4SXhJc1FxRVBv0gGSAkFVX3lxTFBPd2pZanczX2pqdUtFZ1QyUjNsSEc2TGNKNzBZUE1aRVRXYjJwY3pUMEEtTmdkaEVsUEtudHdqUDVtY0xBMDA3UDRESjc3dEpiT0tzQmJEMkhoYU1PSjQ5cmVhOEYzdTlzYTZBaTVlMy1keHplZ2k3eEpaNlV3N1NNcko1cU9aR1BUZXBhU1lJOWxoNm5JTU9SNGRESnB4Rk9zNks1d1BJbmwycEdGLU51dGI3SzQ0LW9Tc0I3NTBUWTFWcWUwMWJLa2ZwT3QteWZDTUQzWW5lbnVSaFpEWWxMeTNiN0VuT1d3WUZRaTdsUUcwUWhhei1GTzFIVVBHaHlzZGUtcldYdU5lTmVDSWY4MVE?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Bank of India suspends internet, mobile banking and QR payments after cyberattack attempts: Here’s what t - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNN0tfbExhZFVfbnBXOWQtS014VWVWWnZXekE1S211Z2h3d1Y0NVBlekp5ZXBBeDdGX0NRdG5QTFlFdE4tQ3lGRjlGTklhQjVHVHNiZnNVcXhEeGpsYlpLWUVESWtWSFh6MjFWaGtUemVQdk5BN0hMdHJfUVMtRmN6cWg3dGhweVlWaWh0c0VwVnZmTWkzdS1Sc3NjNmFBX0kwYnptZUkxRm1kNy0xQXdvMjdobWRFRHZhUzVSV21PanZicmk1Qy1EcHk5WEUwUWVrbFIyLWV5UU5QZmFZZEJKdW52MUlDekg5TWpyZjdycGhrRFZQT3lVZzZXaEpIekd1Qk4ydnllWUQtQTdia0ROZWUxaGo0RVctTTZldTQ1N1FsaVRTMWdtaU5admE5VENSaDZoTdIBugJBVV95cUxPeVgta2s4MTkzTzQtTV9PVzlqVTZhX3J3NXU5Yng2SDUxZ08zZVczS2RaRU9xbnBaZmFjaEhQcHlBZllLME9fYjhaNXJFdExnN1BZemxtV2NHUlRFVUVWeVVqSkFkd29CdzVOUGx2UFNjUlJMTFJhb3ltSEgwRjYzVUE5N0FzZFlrTVNkTUo5OFVKb05nZ3plQWwtNE1sdERvb2ZkVElkZWV2LW9obGt4ZFZMdXdDQ05QMEFIeEthT1ZFUUdKa21QbFhBazNOVlpKSng1bFhqUnVkbzNtWDZabEFkdXczcEhoamtBTjQyWnExcGllRTF4bUMwSVZPa3BfR3BKbUZGNV9fTlFadlhxOWhNTHZKZloyWkdjU1VPWlVJbnNvZjBfVHo5bjZab1lYc29JRksxQWtudw?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "PSU Watch",
+          "title": "Bank of India suspends digital banking services amid cyberattack attempts - PSU Watch",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdnY0OEpNeEQwdHptaWRUMUhESjlCanltVnBrbXpidTJxM2s0a09fbHBYS2JHSG50TmlGaWtfSWQxZUpHYjNkX3NKMi1JS0NSa2VoVnNzXzdaczhKY0xTN0QtcWR4T1NIVGd1dVlEOU16cmdlWWVJZkxpaHRlbl85N0hEbVV3dk45RXI4NUpNZ0htWEd1MTZHMjd0ZFB5bmFpR2RHbE1WaWJZd9IBtwFBVV95cUxOdXNfNEJIb0dMa2FmbUZRUFBidzVWU2IwTEpfQlJ0OFRjc0U1U0VFVUFNT0N2emd4RUY1RTFIUEt6TUZaQWtOVV9KSXVPaGFxWjItZldSWTEyNHo1VU5KazZhRFRQaDJ6QTVjdkFFTDN4V3E5R0JMUTBXNmRZZ1Zzam9KakRIbjg4RmhVbHFfUXlrZjhJNVloVWtDeXdtcmNBejZHTWNxV2dhYjhUeG1MTW5ZNEZSOUk?oc=5",
+          "published_date": "2026-12-24"
+        },
+        {
+          "tier": "news",
+          "publisher": "Moneycontrol.com",
+          "title": "Impact, customers and services affected: What we know about Bank of India cyberattack so far - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc3hGYlVYclo0bDhnUi0wUUhlNmhxZGJOWUV6anJYdDZMQVVPNUw0Wll5VFdySWlQLWN4bi0tdjNTeURqaFk5bGtjSE1kUTQzZWFJSjRmaW9raFRWQzhpNC0wZUYxdWlqM294LWo2VmFSZW1ZMjg4dUZHYlVrenkyOExEbmRmbWVzTmZiQTF4V08wV1lfUGVWVmxYcFFGMVU4UGw0ZHpQYTVZMGVTZWg5WVoxRUQtYlV3VVgwaXFFMWpFQ294ZEVmNFc4N0pEQTd5X3BuMnY4X3NPYWVV0gHiAUFVX3lxTE9sWUJ6aVhBWE1vcjhuUkg1WnFyS2d4d1JPOHVJS3hoYjVBT2ZSWXA1aGYwTHlNb2dnNmxIUDRLUlRiWGdZUEdWR3FBcGxOaXp6dERiSldoN0hKUE1KSGtaMHE3dlljWFZVRFhpN3Z2amx2MWMtazNYbFpaS1BMQTN3b2FKaXRuN1VydG1LcmlMdnk3VUFCQUVXMm1KcUhXbGtXdTZXa2V0MGprRzdtYjJydE1oRDR5U0x2ZThEQmFsMFZxSGl3RnJGazlfNGQ1Y09IYkJGNHdvU1ZTeU90Tk80Qnc?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV",
+          "title": "SBI, Axis, Bank Of India Among Banks Hit By Cyberattacks: What's Going On? - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Probe",
+          "title": "Bank of Maharashtra Cyberattack: The Warning Came 24 Days Earlier - The Probe",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSE51Njc3VFJnVThVVjkwelVySU04ZnA4N0FodWR6WXdFZnRGV3NJSUJ4NDhLSUlFd2M0c2VDMDZENkNfNEVtZ3N1ZEhWeUxuT1dNTWcwOUNrLVI4UG5BNzZKdWZNOXRhMHppM1pLZmppOUJkRXluQjFXRTA2UW9QYlhLc1lUbG1laUJveGV0X21vTDRlQm1B0gGXAUFVX3lxTE5ITnU2NzdUUmdVOFVWOTB6VXJJTThmcDg3QWh1ZHpZd0VmdEZXc0lJQng0OEtJSUV3YzRzZUMwNkQ2Q180RW1nc3VkSFZ5TG5PV01NZzA5Q2stUjhQbkE3Nkp1Zk05dGEwemkzWktmamk5QmRFeW5CMVdFMDZRb1BiWEtzWVRsbWVpQm94ZXRfbW9MNGVCbUE?oc=5",
+          "published_date": "2026-12-23"
+        },
+        {
+          "tier": "news",
+          "publisher": "Hindustan Times",
+          "title": "'Few customers suspected to be compromised': What we know on Bank of India cyberattack threat | India News - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPaDAwUlNXYnVDVHIycEJ3WU4tbmhzc1lVRFE0QnljYURWcm1SWG1tbC1rT3A0SkZoRzZONXM2VV9vcE15ejgwdTN4cnB3dTB6eDBwY3ZBdHdJWDY4dkxUSGFvOHgyZmFSUDZ6MHkzWEJhRW1MQ0lJZEUtNU9vOVVQcnJWY1hDcmFSdnBwaktpZWp3LVlKdjRJaVIwb0VNWnFEa01mTDJfajg1RmpSZkprcVBTbjZTR0Y4emt2YVYyNFYwR21rRUo5bDE2Z3JfbWJxMTM3cklycTMxdjdfeVBaV2Zua2ZuNDBOQlVmalp3QlFFMG1mWlJQVDczNS02ZkpvQVIwaHFrMFBRckZm0gGSAkFVX3lxTFBLMnpoY2d4clJ0ejFpVmRiUGVjSFBFM2ZLTlRTazA0ZVo5SkZUTFowSWw1TTlmanFFVXlFemZJREVQckF2azBGalBrWGVjd3pRM2JzME9BaTRjUDVGdWx6RnFHM2hCWVFEMUpnUENpLTVSX0lrM2E0RFh6M0xldWJmN1JrMGxLYnBDOTZ4V2JpellpSzNwQ1lrbFlKZ0RCZHF6ZFZudnJZSWZCVDhKSTE0RV81V25vTWVGaVVPOGlvUWtyd200ZXRHZEdTY3I3Nm13UEdYVG9iUWJkOGpQdjJCMFNINlZTOV9BdTR3R3NTd0pCVE5VR3lKNGtIU1R4ZnVTemJ0aDQxRjl5OGFUaTlkT1E?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Indian Express",
+          "title": "Bank of Maharashtra cyberattack: Rs 17 crore frozen, BCCI gets full Rs 3.92 crore back - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUtHeGVXTjNwQ21LREctRWhxVDEwWFNYbExPaFZBSXY0MWhkNXg0cXhxcVI3UXMyUXVMZTlCbTlQc2J6cHdPRkpONU5SM09vc1hoUDBiYjJOMngyWkdncmJIQ3lLMHo4NVZFNDlmY2Z1eVpJaEdZZEVSVHlNclFnaU45eXZRdHNSS1NLRWNpcHYwbTBwT2FEM2UwLWZBNkZnTXFJdUthTEZkcUVCZlFYUGpnYkVqY0Q5aWfSAcABQVVfeXFMTWwtUkJQSF80SkJXLVlKOG1qVERRbnZQLUJHZkFzTFB0bFZvRWJzRDh2ckpVZzNNVU4xMUpCRjJiOGJMWkV2c3VQMFpyc2d1Q3Nyb082c0VNY3BkMGNhei1qeXR2YzhBYU9TU1ZmVDhHN05yOEw1MHNEZHI5cWtkNi1rbGUxbjVzWVRNRTkyNTRuUnM4clUzMHZISWZ0dk04OXdSSzZfRVc5S3l0WTVSQWdneWktSUtHNnVyeElfTXhJ?oc=5",
+          "published_date": "2026-12-21"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "Bank of Maharashtra reports cybersecurity incident, says preliminary findings show no major impact on operations - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQW1fR1ZsVGtwOFdYOC1hZmFyd3drS1p0Vi1CZUEzTnpxWnBrZk9tVGJoc1hnZ0EyQkVMU0ZDSzJ1S09fT2c3Y0FwRzZ5R1UxNzA3VHpsQ1BxQjB3enBrM1VleTVKaERweDQ5MkhSbnZ2RlFoeTVmQUJraGVGdHRydUJuR0hBVk9rSzBDMFl4YUJaQ2ZqQ203S0tidWZpZ20xa2h2UTdmY3gtRERhT0pKSUhlUktNWkhnNlQwcFZNaHUtbDlQNXM4a1FpTklMNFBDSTlvMHducUVudV9jc1VPSDZOU04xUzl5U2VJeFpTbDljOFpuUXM0bC1xc9IBgAJBVV95cUxOQVZDNk5aU0pTVzBVcWxoanBDNDZ3M3dSLTE3SGtIQlNGRDR1Yk5SbE4wS0pQTmYxN3hobVJQN0RmV2VkTVF2M1pYU2t5WVNPXy1fcjFpN2tFYkIxcURuTUp1N3k1bGRudEd4YlFBcHAxMm1JcEVVdm4zd1BpV2llNDI2cGlKeGp4c1dkdlZ0b3RQbnRlejlpemJGd2VlWG5aSjREbE1hNHF2dGcxUERhdk9ONUs3NWRFQ0dMdnl5Q0VhZFg4LURtTFEzdlJFVndKeHM5d09Fc1pkcDZOSWl4NUtwaXFDdXNhWDZ5TEJaYkM5YVlqSEpMb0Rpa245SzJH?oc=5",
+          "published_date": "2026-12-19"
+        },
+        {
+          "tier": "news",
+          "publisher": "Tehelka",
+          "title": "Cyberattacks on Indian Banks raise alarm: Bank of India reports breach, BOB Data leak claimed - Tehelka",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWV2MzkxLTFDeVJKbzNEbUFna2VjQlhScEtlNHlwdE1URWwxb2pBT0RZUjhPQzQ0VkdjczYxZWpNci1XT0hXdXUwSFZZRTZjTGdCcVZTbzlNT0g0ZzluWEtqWS1jbkFCR19INFl0a05CaDZqcUJKcUlBempBWEU4NmE5cFBWSjhrdU0zbWlHQlZSWEVlNUI5Q2tCM0J6di1KWVI4bHlINFFwUzhVUUVxbWNn?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "ETLegalWorld",
+          "title": "Bank of Baroda says no fresh data leak, links reports to July 2026 incident - ETLegalWorld",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZTVkTnpyN0ZuNHVmOW5DTFZwZTJ4VUJ1Nl90QnpYTThkckZwRE9yRFExZGxVNy1vWU1ObTcyZGtJWkdMS0xCMjRaOTdfVlNnN2JPbkN1bUhJbWhTX0xBR0hVeFAtZkpRVnBWZGdxSXNpVktsWlBvaVJkSEF4b1ZNSF91akpLa2Jpeng4WWVpakEtdkthblR5ejVXbmRFUXB3UU1qaUhvdi1TX0FZd3VPemZqdUpqaU1yRDZNRXBEZHI3ZEttMnd3cUFIdVJ6TFp3elFzdVZPVHZSM0Z5MjF3dzJtejRMQdIB6wFBVV95cUxQX3kxQkxZOHd5UUF1SkRtZGFjTndBamdvOHlRREd1Y1UwaWI3dzFHUFFkeVdvbVFQa0ZNVFdoanVTQU5BOGt1Vlo5TTZ0ajlhZ1dqTlNzU0ZxSXQ3NEMyQkl3V2Voa3R3aUtRTmVvT3FsaDV3V2dxaGJZU0RtVldOVUN1S1lPMjNGclRuWWN3aXpNY0hVSktvQ3F4Uy1WOTNucFVCZkVXSnVhYUFkRDVBaEVLTHBqdVlBSmVDZVRkSGYtLUZmc1dEV2lhNWppaXNGRjdDaURlN0VpaVU5NFA0NGljOVFab3YtTDlj?oc=5",
+          "published_date": "2026-12-26"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "3.75 lakh SBI customer records stolen in data breach, Maharashtra Cyber arrests Keralam student accused o - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQRjA0c3hVdDRjNVpqeEpPWlZleU9MVF9tY2k2c0ZjQVRVbWo3eERVZjlJaEhrTHlYU3pjSEkwcjBBZzVSLTA4ZTJkMHZpemZNdUV6d3o1N2hfMmliRkMxTUxkY05oYV9jenRzQlplZ2UxbkpGc0c5Q2RXS2k4Mkl5WlNWWHM2OWRMdzgxWHpJLXpwQzc4QWN3cE92c3d0Qi04bVFLYkZEbHFjOG94VVpScVlxcVZlS1hDMW9yWURLV2xTMGxVek5ueWJmdTBTdF9TLVYtX0x4QTMtMzl3X1JuTVYxYjZvVEdjMG16c0VfaUk1RXRPbFdZb1pFM0tUMjZPOVFVU0RmU0VvRTdxZ3ZrWmZ1MHlndWlGX29PQm9CcEZZWENjNE1CbTB1dWxrZm5peUwwaHFxTFlrLWV40gHCAkFVX3lxTE9OQUxVYUhDd2pyY1lIX3dHRUJxR2FCbFUzWTJRLXp0RDVsVWtkX3dxMzlDajlodnQwYjlUZlgwVGxYbUNzYkNLT2R6UjJyOHZGaHNGdUVabTk2WWx2a2FyWU1zRTVZZWVBN2J2a2Zra042d1JObjJrVElqY2tOcGZMaGdNZ0x6Vl9MN3BnVEpfU2xaZ0F0TjBTaU9wRnMxU2YtOXQ1RlJQTWNXSmNBbW1FN0xhZzg2SklrOHBGXzJjV0tqWnYxeG1leXNUVW9waVI0VVM3WmtpRUJ4M1U0YWdhV0phaXdtbXlIMXVBYnh1MV9rQW9nRUlRSDJfRU5jU25LRWRHUGRHaGxFNmM1T2lrSzNSclJqVDJ1YVQyTVh6WC1JR2ZTYktkZEpkd1gwU1pNejZkTHg2ZUM2Z1ZsdlVyZVE?oc=5",
+          "published_date": "2026-12-11"
+        },
+        {
+          "tier": "news",
+          "publisher": "Bhaskar English",
+          "title": "Cyberattack on Bank of India, online transactions halted: Bank of Baroda also claims data leak; 8 banks hit... - Bhaskar English",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMTJrYVY1dWZKQWItaW1EYWVyQnRWeEdmZEk3NUZYMlF5RDdvdWxLYjR6TGRENzJjaVU0ZVFQVUh0dmNFcmo0N2cxdzhrV2NWZTV1M3BUVHpaMnB6T1Y1akd0bTMwM0tkUVo5em94YVFveUN4RjhrakdtMTAtZnRRYzg4QlNxOGZsandFVlRHR2U5ZHRTRE01OU1UNllIdUdJZkJsbFhPdmRFOHRiZjVtdXRHUjBkTXVwT3Q5RDRqOGbSAcYBQVVfeXFMTUxydzdFRmN1Q3Y0dnJrY2kxamJRaEUzOEJsMC1ZR2NBaGFOZnpHYmJVLTVwa1dicGpYNEM5cUx1ajYyMGNHbklMb3FNampkbTdqajdVNGE5Y3R2OTRMZVN3cGt2TloxcWxNU3JIMkJCeGhBTVkxZlJwN3dsTG42dmNzcFlpNGhaX1hWVHEyTURUZ3hOTDJiQnJtOVF2WkhzWVRTZ1pQTEZNVXVHZ2xJYTIzMGpaU3o2MjVtSmU2d1RFZDlHaXlB?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV Profit",
+          "title": "Bank Of Baroda Denies Fresh Data Leak After Hacker Claims 5TB Breach - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjN6b0h4d01sNkROWDRuSUF4RjdPWktqcVZCbGRDdElfVFVkOHpwZmJhM3lTbTdRU0ZDTmRpdzhVeURZX0xPRlFNd3ZlV19FN2lOQmxNd0JrZVhaX2FsT3FndXFIU0Z6S3JZYmJCYnlEb004UkNpbjBkZDRMWTB1QWJOQ0dDZTZTb2tGVGNubS1VVF8tVUUwNmN4LWRxZFgwaTNWc2ZMd3FBczFOeU5lOWhYRdIBuwFBVV95cUxQb2RzZ0Y3REdyVG1oOUQ0SHFiNkNNQk9Wbnd4a0puSTNxbFlMeVlGWXZZWHktYUh0d1hranNKWkJaVGI2ZVIzNWFjTXNRT1M4RVFfY3doXzRjN0pISDFmZU9OclN2SkI3ZTNsbllfbU1uN1kySmtuSU5ra3dCMEc4elI3dU92RkpkS1dsNDBySkZHSGxMcWs1OUNqdEU2TXU4RFdBZ1RpTGJsV0VoOFd5S2k0RWtmLS1STUU0?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Mathrubhumi English",
+          "title": "Arrest of BCA student: How a Telegram trail led Maharashtra police to Kerala in SBI data breach case - Mathrubhumi English",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdkdtZ0dLbGlUUGl1SE1fbTMtRGRFVXd2LU1kbTlycW9YUFB2N25PcEpxNUpEeWo4c0FqNFFkUFU1NnZpN0VXNklQRGtELVRJdGw1a0NfVG93eFhKZUJISVVPNzN5R1RpTmlQT1h5YnFtcTBSOTJYWHhzZ1NYUjFlXzdGdlBQUkU1MGwzLWZYQ0h2RUxpNkt5ekZiYXZsNnJsV3V6czltSlMteFNW0gGyAUFVX3lxTE5wVVNidEJ4OHgxNXJiNVRlNlZVN2ZoS3liWEdVRTQ4REFyUjg4dWRKWUZndUE2RTltYXhjWnlzYjdYSTdVNkhhOVl5dGZvUlF6U1R2QkhOUWZ3M1ZMQllCeUczRkdpRVZuUjZrWW9ZQzEyZkI2eUJGZmpSbkRvN0FCc3VudUg3N1NkQkIyR1hiSDl6VnFGOTFGMHNfdGQzTWt2eldQNzZFdDBFZGZidWZRSUE?oc=5",
+          "published_date": "2026-12-12"
+        },
+        {
+          "tier": "news",
+          "publisher": "varindia",
+          "title": "SBI Data Breach Exposes 3.75 Lakh Records - varindia",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XbDRKXzY2MEhxTkFmU1JaZnB2dUlEaU5GQXVfNS1ZbGJfMUU2R19KbU90VUY0bkRzaXVmQlN0WUpqMGdTZkYwU3UweTJUZ0xDaVZBVGg4QWRvcTFYUjlCeWNMSDY2ekZUeGxkTWNEaGJlc2k5MDNOZ1dHMA?oc=5",
+          "published_date": "2026-12-12"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "A Kerala BCA student hacked SBI’s Navi Mumbai data centre using malicious code, stealing 3.75 lakh custom - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPcWhwMnpEUXlaMjVDcXhab2hOci1PbHdsRzlQX3RCRXZwZTl6dXh0Tl9nVkVFaWw1YkxkWWVQRW8zWEljZVptU0ptYlZpQTBWaFZTdmN2cVBGSnVKZ2lBQ1czaEtRaHBaNjlzTzkyY3pDbm1xZ2V4ZHVDSmhTTDFsM1RWMXpBWE5Vc2Z1OVpwRmJtMjBlYXU2N2FxaWFrWXg4X1hIb3B1MHhFZ01FRzhWbjBoUmgtMjBUbkx2OHFQMVJ6SmFaMXJXQkw1RXBrak5qUHNNQlM2THJsRjJxMV8xbmhOSHRfMjZHVEVvSnM5Y0R1bFRpSkowQlVQaUhCeU9BVmkxM1VjVUIyalcycGlqXzc0bTNuaGFpWHVMaWs5RWJMMEFGLXJWR3Nhd21RamhOQmdsa05zUGhkem1EdWFxdVdXWWt2aE45MXdPZkFPeWlCQnZOQ19Mc1NHS2V1NVgzU0dHUHZIOEVxN0RSTkpMTWFkWTR0eXdkdWFWeXRGQ3VNeU9sY1NiSV9xZEd1cmVVdThLV0pvdm9LWlNHMjluX3lvQzU2ZHVlRVMwVW8yXy1kV1BFazNz0gG8A0FVX3lxTE9POVBtTlVlV2E2R2JTNHhuSE5UWWZMV0FLRVZFd3pDWV9MVUpNSVNORlU3YktVSUhtRG5qT1NwV1JZTlpjb2NtcWZ4WXdXamJXVW9SVS05cHVXeE9TM3pwdm9yVFQxY1pJc2VZX1Z5UGVDZFFNZnF6UTNudS0tX2Rsdkp0M3AyaFIwVmdxUFBrVXRlQmtvNEM0QmhLRHhUaTh6Nm9XQmRTN2hqQlpsa2dhUU9USHlUVFJITzRjMXJ1dGJXeURRSEYwRWRRMU5FblV1UW9LQnB3alUwRDNXdWFYcTFWbmUyQjIxT3M0NXZVaHZTcUc5S1V6T2QxdW1FVFhhQnNQX0p1V0E1STJqOUxKN3AxNjZmOFlYTUQ4ei1XTDh6Z3NVWHpIVVp0aHVBQTVaZkw0dWxmNUYtZGgwWlg3dXNSRkVhcldGNFQybUdHQk4ydkxfT2FQQTNQd1duNVpybUEwejRvQ1VfTkFOb1pmVEpOcUdrdEhhXzFoTW51SjMycXNxRUFXOHVSZWdlSVR0TU9DSG9XZGRnM3kxM0U4aDFRNmhJaVpyOXp6SnRUWDhia3BTRGVZTWpQcA?oc=5",
+          "published_date": "2026-12-12"
+        },
+        {
+          "tier": "news",
+          "publisher": "Mathrubhumi English",
+          "title": "SBI customer data theft: Kerala collegian arrested - Mathrubhumi English",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkRQRWJsVkZnRWNwSk9CTTN1RndCQkRJT1NJOGNuc1ZETmt6T3ZSWFEyanBkZnd0azVvTGFLYWFROTdrWjhCLXR6TUUzQlNja2RMeWNLcTRMRjM3dklLWnAzaHM4N0lBZzdDS3RUSUNvUU56M0FodU5wU3UzMGp0WllsZWNFUndJWkVINjVNVzl1emdtSUMwTkRydmZiYVJBWVNFaNIBqgFBVV95cUxNYXpBd05kd2hORldnVzJCU19OUHdwSDJCRDNrVUxOUUpzUGR4aV9ET3JCY3RZOUpSalZGQUc0ejdlQ1Fud0J3LXlVQU1XVFoyYS1tN2FyaHdGU3VYWENQLUZtRXJVdmMzS3JkZ3plRTJwNERDSjA2YnY0LWFPaXZjWEFJVklEZFFLeUZMbWxpR3lIdUVLWi1aZlRneUxYcTBSR1Fkb3ZITXh2dw?oc=5",
+          "published_date": "2026-12-11"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "Tata Electronics, SBI, Reliance Infra: Major cyberattacks that hit India in 2026 - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPanNqNmpjS091NVlxLUV3d0NDR09MaGc5eF9jMWgtUWRUTEJEOFB1OWNRMklKb3lROWZVblFDOGxSU0h3RGJBTUdmU2JUY25iTDBlRERLWTRTdUd6YzFXNXdyUElkV3ZESVgzTUNCRmF5NXlpYl9Fbi1sanRKY1JVY2RSTG9fVUw0R2hmU0JpazhWOUFibWVDSDlxQm1Jd3MxZF9sMjZscEMxTW5nanlJM0ItT05hLU5lRGJjWTdWWVFXSC1BaHBhcFlod0NSR2hDUkJiSXJTbGxzTnpP?oc=5",
+          "published_date": "2026-12-15"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV Profit",
+          "title": "Bank Of Maharashtra Cyberattack: Police Freeze Rs 20 Crore, Probe Spreads To 12 States - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcDRxOUhub29yVWJ5c3F0Z0hRNjZPSnBRZ0Q5bmZSbEE1LWZEcXZlWlg2VHhVcVlTNmhoZEdiSC1mOXNLNnJXbThwV25uY3ltUVNJaFlIblJCSXJMOUs0aG0yeWowbEZfM1ZBc2VrX0dZX0xWcGh2NGtaempqYmozT2VrZElmZzcxeTNEenZoenhLYUhmWk5yNkZ4UFZyZERfdFVZVENoeVFQTkJxTG1IVmZzancxYjU3QXp4dUlmZDQxNUVU?oc=5",
+          "published_date": "2026-12-26"
+        },
+        {
+          "tier": "news",
+          "publisher": "Gulf News",
+          "title": "Rs925.4 million lost in Bank of Maharashtra cyberattack? - Gulf News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeG5nNlFiQnZJRk84WnZHcTZZNWJOU09XSFpRTnhzRkJJUkR2V2lFNHJfdUtzakx2U183dVZNT2p6ZDVOS1o3MTJ4ODI3eWhvTE1JYTF2QkNVU3Q5Z2FLQm9kQlFmUGZvRmhTMHhVZTctMmxrZGxFTlRUR3ZWWWRpV3JMaENHSF95RVUwM0lGMW9kdlZ6MXc2YVAwWkZlcnNzaHBMa001Y9IBugFBVV95cUxNa2htaXlMSC1rbTJ0LVo3bjRabUdFNXdGLWlFelEzeHlMV0FIQjVaQ19vNThQcFFadDRXcEVHQ0hyZHZ4dm45dThyMy1lSk90Z3pqaWVhUjJ2M043YkJGWnFQZFRoWmpHWU1GUmNLM1dtNmZQQWJwOWNVVi0tV0FaRHVSUHhrclVKd1UtU04wdDRDNTM2aVVua0RlV1JoZmtCVlVGWE5nR3BBaEg0MFZKNGtMNnBLaXdzaFE?oc=5",
+          "published_date": "2026-12-20"
+        },
+        {
+          "tier": "news",
+          "publisher": "CXO Digitalpulse",
+          "title": "SBI Data Breach Exposes Cybersecurity Gaps as Government Confirms 4,280 Customers Affected. - CXO Digitalpulse",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUZlVVlCQ201M2k3X1daUEpnbGpHMk1WZzhURHJLNWtCS2lsSlVWUlZlY09LemRrOFBCUm9ET1FOXzBwQ1hqdkMwZllzZXJReE1EWUpDcFZESUxPYlNzNFIxTVcwWDFtelZYVEpfd3JmZkREM0hWOEowaDRiTF9oZnFHTVB1aGpEdkVzUUF5MW9qcmRzLWRRVnczWGZGSjhMdzFGZ3Zzd2ZtcktobnhzZlB4WHpuVmRscEJaclVBVQ?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Anadolu Ajansı",
+          "title": "Bank of India halts digital fund transfers after suspected cyberattack - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEZNd1B4X3ZXSlZ1MDJJcjVybmdIWEhqYkdHZW5VWUxJX09GR0cxLURGVS1wXzYyNGRiejhiTE1mVl82alktdVBJSVEtYnlVRG1VRXpoa2gwWWh4eGFyamltbDdjZm5Ia2didjVqVDBOQjVKUC1PRV9mM25scktJbGluajV2N3JZRVN2WmcxcFEzUmdZQ1VkUlVzbWplRk1aNDB6b2o5S3hxaDg?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "WION",
+          "title": "Bank of India suspends online transactions over suspected cyberattack; SBI Life reports security incident - WION",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU1NDV3hPeS1hdzlYRFdaMHZLX19aclhHUlBPOEduNXZrVEpGVEFYSE5uTElNMHQ2eDNWak92eDdVVG5LclUtMDJFLTA0TWc3TDk0VWxKYWRlVmlaX04xc2dXT0RwNGNYaXhtZ29vNU1vSkNBVUdmNzRXUURFWUI0WFlUUGNvYUs4LWpRM3BGZW90dWk5QVdYUHl4WVN4YlJSMHBvNkV0X2VlVXFjV0RnNFkxUW9uQ2h0ay1WcFNKblRaLVNHZmdaVlhvRTUwRTdNY3dhc212LWhpV1g0MFRDcjVWRjRpUTBW0gHuAUFVX3lxTE5tWE5ubTd6bTB4Ymg2RXFPcG1CTGtnMy1sMFE1d2FLTjBUNDBGY3IzNVZqSXkybVU4X0o1YnF2QTBsZk5odWZnOExCdi1rcmM2Tk0zQlFGWlBPd0JERHZ6YzFfUFFEX0Q1VnNwZHVvRmhZcHl6bE1NQmZ5eU9fdGNPYVlqdDMwZVYwbGo2anBoSDlFZDlXVVdaREc3Y0lLN2NtLURndmFyLTNOYXJwMEdXS3J6Z3c5Z2FGM1p6TUVYMndBbm1RYnZyZ0dHelhCQ3l1UUxsM3dVX2tJSzZNRTRjVjdoNnhLUkNETHA1amc?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "Bank of India suspends fund transfers, QR payments after suspected cyber attack: Which services are hit? - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYk9NM1BMcWdKNkJDMFhqcWxlVV9QSnNvZ1lVdGc4TnFRTnBfaFRpM1UyWlJPZ1dmVkhJTlpZS3B0LUNxaDhyMkVxVjAxUEFmNDAzZ0M4amp4Y2hPSVppbnltRHJfSEpGVG9lNGVodDJYWEZGOE5WTVozcnRSVEloRDFBRmZyOWJXVjdGRDY5MW5XaFRIaVI1SUozRHF4YUQ3R0FDaFpIcGQ2TE5uYWFFNWZsRF8yYlduMWlnZkZJR1VBQktXaVlKRWExTmtvZkY1OTVMbVZqalo4YTIwSGhUZ1ZScVBacUxvOUVhMEozONIB9AFBVV95cUxNYmE5OHhsRDZ1VXR2VmdQaUNvR0tSZWFTNE95dnYwd0UzeTctME5KMldmQjIxZk5Ba0pDOU9yZThIZkNKc1dNSXMwWTJmVzJpR3h5Q3l2Y2c5d3lfdlhxQkYxWHlNc1V1ZEU4c3FzRjhSR3lmMnNFTW5xX2dUeXBoZExSMVk1ME5oTmczcEZNaHJTR1doaGxRSnl4SjZyQm80R2NRTnhtVVVyb1VwT2EyZDl5SDZ2SW4zb0VDQ054Vl8xOURqM0gwMXg3T0ZCTVc1QS0yN2NjQ0VSMEptVVE3MHZodWZBMjVlRHNLTUsyZ1A5N1Bt?oc=5",
+          "published_date": "2026-12-24"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Logical Indian",
+          "title": "Bank Of India Temporarily Suspends Digital Banking Services Amid Suspected Cyberattack - The Logical Indian",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oWjRhYnpTTFZPSHpEb2Jhdmx4WXU1aEFCZnk3NHFKVXpnU2V2MUVwQ2MycHJKNGlPVF9oUDE3OVc3TTBfSDVoTDlyaHV6S044bzZJbDNSa1d1Q0FvRU5HM0kyTmx4RGU1UllnVVpnYw?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "GBHackers News",
+          "title": "Bank of India Suspends Online Banking and Fund Transfers After Suspected Cyberattack - GBHackers News",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55dFBpaHVkZ2NhZ0czd3ZwbDlTUUExTHRXYVZDcEduejBYUFl1N1ZpMWNLMmpTYXdHX2NFdWNJSldtUEtaY3ViT3NxLW1ITTdOZ0pVT2JHLVdwN1ll0gFiQVVfeXFMTTloUC01b01DMEd0Z3FDWUdwU2NLamVGM080akVWUHprS2h3OU5kaDdIakNEY0hCRjQ5TWFvMkFKdW1xci10MXRVdVNneFEzN194SkVhUjV6aXNIZWh1UDZUU3c?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "MLQ.ai",
+          "title": "Bank of India halts transfers and QR payments after suspected cyberattack - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdm1Cd2pVQkFqdjltYXpHTWNjMDVoMG9nenJ0cnFiblVvSktFemxyTE1EU3BsM1BGVnJveEFGWWJ6UDBwcXBkVEhiSlgzck1aVHdybGN5Rms4TWVlakpQMkVkUmx3ZU1ZbGRaQjY0RU14ZVpaV0V6VXlXQmRfekQ5YWtHZldjQW1sTlAxZDhzd2tvVFRpM3VOdFN1Z2h1NG5xWmVaQWR5NFI?oc=5",
+          "published_date": "2026-12-24"
+        },
+        {
+          "tier": "news",
+          "publisher": "India Today",
+          "title": "Bank of India suspends online transfers, QR payments after cyberattack attempt: Full story in 5 points - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTThqS2VRY0lubVpoY05sNFF3cjdmZGxWMVEtMzNzc0h3Q0hLNm5sbnh3X1JXRW9hSjNfZHlKUkluczN4N2tlRl81cFhVdVQ3Q1o0a1FEZE9RcUM0eHJidGcyNG05RkRQWmZFWkJmSkw1Y0J4bmtSWjUyMU9DUzFqLU1ubkc1SUZsdkxUa1VJY2JrNXMxNnBVUXV3Nm96MUZPU2dja0ljV1lnTjExYjRTcWhBMWFEbFVhdm9pTGkxN1pCclU4X0tNUm5ZX19QRW0zV0FWcDlTNE1VbVBvaUtOaHlFTnhlbUdDU3lPbEtVX1p2QTI2US1FYTB0NNIBgAJBVV95cUxPMFJXUXF2aDJ0T2NyOFlQZnlmd0VBcmxGWjNQdzl2X2xQaDBXTlBRcV9xajh0NEhteVBQQUhCd3c5b2l5a2ZlVkhRZGN4LWg4Vjhoc004LXlHWG1ZZkVoazBvUlliRUxIQzFlTzdDeXhOSVJGMTdZMkhHb0ZEd3B5X2dkUm5ZTi1PWVdaNEYzTnJlU3Y5aGFQZjgxMWtmVzB3UkQtdUMtSmtGYThzdEhiNE5Fa0RTY1k5NjhYNEYwM3pYeVF5LUk5bjIzU3VvTk5Hb041MjdOR0N3cVFjNm1mSlBxY0owa3EweXpBU1l2M1FPR001WmFwNFNKTzVpWHlz?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Zee Business",
+          "title": "'Operations running smoothly': Bank of India assures customers after suspected cyberattack - Zee Business",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONXA5SmZodW5CTGFzbkVLV2ZRazl6dmpseldmaXR6dS00Z3FsWnRHcFF2MEF2eFl4X0FYUDAwemVWbnp2Y09tNUwtcC1oQkhiZ3pLWXRETVJkRGdaTDMySEhnSGRFU0JmemxfNUFkSXpIZE9OLXNEZTFyWkNKQ0pfTzZQNFEteGpCZWtPX0tLVHE1Y3JUdWZhdXhZYVVMckpvTmZOdUg1SEFQM3J6ZzM4N20zTzBxLUd1ZVgwbjlVWnhEbnJBZHBGQWE4cUo?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Free Press Journal",
+          "title": "Bank Of India Suspends Digital Banking Services After Suspected Cyberattack - Free Press Journal",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeERkUzNwemQ0R0VqalpIOUwwZ21wRzh2Xzh3dEJQUnJ3dmtzSXNVVGtiV1BHZHh5dldaOGxrQkhKNEJQNm4wUTd3SXM3dUlPZFkxWG8wTjY4UDh6NUZFdVFIaVR6SktpUHhuaW5JOWZTZndfQnRLVmFjei0yaWhWb2VIdy1sMWhwZHNCNXdxWkxnYTNaZ2xCNnlZVzBtUDY4cDdQRG1zR1NSaC1paGpHWXRRdGt0S0HSAbwBQVVfeXFMTmsxMkZWaDAtUTJJcUhlVTQxaW0wYmlJLS1zeUw3NjZMTGxkLUN2OXVTSHVmZmpnajNVRE9BamxveFdHVFVvZEFFbm9kbE91OWZnVXVvR2c2bVVZTlZDZDdJSkNVQWFISFROck5XM2dqTG1pVW03YllLQi1XaE9wVXJvZnlHdmowNFg3RGNNVk9yN2FyQWtFWnJTb05QRDYzZk5EeGVRSUY1ckY3WHI5UmU4aFo3VWU4N2Y4dlY?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Free Press Journal",
+          "title": "Bank Of India Shares Fall Nearly 5% After Suspected Cyberattack - Free Press Journal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXhLNHVla0tpSHJGMmZaakFWbDFMU05xS2lkVjhRV2JLTnVaYXB6U1U1WURfT0gxSWFEVkh2UkhxQktQdFZuM0JXNFJVdzNtNXBEOVNhRjFGajNsbEhyMXRpVTBBbHNPSzRvUHFyVHE2bi14UFkzLVlqUElFb21MOXpKZU5HRkpvZnRlaVRIeGhtZERBZHN4M29KQTRNd2Vxb3dvOUp30gGrAUFVX3lxTFA2bmhHVXVXdWkyNDJTMmhUOWM4Q0JXMFpwdEZMMEE0T2ZOcHkzbUJkcVBwa2ZPekZuLWtrTDlITi10TTZBeDBFeG5odnJMdzJhRXlyd2VMbll6TU5DNmN2X0s5R3V4OWtrRXZsRXByeWhncEdiWkRJdXphS3VkVEpXdkFnc2tlMUJ5Tm9IZEVoa1pHMW1KSFlDMmRtZXR6S0p3TUdCbFFWU3ZYQQ?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Live Nagpur",
+          "title": "Bank of India Halts Online Fund Transfers Following Suspected Cyberattack - The Live Nagpur",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUZKQURKQl9SZWxpWnVuSTRmTzZ0dWlrMndUTmFrRGVUQzdFTG9NWlJQN1BNRHR4UUd5Z1JvMGMyLWFtSGNDRmVIRFJQYU1hdWUtVUFjTFhKWFRTaXM4RXV6MS1IbVdKdHBUdFUxM1ZBUU8wNFk0RHJSeGdkVTdUN3N2eEFfcE9OcEFWUDR4dXRSUThaTzFZSURzSDJmaTN2NGQ0aDlQZmZWY3o4OGRtSQ?oc=5",
+          "published_date": "2026-12-24"
+        },
+        {
+          "tier": "news",
+          "publisher": "News24Online",
+          "title": "Bank of India suspends online fund transfers, QR payments after suspected cyberattack: Which services are affected? - News24Online",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVThicWJBSERld3hKRTY2eFk3NjNDYXIwMWVwZWFpeHM5bjdENFZqYkFydjNfVEJKYkp0Vkk2ejJwUk9Sb0JoUEJ4eS1oRHp5YU53ODF0aWZ0d3cza0JRakg1Rlg0NTNQMzc2N1h0Z3pLdE94TnJ3dTEwTGNzZ0p1NVJwb2lWaWIxSGpNWHNWaEJ0bGtPZWlmOWF0emg4amd5Z2RLblZJLXk4RG12b0hlTUpBeUxZTUJIRWx5WGJERFJ2RUg4UUlsaFROeGRaSGl2ZE5EX0hxSmV4MFFTd25sOFhIODJRUdIB6gFBVV95cUxOck9hbVMySW4yNWVDVzVnNUZjMFVhWVRUdTRhcS1wNFM2WktfTmo2SXpqcDlvOUNqTDVDWmszbHBnbldYV0NTZ1htTW1RWHpWMWh4MlU3X2QxSzA2YWhnWjdtYVpfN1RPRkxhSFNmQ0x2WTZfc0pPampvUGtsSHZYblh5UmlUMlJ3N2FTY3E2RGtJZE1aM3hLaDUtdlZWQm5rTEdSYVUwUlpnU0VvdndibUFkNTZnY0lncUkwSXlPU3F0X3p2b0cxRzdxV2ltNm1FOGVoYk1lZVV6TFpjSzB1QldVT0NQRVZvOEE?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "The 420.in",
+          "title": "Bank of India Shares Fall Nearly 5% After Suspected Cyberattack - The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpNW43Y0VZRHlySm1GNnVvaW9Ed29oNHVtOWQ5YTd2S1ZxRlI2Ym1LWThyNUthNjY1alUzb2xhcTlUOHQ0azJPakQzQUltY19FdlVCLXBuU0RlenpQNmlKUHgzNFludW8?oc=5",
+          "published_date": "2026-12-28"
         }
       ]
     },
@@ -1145,6 +2543,331 @@
           "title": "Cyber incidents at RBI-regulated entities double to 384 in 2026, losses jump to Rs 419 crore",
           "url": "https://bfsi.economictimes.indiatimes.com/articles/cyber-incidents-at-rbi-regulated-entities-double-to-384-in-2026-losses-jump-to-rs-419-crore/137152003",
           "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV",
+          "title": "Cyberattack Warning: 4 Steps To Protect Your Bank Account And Personal Data - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTURFckpGamx5SDJFSFZWWHVfYWVOT084Y2hHaWdlYTdWTXczZlpRa0VoOWJIU2ZHU3prdW5YOWhFYmU3d1hDbkgxemNQZVlyZnVQQjF4TWlMdXcyUXJ2SkxIZ1ZDYzVLLWd0dmFzTXQ1U0YwTk9XRGhPWE41WFZDTzY0MldLa1FSMWx6YWpnZzFfLW9KWVBEWnRiTjYyY2VJdVFQZHFITzEtZWo3dFduWmpUeTRDQ3hnRlQw0gHDAUFVX3lxTE5pQk96d0NoSmVPalhRUVRyd2tvN3MwQ1FWUU5ya3dlR2RFY0ZpSDZ1Zm50bnZUVkdYMW91a2ZXYUNWM0UtUXlXNktTVHduTENSUEdDVFQ1SHJGMk56bkczME1BdHhocjJlZkJzZ2hsbFM4NXNDSTdpd05EZmpwdEM0ME5pQl9PRjFielpTaFJRd041ZnlTMDJsZndfUGF1S2o5TEN5MEg1THZPNGpndWdnLUFNVmZhbUZ0OXA0QnpoSkJBNA?oc=5",
+          "published_date": "2026-12-26"
+        },
+        {
+          "tier": "news",
+          "publisher": "Moneycontrol.com",
+          "title": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026 - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZINjhoTk9mSFRLUkl0MlNSZmJlT0dPWS12SzhuRjJ1SnJRdEc5MHBjNlB6eXZMU2lWUUNsTmNRWVRLbUJkX0VicUJjaDlTZmUzRXVyQVJZV1pnRFpXQ09jMGNKa2VqbGdfVWJKV0Zqc3hYUlZDWlA4R1VBTHF2Q28weHRxdWRnMWJBMmF1MUJLUXNhdUx1c2laSUV2YUN1WVBPS28tc2RRLWdENHNwZmoxbmtWSnJHcTNIcWVPMG4wQ1NsTXY3a01ZbW1YVVZOS19xMGRsWkktWDlzbm1MRjM4ak1jd9IB6wFBVV95cUxNREtSX3UxWlMzZE9IXzFRZmpLOVFuWUdETWpjWGZieGFrM1pCcmxBMVZod3RBTlBLbzlsbUwyR0txX3Z6S3FnaVRpTFBzT3RxbXlUb0JFU0lnVDlRNHdqam9MY0pDbFdUekUyMkZtYUEyZnFzdE5fTENpNFVJUkw5cEt4RFNRS0M0dk92X3dycXhuakk2aVlyMDQ1Zkc4ZjhSSFZnM3h1cHlVQUp2RUxXTVFEWTRrQjdzNGhIak40VDhkaDh6clVJQXh5bTBNRkZMVUg1SkNZeHNFYTZKWFpoRW9ITDBTaFJicEE0?oc=5",
+          "published_date": "2026-12-24"
+        },
+        {
+          "tier": "news",
+          "publisher": "Moneycontrol.com",
+          "title": "From factories to banks, AI fuels a wave of cyberattacks on India Inc in 2026 - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZTIxdmRKQlZIbnkxM0dCcE1vZ0xyX3M1Y2RmaEpxTE1LTDdCakFVV25UVjM5bkNKVVoxWTJxTm1nZklxc2tfSFJnRjBySzV6Y0x3aFpXRXk0VHMwenlBcEx1cEN0M2M0TWFFSlVsQjAzRXJnNnNnTjVIejJLb1U4RHRpbm9wTUxUTTdhUngxVzBPUWVXaXVFZGVpZEhpeFBOSXFGOWdpWThZNDdfVnVKSVlXTURBQllYUXFkclg3SkxCRDFScHMwLW5YRnVVcHVBTS1PODQ5bzdmZjB6cFNPQnJqdU9jUjhOekpNdtIB8gFBVV95cUxNdlM1UUppTE44cmx1NjVYWk1fWTN4QVR4NjVVaVRvOWplMk02bFZZVk1rQkhUNGpLdkc0SjRwSTNYYktzaFBTdGtuRU5DMmxHLXU3NnNPOERQa1NXZFU1ZjFoMFZnYmFSc3NTMjlUeUJCcG5qUm14TVJFcVZ2bFBfS1JMcUQyODdJVHR2UlpZSlBuT2xJUVliX29kZkRteHpnZkV2TEZfS3FCZXpIYlh6NzJ5dGt6ajJZektvU2dnVk0xR01GYy1aUVJvMUVIZFJqZXNqbEhIc1pxSTN5YXdqcW5FVTRSVHhzbkMxYWdzTUNFUQ?oc=5",
+          "published_date": "2026-12-24"
+        },
+        {
+          "tier": "news",
+          "publisher": "Elets BFSI",
+          "title": "Punjab & Sind Bank Reports Attempted Cybersecurity Incident - Elets BFSI",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmd2tJWnF5bEg4SnNidEtIMnZiSzgweVBiU1BpNVdRZ1ZTTXdvTUc4cTJwR0lncnEwMVVpZm1ma3RLdFpadjQzMFZUei1zNXZwU21GQmRqVkpLeWdKUm5OX0lGZE9SR01WQno1c2c1SFY4ZmtDUmNWQg?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "ETLegalWorld",
+          "title": "Punjab & Sind Bank detects attempted cyber security incident, says no financial loss identified - ETLegalWorld",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYjZiZVdYODhieTF2YlFSZTV2bmRsQkhSRm9WWXFwSjY4cGpIMHpsclNMZlplSURXZ2NtYlZJbUJPUUlEZ2laNHFRUEFuR2lqajVBQUZMN1ZYQVFxenFlbnpiSVRSd0c4QUZRU25iN1FBLTQwQ21EWFF2dUljVkFNOTR4YWZGQjg2WURwZWpCMDJCQlBrSmZNcmgxM3ktUkZCVG9seFJYcGhWMmF5SUg3cUFwMmR1RnY0OEtvaWpOQkR2VlVHSkRDalhuckdGdFFiUzhGQnFGZk4wWWlCRk5jSWx6dzJjaXg1b0E2SkpuYVBReDE0YjFvNDBPTExaUdIBgwJBVV95cUxPTXFJME5xNjd3cHJ4VWR2T0dEX2czbWE0WGk2NUM3YkpqOE9lamx1Y3lKczZ6X1Zka1dGZU9Lb2xReTRGQlRaVUp1TTJJcTE2WWlaVDVzeHhhY0hMN0l5b2dRTXQ0aEI1eW5nVGxBUnpxTmJueHEtTHEwZzk4TTV4R0V6TmJSQUVya1JzaUhqUnU1OHpKZDRkSHI0REZxcEU3cUlleURSWUdGb2lxNjM5d3luTHdkdGZLZ190LV9OMkRLWjQ3WGdrT1M3VjBubFBGSjhKVFItRjg0YVVfemZsa3ByZ2loVzg4YWNvb1FCUUROM1NrdkZ1WmFseGpXaU1NS2p3?oc=5",
+          "published_date": "2026-12-22"
+        },
+        {
+          "tier": "news",
+          "publisher": "Al Jazeera",
+          "title": "India cricket board says funds recovered after bank cyberattack - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSy00OTlGRGdKcS01Sy12ajliam1KclIxRk1zZ0VnZ1JjS1JBVE5IZVNhbkg2MlBtOGFZM0VTdkdPLU5DcnZEdjZ3ejM5ZW82MERtTllhQlVib2tzTXAtNVlaZHJWQzh0N0ludVR0a1M4VFZYX1piUV9sVE1Eal9uWlkzQVppdkZsazVQazRMQ2Z1dXBCVjJJSGVfOUM4NzBKWWVjMUlHWk5sRzDSAbABQVVfeXFMTzA3aEJ4cWtPbWR1c1JWZTZLM0VLSmJPaWRGZEx5OFEtaFk1anJHbmNlYWxZVmRPaF9hS1hsOElPLWZzblc5RkNaMVU2V05jZXptZGdRblVTcExwRkRDQnRfQ2htdXF5cDd5YW5vS2htTnNjR3IwVEZZUkJobmZ4d3JrVERDendVcDV2d0FIUE1IRjdScTR1ZlJwTDBuY1RxS0k0V2ZNMGVWT1MzUlB5N0c?oc=5",
+          "published_date": "2026-12-20"
+        },
+        {
+          "tier": "news",
+          "publisher": "Reuters",
+          "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "Fortune India",
+          "title": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026 - Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVlF6ZmFsODNkZ0tqYXh3M09peldZZm5IZXM1aGxhM0RCNXBwR3JyRHFHX2NmbkRjSk1pUVl1MFpfUThtU3dEbFh3T0xka2ZNNDdUeGI4aFo4M082TmFQWTI0dnBYcEo4LTFENnpFQlJFUjlGQXFfTUhpa0lnaGdjRFdoTjY3Ul81M0NST09hUi1QM0RqOWkwdDIwU1MtaWFrZEFOckE1bXh2SkF1Y3IxTVRjSU9FX25vYWpTOGpza3RYT0E5Nzlja2xaZzUtd0VidnVZZWtGOV9Vd2kyU0w2UFhxc3VMNUVneWlGbnV3SEVLN2RKazhvTFFBaWZxcWJiU3NMQUt1UGdRd9IBlwJBVV95cUxNTFpLeWs3dDctREVFR1F5ZHo5am9ETkdwMXV5dGRwaDRJdUw2OXBEVmtFd0RGR0ZTVDcwMjBYNHp5LWlmcTI0Vl9JanJOTWlDMEZxY0kyMGFySjFjWERUTWtvVEVqMGQ0WHd1djZ1X3czMXAwMDV6eE1rUHZiZXFyUnpFY2RMU0k5bkR1TmhnZ0M2OFJob1pDUUtnWGdzbnZ2UG1BQkRnNWNHalZadDNzTTVFQUlXUnVnWXkzNjNVZEd4cVg4Y2djQnJreGV2S0tNUG5MUTZHMlVsdnJxTEEtZnJRQkxMOUowdkotb0FxRWVSMHp2eGNhNUpDbkdyc0hDS1RyOV9uY1Y1Y2JUemhWbnlZWW9VU0U?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "cfo.economictimes.indiatimes.com",
+          "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report - cfo.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcGlJWVBXWXNkTUcxcW1fM184ajJNbmtJS3JNWDB5ZndZZEFpVTZJWTRKeVNjVWdfbnNwMnBubU4xWk1GLVhUSFU2SDlqRDN5QkJQbHJrWnNYdlZLeGxGcW10d0h3R1FzMk1GQnlWVTlrSlpiRnRxSlZyWUtyb1dFaDl0VHA4Qkw0ZzF0WHBZSWdXWF9zSkZoeDJwbUF2Tm5iUngzOV9CZURBNmxTX1dnTEU1cVRZMXljWUJEckE0M0dGaVRKZUxTd0N0T3JWaXZmbjBHejRWUVQ5YjFyR0xyVlhnYlpocU9BTVpFQW1KYl9ESjd0VjJKOERsblkwbUYtdTY2VGZwU1NuNVBE0gGSAkFVX3lxTE9QZFhzTUhyMlVFYlhNQjl0eUdMZ2dRczhaNmp3RDRRWFRZS2FKdk00MlhkeTdVcGdsX2JSS1FKWDg4dlJCVktJbnlrYUcwQnZ3aHBpcWdNUTNmMlBoSmttSmlwMDEzVVFGQWRTNkN3djh1ME9fdFFOOU9lM2hCa2FZVnpFVERMa01BOVFVNEVWZHZsYzhCbld2OEg4b2Fvci1MM0FzTm03MzB2dGNsWXVvMWQ5NmQzSjBwM1Vidkd0OWZEek5oczlMMjZ0LVo0cG5jWWVZSlp0MzRNalg0ZG5ZR2xQVlZhNnFlaTZHUTNkNXA2UE8wOGhSTHMyYVBHNmJuR21lMDBLcWlDLThqc3E1SlE?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV",
+          "title": "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRl9KbktZZlcxeEVLSTZSRkxPOHpzcEYxTURMc08wS0xZTWlpcG5QUHg0NnprQUxWYlpHeHdiOUtzVWtCdXRIQmRobzZzalJQa3hxNkZ6UzhHM3V0SF9mMTRZZzlpVjRfS2lkYWRmTERkbHpSQXZtanA1MUQ2VDY0MnlvRVNkdFp1NE5FcHJTcDZMNExFM1JNVkZTLWZERzNRUFFXWHpNeGF0Ry1jX2lZMdIBuAFBVV95cUxONUhRWUYweXFTaG9vbGVyOWJLWGNGVVZXS1lLRGpVWXlJWlpqaEkyLXZ3N3RBVWZQSFl2a0JwQXllWFpRWUliRU15bjVFVEdSUTJOQmwtUE5XeFRwMnZOWDVKU2hrS3Y4UFFpeXFSTTNJelFOS2ZWVWdIQzZDWXQ2cFhEc2c3dFlEakIxdUtxTmVpUUR3VWJnMWw3d1MzMW1KUWVVUHRFaEJ4ZGFHZ3FIaVY0TzMtX04x?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "bfsi.economictimes.indiatimes.com",
+          "title": "Explained: Why cyberattacks on Indian banks risen in December 2026 - bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2JaTjlpUElFMGFGNXZtZVZvbmdyYy1fWUl0V0I3cEdMMkFRdU9Cc2xyakpGaTYtWmN2TG44b3RCOXExajlsTnBLUlNxdXVZX2tXYVdWYVI4b0xhZ1lEN1RxQzhNbzZ4VU9RUFQ1a0hWMFBmZDN0YXlaVEtsS2ZHR0k1eDB3UmJkWXc0N09oM0o3aDRLSUFJOVYxNkZxd2JzcGE3bjF4c3FVTjg2MFdTWDNkd2NSM2h5NTlCSWUtSFBJNzI20gHKAUFVX3lxTE5zZjY5LTlWMGRwcGhBQmpIdUhWeDB1UWtFUi0yblFySGJacVE2T191RG5TUk5KWXRyX19QY2tfQ3FrUnN4b2NiUmFlUXltODBUWkRMREhtWVE1ZlZ2cUNYcGJXRlo1RHU4WmNkUXhvZnI0TGlDUk9rWkxOMENfWEUwUTdIYS1EZTFMU0UtQ0UxTHktZ1ZMYlhleDBkMTZxTVpNbl9DT09USGl6X1NhSllRMmFsdjVERW1ybTl6eGVuT2g2TF9NWlZlV1E?oc=5",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "Fortune India",
+          "title": "HDFC Bank reports merchant app glitch; Maybank restricts web banking after cyberattack - Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaGNURm82eGw1eTBJWXJ4aDNQZzdwVWMxSno0RE9LcjE3T0N5X1RDTmg0Q2tjZkRtMEtZSDFYNzVVUGREc3VpcklzbHh3VkRNVWVWdkVpTlR2T3VSQ1pZSDVXOWNsRGstQVc4QlRzMEZNcmNjWDFyT3Z0MndTak1ocTdiLVVKRG9mTERMSGZ2ejNEbUk2WmNxcW96YVJUdFdISjFYMk4zU2U5ZzFvalJ4NUlxaU5nQ09BS1c0dDE1X1ZvUFU5VkhHYkxSdngtemU00gHeAUFVX3lxTFBSZHFVdFdNTzhCa3NLQ2JLVUpRVUtsY0N1WkM0X0FHRzRRSW92RlpWOE15X04td1hmRzFST3hBNTZqYU1QclplS2pseEdRZ29YUFZkcGItUllkZkdkZ1A1UEV0d00yTkgzbUpRWGNyNHVuMkxoTmNhdzRHVzYwWUp5Q0lnVmFyanVaSG85bDdaWGZGeHVRZXZmTVNOYUktS2VkRzA4VnFLRTVQMDR0VGFuU1NRblJhZFdPSURGV0VXZlFDa0p3UUNxQVdYbmVQdUxrMWYtSkRKd0YyYXRNQQ?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Federal",
+          "title": "Cyberattacks, glitches hit 13 Indian banks in two weeks: Here’s what happened - The Federal",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnFIb3hPN3haalV4UC1TSWw0UWd3SkZCbkdDNERsRUlsTlRPR0RHQ21odTEyTDB4N05hSWx3aEQ3STdUYUE0NFZYZmJhWjlTdjFlc1JwdTM1TWZjTjJkUlRwZzFNMXcwNmQ3cDBXMl8wNkVPMkVJREFaRmwwdjZ2dG5MU1ZXYng0eWI2cV8yQ1luQkd2cC1XOEpqOGtRSEFETkVrSGVLa3k4dG9qWkJTbnJRMA?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "Multiple banks report cyberattack incidents in December 2026: Know your rights and what you can do in emergency cases - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPaHk4OHhTRmpic1dTX2l2VTB3SVdkeUNkQW9EWmNxQ21FaExJVkdfTk5GdTVoZ1NzSDlqTW5LaW52emhBR0RNYTdXMnRuTnJEOC1GTHROM3lmeEVKa3hUM2lDV3ZuVWJLZjFVWGJmNHhKRmpqdF9kZ0pHcThwa0dGRl9hUVRCcEVmYnpFeGtjRGdyYWF6X3RTYlVxQThtVEdQV25ob0gzVDNrTkZVZEVzS3dyRWN1RlltbXBvRG5jT0hPanlaWFBGdlY5ZVhtRzhNcGcyaXVBbWtDR2ZCQmp1ZVR0WjNqUjk5WW4weTZoamJPYkQ4ZjRFS3NVSEdxV190NnZOWWFFMUQ2b2h4Y3BRY1lB?oc=5",
+          "published_date": "2026-12-26"
+        },
+        {
+          "tier": "news",
+          "publisher": "Education Times",
+          "title": "Banking cyberattacks in India: 7 banks report security incidents, is your money safe and what should customers know? - Education Times",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTkZobGhrLUdkOVBoaVUyYVpwS1hrSkM1MWVWYkZSVnBQWGt0VjZaMnkxUkVPdnNVVzF5LW5PcWdjaTFuREhFRTZlZ0xtcV9Vak5PSnVKeU9JUUJRc2NWX01BMWFwaU4yLXhZd1o1NWNEN1dYYS15dnI4WV9KNkdxcklacnFXUm5HTW9CeGl5cFloaHJqcGlKR3RrVGRGcDd5SVlCb0pKcmRIZ1FuRjQyNVlTMnZESGJGSFcwSnRHazllRTBJczU1T0FFaXh4T19ta0JtOTNTNW1yTTdfUjhrdkRfTGJkV3Z2M3RDQWZoTGVlNXpqSEh4U09rSWJLOFl2NXJVV05WanZHSmfSAZACQVVfeXFMUENHbVRrOVh2RnlsN3RaUElRNDRMczNBbzVURjFydDFBMzlzVUdQajRUYXVNYVhlaHNFNVRzMjhHc3VvSndUYzExRFl2LU1aMG42WmhkTUpVNFdyYkJMWFM4TTN2N1pDR1J0eTNubmVhR1hHTUo0RTBrbzVFY05kMldTdU51VmpCcDhDYnRpUTlKaXVoY1hnbGdYZ0ZiUzl6VVpHY2d3OUpkYTIwZl9zSm8tSmFRd2hZaGlEeVh0bUR4RDk0UzRTOWZoVUJKOXJDX0xYM3hIYVFRaVFKbm90X0NwaDBVbl9VY25jTk1tdnFuTGxvU0hYbDFYMXN6Z3NueU9QRzhWcDd2VmViZFF3ak4?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kotak Neo",
+          "title": "Banking Stocks on December 23; Punjab & Sind Bank Reports Attempted Cybersecurity Incident, Fourth Such Case Among Indian Banks This Month - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOb205bnFGYkdaMzBXY21jSDZCemRzWHg0OEFibkEtNzB3SXpCOXUtb0Z0STBNaXk1NzNOMUJWTXpuVUJKczJKVE1NYlpTbC1lVXN6MWZlZ3l5RkIwdnBES25Vc0Rka3JQZzVEdTRLM3RtMTVaMHNFaENWcFI3UmNRTVoxX3dmdDB0UEFteG9PS3BkQmg1N2M4WWdEN3lvWnZoSms5c25rRC02NE5jWm5HZ0FXZGliNXNQd1RCN2RmRTh3b28wRlhmSGRMZ2NWVDNtSHRzME5sbFkwVmhmRk5IUG8xLU9VbU9FS0stZjRwNXo5X2hXNGJJdDlWQmZNRDFJblA0?oc=5",
+          "published_date": "2026-12-23"
+        },
+        {
+          "tier": "news",
+          "publisher": "Firstpost",
+          "title": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks - Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3FhUUZzXzE4NGtGckJndjZ2WXUxOE5XcDB2UnhENmZVYlFGTTgyWGo1aExPQ3haZWozeU9YSEhWbmVpM3JXc3czMTRudm5NTktjdmNUS2JTYkFyRTZOUEpqMllkREpGVmR1VWpUUXFhN2RkZEkzRkV6cFIxUklYbGJseklZRkRSMm5pUWR2aUVpY0IwX1hxXzJta2VSR25iZVhmQjk1dV9seVdLZ1kxSkR1ZVpybkJNZWJtbEVFY9IBxAFBVV95cUxNSWdYOEVNVjluM3hzTmFlbmJEUDFxVHJsRENaWjZkbE9NdjZGcEFPcEJfSnJhcW52QnlJNndCT2lfMXVuM1pSdG9DLXozZVQ5QW5uRUttc3JCRWswcmJPdmNzcTQwOGFhQzV0b3hTNVlmZFFHa25uM2tidjVORWNuc05ja2JaMTZaaGZUb29NZDNqY1BCcjBPeWZxY1dIOVpGeUpyMmg0VzFoNkZMLXV6cHBQcWdvcmt4OUo1RE9US1dVVUxs?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "Has your bank faced a cyberattack? Government reveals RBI rules on customer protection rights - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRWtLMXJyVHBHck53c2o5YzZMVEhEc09jaFhDTEhJU3NObWhpOFdyaXBtLVIwOVJBUWhxR2ZJRGhvbU5Kc1htcUdZQkFsX2s3UG9OdWpqemN2R09lb3RadklwS01TX05iRWhRbVN3Z1RMT3g2NXFWTnc4SVV6UGtvN1ZEbGZMczZxRGRsR0JjeDRqZnV6cmpWc1cybEdwaG1KZGZvd1VueXd2RHJTR2lvMWdDNGpveWxBRkpQZUY1VEV2ZWd4ZjI1TTEzSE02TE1xdHVCMXNVQkM1WkFNV2VoMDFJc2liNEdscnloaEdTRdIB9AFBVV95cUxNNk4yaWlvMFc5R1dSWXZjVEhwb3hkOWxyRzhxZEZYWExtMm1LOExIVUpuaXo4b0xzTC1adFg5WTRRTHA5NVoyZ0tYdlB4N3VIa182ZmhJU2lHUVVTN1pYZllnODhmcFJWZVJreS1LR0NMZ09IckpMV29NU1JncWxwRHo1Z3RNQTFaVXF5dHkxU2hqeWN3Mmdla2RxWS1zZ2pXZXNkdVpqNkhjVzN3YklnTGFfNU5xbU80dHFvZnNWcXdoLXRERS1TWXRPWW5mTG94SlVlOWlQRXpOZDY1VWtkZ19HMkNaa2xQVGFPZXB1bWt5TElC?oc=5",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "Security Affairs",
+          "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions - Security Affairs",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPak5sNS04WHpVZmMxcE9QVHZPbXJsUXdQWTNYdVNaQ1B4eHlUeDBLQ1lEWk9kUmhNUDQyX2RSNUZnZElpUkhmLWJfNmdLeVlUbmZVTmJtZ2ZqV3JmYzJ4dUxYUWp4TjBzQWh0N0tLU0xyX2hSV0lYZE9POTFCRFVwZkdab2lEcmR2QlUteDFKMXRVRUk4c2FrY1dQb0doUnJ0d3g2VU9neTVPYWpvMGNELV9GMDVpUVdCZ3pXaDQwVTV1LW01dTdFZXp0RzdOTDhjRGo4NHptc9IB3AFBVV95cUxPVUZaLW8tQjdTUkZwMGMxOW9aaHFneFRZaW4yOXJxTXNRWEpTclg3VElzUDNjMmNaWTZZRGpmRUdtQmRhSjh4VFFKVEdyQmRqZDhzMVVHeVVvNnNLbnJyQmdNbFFsajE3ODJjZ21OY1ppcEZGeXdEOTk0MzVKS25VR1ZWOGFZUExXcUFqXzMxeW9Yck8ybC1TQmVkNW12cnAxNDVNYThiRDgwR1BOY1VYVHdZNnZ6Y3VJS1BfcmFfZDliUF9XSlZGWTdjWGdMTjhvLUNwWmw3OHk5V2R2?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "https://www.indiagazette.com/",
+          "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report - https://www.indiagazette.com/",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSlVQX0JOZ1paUW9qUTJyR2UwSUF2MXRpT0hZbVZ4NlBUNE5uZEVKTkE1R0l4Vlk0NVJMVE9Falg0LU1BcFBkT0t1elNSWm4ySUU0eFl4NDUtcGpBel9FZncycW00djV4M0pzZ0FQVWpyVEhkMmZuZ040ZkNNNk1fRHk3clk4bmNnOTFSbkNxQWNwUFNVRVhERXUydlZlRENFZEVvaE1aMjhfVGJwQ1pxaDNIenFWLUw2YXdvek5FLTEzb2tCeGNWM25jTGF5RFV1S2RWT0pNYnU?oc=5",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint — Technology",
+          "title": "Banks face cyberattack storm in December, yet 123456 remains India's favourite password - how to make yours foolproof",
+          "url": "https://www.livemint.com/technology/banks-face-cyberattack-storm-in-december-yet-123456-remains-indias-favourite-password-how-to-make-yours-foolproof-11798606018491.html",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "au.bank.in listed on Scarlettgroup extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/Scarlettgroup",
+          "published_date": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "id": "shree-renuka-sugars-2026-12",
+      "organization": "Shree Renuka Sugars",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-22",
+        "end": "2026-12-22",
+        "display": "2026-12-22",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-22",
+      "reported_date": "2026-12-22",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-22",
+        "last_checked": "2026-12-31",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed report: Single-source report naming Shree Renuka Sugars without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
+      },
+      "data_categories": [
+        "Contact Info",
+        "Employment / HR"
+      ],
+      "data_fields_exposed": [
+        "Shree Renuka Sugars reports ransomware attack, initiates measures to address cyber incident &nbsp;&nbsp; ETLegalWorld"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": null,
+      "summary": "Shree Renuka Sugars reports ransomware attack, initiates measures to address cyber incident - ETLegalWorld. Documented from ETLegalWorld on 2026-12-22.",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "Publicly Disclosed",
+          "detail": "Shree Renuka Sugars reports ransomware attack, initiates measures to address cyber incident - ETLegalWorld"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Shree Renuka Sugars, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "ETLegalWorld",
+          "title": "Shree Renuka Sugars reports ransomware attack, initiates measures to address cyber incident - ETLegalWorld",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSDFSdUc1SVlaWDhhd19MRkpXVUdLNktoSnVtaHRxNjFOOU01U0dXWEhhX2dLTUFydGJPM2s0Z1gxSGMwakdra0NIWVpKNDJTcFFRNU9aZUU4QVM1STNueXFoNllKN0xEV1N6M25SZVV0a0h6NVNtRVM2UlUzNzBEOHM0NzE2aDhFNGpHa0F3Nk1qeVg3T0R0c09uaUhNbXNSR1pTOVpwSnFkek5lSkk2VTdSWDdNSTYybTJ3c3psVXBIYnVDNGFaeVZYS0E1MERqeFRmYldJd0JpZFNJLTBpWFdEa3BwS2hWcHZUelN4R1ZLQ3hienVGeFpWd9IBgAJBVV95cUxNNmNVN0F5UVlOM1NJZWFoNlh5dk9qd21uOGMxY3l0bW01ZE43eGJVNXZuNTdPSHdCX1VtX3FkQnZ4N0pnMU1MTG9wY0dfRGRDUjV6X0pJLUNGVFNGQWRuZ3hzS3ZlYV9hR1lsWHhHQUs3Y1JjZjI1THlScmVGa0ZsNmtiMUtDSmRrTnBXQWJCdkNNeWluX0RITF9OWTFadmxhT0tMbWkyUmhUMUd4TEV3ZUdsTXVvS1ZmUVh3Vkh1RUVBTV9OYzZWdWE0ZGxxWG1CaG1Wc09tUmk0MG5JVzJHekRYcEFhWG16TU9TTm0xd2ZBQjl3RTRKZXBYUXZHOEI4?oc=5",
+          "published_date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "imd-site-2026-12",
+      "organization": "IMD site",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-22",
+        "end": "2026-12-22",
+        "display": "2026-12-22",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-22",
+      "reported_date": "2026-12-22",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "IMD site faces cyberattack, maintenance underway &nbsp;&nbsp; The Pioneer"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "IMD site faces cyberattack, maintenance underway - The Pioneer. Documented from The Pioneer on 2026-12-22.",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "Publicly Disclosed",
+          "detail": "IMD site faces cyberattack, maintenance underway - The Pioneer"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from IMD site, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "The Pioneer",
+          "title": "IMD site faces cyberattack, maintenance underway - The Pioneer",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSHRYVl9La2pETE53MnpxQ1pjVFh5cFRiU0JWUjlFWVRXM3hsV0Rta0JLeThIbUVJd3hCZWx1WkZlbmYwSktKaUlHZ3I1di1UNWhTajFCMzRZZzdVYVpRUlZCbFJ6eFRIWjlQVW5VaGhnV0tIZTJudVRPNEdVRUxlZ0p2c2nSAZIBQVVfeXFMTlE3RXBIYmtNanBvQTFNSmRlUFR3LU8tSTk2S19aandqVS1GMnJ6NG11MDd2T0lLclA4eGs5c1ZwLXo0WHpPd1NMSlhvV1dJM1NSa1E2ZnJMMHUyVmJBYXFEWGxQamtxVGY2OTZWdU5MMjBUbFIyU2JkbzJUelpGdlQ4UWp6R1pTUUY4YUxGXzZKd3c?oc=5",
+          "published_date": "2026-12-22"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "IMD website faces cyberattacks for past week; most services restored - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlh5Vnh1a2dIeFVYNlFmamFHY0c0VEVwYkVyOWZINDhvdVRRRTVINWNOb3BDMVdWUHdGMW03eTl1bHNha3B0OVBkTFphbEZJY2sxNnE3NGo1WUNvazd1NmpzcEw1d251MTA4V0xsTEFzdWZUaTk0bWRyVlJ3ajVIcHpoNFJ0YXFYOHlEN1plZTE3Q1NYU0xBUlhPYWR5TjdSMGRtWi0xUGFxNzBoYURZWnltNmtGdllHa25oZHh3cUgtQjBmYngtcFl2bFfSAdIBQVVfeXFMT0FST0V6aFBPOFFPWlVkSmptNmVZZ2FwM0Exc2lCTWNQdTl3cGdlWkJFNjFOb05mVFA5bEQ2clF5cGd2Vk1HYnh0SjA0UUNOcjZSU3hicU1IRHJlTkowU2J0em1DODZHM3Z4TDBVaUpiOWV6OHdQTmZjN3phWElyUl8xell1Q2ZKVU85LUtJeC1Yd3ppdXpxcjRJRm1pTTA1Y21QeWI2YjJjMUdpdUxLcV90SzNadUc1Y1VwRkY4RVAzNGczQmloOGNaRE84bkpDWlp3?oc=5",
+          "published_date": "2026-12-22"
+        },
+        {
+          "tier": "news",
+          "publisher": "TechGig",
+          "title": "IMD hit by repeated cyberattacks affecting weather radar and satellite services - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUZCTU5RNGFnZ2NVSDlTRGFyNXFnT1BpS2hDalM4M3c3bFU0RE10SUFVY3E0V0RxRlVBOXlBRUlGd1RpSGgzYTV1ZWNFa2RxV2xCdG1CWlNEWi11VGZnWjdBV25mSWU5bWZrWlRqcGpid041cWR3eUVlN0RwMjlULWRLUzUzZ3ZuZE5NVEhaRmhNLTY1THZTYTNTQWxudnhTQjRYZmZCZnF4bzFSOUNKSGZLY3VJR1U2UEdkMm5IQmxOb3M0YWxN0gHMAUFVX3lxTE5COGp0X19pYjZwY3Q3MG5fdzdEck9BX2JYR0FOalUwRy1wLXhSX2ZvNjQ2OEdjNzU2NFZVdjJqRjE1TmE5N2pUWjdBTUJ0RVZkOURSUDMxRHdZSWNZUi1FVlg3U0M2M3htS0VoU29KU1E4bWNuY3pNU1JOS0F1dnNvQTBoVEhkT29zWlhDMG15d1pYdDJISFRLSjJwVGlwVGNIYVJkV2MzVzBqSHNneTg3TmRkV3NHVXBremJDcXUwcXlpbm9EMDg1UG51bQ?oc=5",
+          "published_date": "2026-12-23"
         }
       ]
     },
@@ -1413,6 +3136,87 @@
       ]
     },
     {
+      "id": "satya-nadella-2026-12",
+      "organization": "Satya Nadella",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Critical Infrastructure",
+      "sector": "Energy & Critical Infra",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-21",
+        "end": "2026-12-21",
+        "display": "2026-12-21",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-21",
+      "reported_date": "2026-12-21",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-21",
+        "last_checked": "2026-12-31",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed report: Single-source report naming Satya Nadella without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
+      },
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Satya Nadella warns AI gives individuals cyberattack power once limited to nation-states &nbsp;&nbsp; India Today"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Satya Nadella warns AI gives individuals cyberattack power once limited to nation-states - India Today. Documented from India Today on 2026-12-21.",
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "label": "Publicly Disclosed",
+          "detail": "Satya Nadella warns AI gives individuals cyberattack power once limited to nation-states - India Today"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Satya Nadella, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "India Today",
+          "title": "Satya Nadella warns AI gives individuals cyberattack power once limited to nation-states - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORG40b2hHMkIzRVlCTUpicUNuTjJqUjZHNXNnRjE4dllWaE1ycWthbmxHVjh5UThwazVQMUN6VmIyRUcyRnZNUUwwU1l0ZTdwOFdYMXA2MTVmYzgxZVpWQWF3Z25kQlF3SmVVcDN1S1h2aG9OTGVqeUpRY1lSVi1VN3dSUnNReVB1VURNbVdiNF9FampoMXY0Y1J0TTRUT0FGdUEzSU1tMDFfel9tOVhsdmd2S3ZqV0FIaUhULWd1YVE0R0QyNGNvVnUzVjEtY3RmeE9BOXFHbXlkQzRoNnVHWXNONjUzS2d2b2dtMmZwb3ZNUDhxd1RIeDJB0gH_AUFVX3lxTE9KYzRET01YeGU0VW96MDBSZlpjMjdDc3JBVFJYVkVfQUJNbHJlSUpqZWVxM3JaYTd1eExSY3pjZDNWWTctTENNVkZyd1BLTFB0NzcyX1h5SWxISTlCMExQdnFwaVJJeWdmYkpqcmhrLUdudkNNaFltSUQxQjZPMWRCMHpvRXRBc3lMZFJ5SG14SlNHTXpxdFVtMmh0T3JuZWNOSDBESUZuYTNrMzd0NThtMHNrdVBianIxdmhyenVzQVZ6eVZYdWRnVTFENmNKTVBtd0lFLWNac3dlaF91d1liM3hIUS1DbEZLOUxHUU9kVUFwNVVrRUo5ZXl4QU5rdw?oc=5",
+          "published_date": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "intellect-design-arena-2026-12",
       "organization": "Intellect Design Arena",
       "aliases": [
@@ -1491,6 +3295,81 @@
           "title": "Intellect Design Arena isolates systems after unauthorized access to internal IT network",
           "url": "https://www.16sectors.org/lists/country/india/2026",
           "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "wockhardt-2026-12",
+      "organization": "Wockhardt",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Healthcare Provider",
+      "sector": "Healthcare & Pharma",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-19",
+        "end": "2026-12-19",
+        "display": "2026-12-19",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-19",
+      "reported_date": "2026-12-19",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Health / Medical"
+      ],
+      "data_fields_exposed": [
+        "Wockhardt Confirms Ransomware Attack on IT Infrastructure &nbsp;&nbsp; Medical Dialogues"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": null,
+      "summary": "Wockhardt Confirms Ransomware Attack on IT Infrastructure - Medical Dialogues. Documented from Medical Dialogues on 2026-12-19.",
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "label": "Publicly Disclosed",
+          "detail": "Wockhardt Confirms Ransomware Attack on IT Infrastructure - Medical Dialogues"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Wockhardt, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Medical Dialogues",
+          "title": "Wockhardt Confirms Ransomware Attack on IT Infrastructure - Medical Dialogues",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGFVTEVBMEVEUjdMc2FOcUZoemN6eGhRX3pxdktyaTJxMlg5TDkzYWx4VG5iVzIzSVVxMXlibkxfVEd4cThscUpSZVNaTlpsVl9ESmN4cDN4QXpycV9mY29QcGFzN2ppaXJicTdyTWVYcm1kd2Jodm1ZZjVDbWc5MEJIYkNqQmRBWk43TW9MdlZzMU5xWXhoRUtSdVY4eG15N3ZfZUppQkdITzVtWVVsUmxTc9IBuAFBVV95cUxNWVp6TG9YN0pkdjdkeVJ3TWdEZjRkRkZ2WXZGcFN1b0RZTm53M2xPLVd1UDI2UDh2RWN4NDU4MUxlOVpGcnhUbDVMblBLMERlWUdOampoZVlJU24tc0diMTA3cTFJVm5KR3N5MWd0TzItWVNvQkJ2OEpOejh3UC1EQlZTcXhFcTRoSEtLdzNtQmpRQl9BU1Fic2ZKa2E2d1UteGJZSE9CMURwcG5CRUVUUTFUNWY5WEEt?oc=5",
+          "published_date": "2026-12-19"
         }
       ]
     },
@@ -1790,6 +3669,13 @@
           "title": "9 Indian banks report cyber incidents in December: Kotak Mahindra Bank",
           "url": "https://www.hindustantimes.com/india-news/10-indian-banks-report-cyber-incidents-in-december-full-list-what-happened-and-should-you-worry-101798526130880.html",
           "published_date": "2026-12-29"
+        },
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Kotak listed on medusalocker extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/medusalocker",
+          "published_date": "2026-12-06"
         }
       ]
     },
@@ -2059,6 +3945,179 @@
           "title": "Dynamatic Technologies confirms ransomware attack on IT assets",
           "url": "https://www.16sectors.org/lists/country/india/2026",
           "published_date": "2026-12-26"
+        },
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Dynamatic Technologies Limited listed on Orova extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/Orova",
+          "published_date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "razorpay-2026-12",
+      "organization": "Razorpay",
+      "aliases": [
+        "razorpay"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Startup / FinTech",
+      "sector": "FinTech & Payments",
+      "state_ut": "Karnataka",
+      "breach_date": {
+        "start": "2026-12-03",
+        "end": "2026-12-03",
+        "display": "2026-12-03",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-03",
+      "reported_date": "2026-12-03",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO &nbsp;&nbsp; Inc42"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": 769000000,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO - Inc42. Documented from Inc42 on 2026-12-03.",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "label": "Publicly Disclosed",
+          "detail": "Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO - Inc42"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Razorpay, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Inc42",
+          "title": "Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO - Inc42",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONU4wSEhYWnFaa3pOOFpWakwyRTJtQ0RrZDVRSHcxaUlJdG5QWEZycEp2RGZFNmVkZnhqMTgtZmNjRjlZcGlHRTdOdlFlb2U1Y0lONHctWHRxdUFGNzNtQ1FHOTEyOVFmTDV6QnJOOGpoUTYzck5ibVo0S3lsMzJQRXprcnhDTVVhT2V4NVNXbnFiR0MtdGdEWDRiZkxvNkpSWlE3VWtB?oc=5",
+          "published_date": "2026-12-03"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Hindu",
+          "title": "Razorpay reports a loss of ₹58 crore due to cybersecurity breaches - The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQTZOT3BMMGo2WEhDcVRKREsteW1aX0ZmU1ZRRXFDV0dMTzl5LTNoZllvVjJEYmxlUFd2NDFoYlFvZG9FS1FpZXNNcmplbk10OUJGN2RUa3ZTaWpudUFYeFRIcnZlZU9wMzE0R0VQNS1vcTd0ZDdvYjlsZk5CdFBqTklxNlUyanBJM0U5WTIzMkF3eUxnOERvWENQb2lubnhmS3FTci1MS2Z2YS0wT1RTVkNlZHZGZTZXajNr0gHCAUFVX3lxTE5SY1I3X0EweTVpcFd5UVlrUDByTE5BOUtNOTg5SHFjSDJvNHpaT1hwOV9Zdi1HbVhnSVBRWlIxQ2VuY1I2YnpGZmFjd2gxY0NGTTc0a3RDaFdVb1dwZjdLNWhUd25ZMDFhamFLVE5aUDZrOXAtTzlOeE9RRGx2c2xGb1hqcENkdHhXM2NwbWo0VHNub3V3WWctTTYtUDFELU91ZTNCbVlDLUpYUEJJbTQ3d3ZqSFZoeV8zSlNoQkw4SjBn?oc=5",
+          "published_date": "2026-12-07"
+        },
+        {
+          "tier": "news",
+          "publisher": "TechGig",
+          "title": "Razorpay discloses security incidents involving ₹76.9 Cr ahead of IPO - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYy1vWmNWdXBSSTViZWg1TGtIdTRYekVIdXBDSVgtaDVlb3RxTkJ0VDdIeVd4MU9MUHlCRXNKYlhiUUtieTdNQUxVeHNsd1RFVmRkWF9BR2JhMHF5cGdLSXIwWU5kc05IY1B5Nm50QkFVV0lpdl9Uc3pmS0U2bE9NNHgtRDZJeU9odFlfbkFJTVVFMzkzNEl6Q2M3STNTYmZLb3RIakszU3FsaHZLcnVQaDNYZjBmZjU10gG-AUFVX3lxTFBZRjAyU0tSOG1ySEZ4dnBsNlR1VFJ6SjJ3ZjNXekhINVFENGdmSHBkanB4amg4VEdDa0s0c3o0MlNQQThZdFlmWUNCbFJtSnkzUkFYM1ZNQ3VIUFczRm96VnMtWG1QZGJPcWo4OXU5RXV5UWNDLWpHeS1xQlFGQmZpZEFxcEo4MzBVemRtaUxvaTVCbUJvY0QtM3RRNGM4RWxrVTlZS1pYa1FzZFlZd3pYMTF2eUdiNElOeHM4VGc?oc=5",
+          "published_date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "careers360-2026-11",
+      "organization": "Careers360",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Education / Research",
+      "sector": "Education",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-11-20",
+        "end": "2026-11-20",
+        "display": "2026-11-20",
+        "precision": "day"
+      },
+      "discovered_date": "2026-11-20",
+      "reported_date": "2026-11-20",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Contact Info"
+      ],
+      "data_fields_exposed": [
+        "In November 2026, data allegedly taken from the Indian education and careers platform Careers360 appeared on a public hacking forum . The 22M records included 3.6M unique email add"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Careers360 data breach indexed by HIBP (3,609,421 accounts). Documented from Have I Been Pwned (HIBP) on 2026-11-20.",
+      "timeline": [
+        {
+          "date": "2026-11-20",
+          "label": "Publicly Disclosed",
+          "detail": "Careers360 data breach indexed by HIBP (3,609,421 accounts)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Careers360, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "regulator",
+          "publisher": "Have I Been Pwned (HIBP)",
+          "title": "Careers360 data breach indexed by HIBP (3,609,421 accounts)",
+          "url": "https://haveibeenpwned.com/PwnedWebsites#Careers360",
+          "published_date": "2026-11-20"
         }
       ]
     },
@@ -2590,7 +4649,7 @@
         "active": true,
         "first_seen": "2026-10-20",
         "last_checked": "2026-12-31",
-        "checks_performed": 18,
+        "checks_performed": 19,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by extortion group n0n without official confirmation from Amagi Media Labs or a regulator. Our automated monitor checks official filings and reputable newsrooms daily; this entry will be promoted to Confirmed if verified or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -2679,7 +4738,7 @@
         "active": true,
         "first_seen": "2026-10-18",
         "last_checked": "2026-12-31",
-        "checks_performed": 21,
+        "checks_performed": 22,
         "disclaimer": "Unconfirmed threat-actor claim: Crypto24 listed Kamalnayan Bajaj Hospital on its leak site without public confirmation from the hospital. Automated monitoring is active; if the hospital refutes the claim or it proves false, this listing will be automatically removed."
       },
       "data_categories": [
@@ -2745,6 +4804,86 @@
       ]
     },
     {
+      "id": "angel-one-2026-10",
+      "organization": "Angel One",
+      "aliases": [
+        "angel one"
+      ],
+      "listed_ticker": "NSE: ANGELONE",
+      "vendor_involved": null,
+      "org_type": "Startup / FinTech",
+      "sector": "FinTech & Payments",
+      "state_ut": "Maharashtra",
+      "breach_date": {
+        "start": "2026-10-07",
+        "end": "2026-10-07",
+        "display": "2026-10-07",
+        "precision": "day"
+      },
+      "discovered_date": "2026-10-07",
+      "reported_date": "2026-10-07",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Identity / KYC",
+        "Contact Info",
+        "Financial / Banking",
+        "Credentials / Auth"
+      ],
+      "data_fields_exposed": [
+        "In July 2024, the Indian stock brokerage firm Angel One confirmed that data leaked online related to a breach that occurred in April 2023 . The leaked data included 7.9M user recor"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "yes",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Phishing / Credential Compromise",
+      "threat_actor": null,
+      "summary": "Angel One data breach indexed by HIBP (6,765,054 accounts). Documented from Have I Been Pwned (HIBP) on 2026-10-07.",
+      "timeline": [
+        {
+          "date": "2026-10-07",
+          "label": "Publicly Disclosed",
+          "detail": "Angel One data breach indexed by HIBP (6,765,054 accounts)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Angel One, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "regulator",
+          "publisher": "Have I Been Pwned (HIBP)",
+          "title": "Angel One data breach indexed by HIBP (6,765,054 accounts)",
+          "url": "https://haveibeenpwned.com/PwnedWebsites#AngelOne",
+          "published_date": "2026-10-07"
+        }
+      ]
+    },
+    {
       "id": "chem-process-systems-doommageddon-2026-09",
       "organization": "Chem Process Systems",
       "aliases": [
@@ -2768,7 +4907,7 @@
         "active": true,
         "first_seen": "2026-09-28",
         "last_checked": "2026-12-31",
-        "checks_performed": 24,
+        "checks_performed": 25,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by extortion group Doommageddon without company confirmation. Actively monitored for confirmation or formal refutation/removal."
       },
       "data_categories": [
@@ -2825,6 +4964,13 @@
           "title": "Chem Process Systems claimed by Doommageddon (28 Sep 2026)",
           "url": "https://www.16sectors.org/lists/country/india/2026",
           "published_date": "2026-12-26"
+        },
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Chem Process Systems Pvt. Ltd. listed on Doommageddon extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/Doommageddon",
+          "published_date": "2026-09-28"
         }
       ]
     },
@@ -2923,6 +5069,13 @@
           "title": "Biggest Cyber Attacks in India in 2026: Bank of Baroda, SBI, Tata Electronics",
           "url": "https://www.kotakneo.com/news/regulations/biggest-cyber-attacks-in-india-in-2026-from-sbi-and-tata-electronics-to-kudankulam-leak-and-bank-of-baroda/",
           "published_date": "2026-12-20"
+        },
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Bank of Baroda bigest indian bank bankofbaroda.bank.in listed on Triple X extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/Triple%20X",
+          "published_date": "2026-07-24"
         }
       ]
     },
@@ -2950,7 +5103,7 @@
         "active": true,
         "first_seen": "2026-07-27",
         "last_checked": "2026-12-31",
-        "checks_performed": 31,
+        "checks_performed": 32,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Orion ransomware group without confirmation from Nitrex Chemicals India. Actively monitored and will be removed if proven false or refuted."
       },
       "data_categories": [
@@ -3007,6 +5160,13 @@
           "title": "Nitrex Chemicals India claimed by Orion (27 Jul 2026)",
           "url": "https://www.16sectors.org/lists/country/india/2026",
           "published_date": "2026-12-26"
+        },
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Nitrex Chemicals India listed on orion extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/orion",
+          "published_date": "2026-08-05"
         }
       ]
     },
@@ -3118,6 +5278,13 @@
           "title": "Preliminary Investigation Report: Data Extortion Targeting Kudankulam Engineering Documents",
           "url": "https://shieldworkz.com/blogs/preliminary-investigation-report-data-extortion-targeting-kudankulam-nuclear-plant-engineering-documents",
           "published_date": "2026-07-15"
+        },
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Reliance Group listed on worldleaks extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/worldleaks",
+          "published_date": "2026-06-11"
         }
       ]
     },
@@ -3496,7 +5663,7 @@
         "active": true,
         "first_seen": "2026-03-20",
         "last_checked": "2026-12-31",
-        "checks_performed": 42,
+        "checks_performed": 43,
         "disclaimer": "Unconfirmed ransomware claim: Logged from threat-intelligence monitoring without official confirmation from Rajagiri Hospital. Actively monitored for confirmation or retraction."
       },
       "data_categories": [
@@ -3553,6 +5720,13 @@
           "title": "Rajagiri Hospital — reported ransomware incident (Mar 2026)",
           "url": "https://www.16sectors.org/lists/country/india/2026",
           "published_date": "2026-12-26"
+        },
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Rajagiri Hospital listed on thegentlemen extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/thegentlemen",
+          "published_date": "2026-03-21"
         }
       ]
     },
@@ -3580,7 +5754,7 @@
         "active": true,
         "first_seen": "2026-02-18",
         "last_checked": "2026-12-31",
-        "checks_performed": 46,
+        "checks_performed": 47,
         "disclaimer": "Unconfirmed ransomware claim: Logged in external threat trackers with no corroborating NSE/BSE Reg 30 filing or official company confirmation. Actively monitored and subject to removal if refuted."
       },
       "data_categories": [
@@ -3744,7 +5918,7 @@
         "active": true,
         "first_seen": "2026-01-20",
         "last_checked": "2026-12-31",
-        "checks_performed": 50,
+        "checks_performed": 51,
         "disclaimer": "Unconfirmed ransomware claim: Logged from threat-intelligence feeds without public confirmation from Continental Controls Ltd. Actively monitored and automatically removed if refuted."
       },
       "data_categories": [
@@ -3801,6 +5975,82 @@
           "title": "Continental Controls Ltd — reported ransomware incident (Jan 2026)",
           "url": "https://www.16sectors.org/lists/country/india/2026",
           "published_date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "raaga-2026-01",
+      "organization": "Raaga",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-01-19",
+        "end": "2026-01-19",
+        "display": "2026-01-19",
+        "precision": "day"
+      },
+      "discovered_date": "2026-01-19",
+      "reported_date": "2026-01-19",
+      "verification_status": "Confirmed",
+      "claim_monitoring": null,
+      "data_categories": [
+        "Contact Info",
+        "Credentials / Auth"
+      ],
+      "data_fields_exposed": [
+        "In December 2025, data allegedly breached from the Indian streaming music service \"Raaga\" was posted for sale to a popular hacking forum . The data contained 10M unique email addre"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "Raaga data breach indexed by HIBP (10,225,145 accounts). Documented from Have I Been Pwned (HIBP) on 2026-01-19.",
+      "timeline": [
+        {
+          "date": "2026-01-19",
+          "label": "Publicly Disclosed",
+          "detail": "Raaga data breach indexed by HIBP (10,225,145 accounts)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Raaga, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2026-12-31",
+      "sources": [
+        {
+          "tier": "regulator",
+          "publisher": "Have I Been Pwned (HIBP)",
+          "title": "Raaga data breach indexed by HIBP (10,225,145 accounts)",
+          "url": "https://haveibeenpwned.com/PwnedWebsites#Raaga",
+          "published_date": "2026-01-19"
         }
       ]
     }
