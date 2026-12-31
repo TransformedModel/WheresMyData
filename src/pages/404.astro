@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (path: string) => `${base}${path}`;
+---
+
+<Layout title="Page Not Found — Where's My Data?" currentPath="/404">
+  <section class="section">
+    <div class="container">
+      <div class="panel" style="max-width: 640px; margin: 40px auto; text-align: center; padding: 36px 24px;">
+        <p class="eyebrow">404 · Not Found</p>
+        <h1 style="margin: 0 0 10px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em;">
+          That breach report or page doesn't exist.
+        </h1>
+        <p style="margin: 0 auto 22px; max-width: 48ch; color: var(--text-secondary); font-size: 0.94rem;">
+          The incident may have been a refuted claim that was automatically removed, or the link may have moved.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+          <a class="btn btn-primary" href={href('/')}>Back to Breach Explorer</a>
+          <a class="btn" href={href('/analytics/')}>View Analytics</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
