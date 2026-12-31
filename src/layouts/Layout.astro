@@ -37,7 +37,11 @@ const isActive = (path: string) => {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="icon" type="image/svg+xml" href={href('/favicon.svg')} />
+    <link rel="icon" type="image/svg+xml" href={href('/favicon.svg?v=2')} />
+    <link rel="icon" type="image/png" sizes="32x32" href={href('/favicon-32x32.png?v=2')} />
+    <link rel="icon" type="image/png" sizes="16x16" href={href('/favicon-16x16.png?v=2')} />
+    <link rel="shortcut icon" href={href('/favicon.ico?v=2')} />
+    <link rel="apple-touch-icon" sizes="180x180" href={href('/apple-touch-icon.png?v=2')} />
     <link rel="alternate" type="application/rss+xml" title="Where's My Data? — India Breach Feed" href={href('/rss.xml')} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -58,7 +62,7 @@ const isActive = (path: string) => {
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href={href('/')}>
-          <img class="brand-mark" src={href('/favicon.svg')} alt="" width="28" height="28" />
+          <img class="brand-mark" src={href('/favicon.svg?v=2')} alt="" width="32" height="32" />
           <span>Where's My Data?</span>
         </a>
 
