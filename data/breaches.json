@@ -2,7 +2,7 @@
   "metadata": {
     "version": "1.0.0",
     "last_updated": "2027-01-01",
-    "last_pipeline_run": "2027-01-01T04:48:48.886Z",
+    "last_pipeline_run": "2027-01-01T16:15:56.139Z",
     "coverage_start": "2026-01-01",
     "notes": "Publicly documented Indian cybersecurity breaches and actively monitored unconfirmed claims from 1 January 2026 onward. Confirmed KPIs exclude unconfirmed claims."
   },
@@ -108,7 +108,7 @@
         "active": true,
         "first_seen": "2026-12-31",
         "last_checked": "2027-01-01",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed cyberattack / DDoS disruption: Thousands of ICICI Bank customers reported iMobile app and net banking failures on 31 Dec 2026, with some users sharing login error screenshots displaying \"DDoS Attack Detected from Requestor\". ICICI Bank has not officially confirmed a cyberattack or data breach. Actively monitored every 4 hours via NSE/BSE filings and Google News RSS — will be promoted to Confirmed if verified or automatically removed if confirmed to be a non-security technical glitch."
       },
       "data_categories": [
@@ -605,6 +605,87 @@
       ]
     },
     {
+      "id": "cdsl-data-breach-2026-12",
+      "organization": "CDSL Data Breach",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-29",
+        "end": "2026-12-29",
+        "display": "2026-12-29",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-29",
+      "reported_date": "2026-12-29",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-29",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed report: Single-source report naming CDSL Data Breach without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
+      },
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "CDSL Data Breach Exposes Sensitive Details of 44 Mn Indian Investors &nbsp;&nbsp; CISO Mag"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "CDSL Data Breach Exposes Sensitive Details of 44 Mn Indian Investors - CISO Mag. Documented from CISO Mag on 2026-12-29.",
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Publicly Disclosed",
+          "detail": "CDSL Data Breach Exposes Sensitive Details of 44 Mn Indian Investors - CISO Mag"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from CDSL Data Breach, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "CISO Mag",
+          "title": "CDSL Data Breach Exposes Sensitive Details of 44 Mn Indian Investors - CISO Mag",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkxfOFJld3N3WEprNVFqbU83TVJyWkZZeXJNemdSVHNpblluTk56SGpFTmdha0NlaUFyazg1eXVqeVA4T0lOVTBoQ3VBaVZ1Z1ZqdDN1VTBITkFxYks0Yk0tQjk0RFlqbnlqaFBhSnh1RmMwUFhzdnlnZHRFSU9kMms2aHhaMHM2dG1PaGJZU0pUb2fSAZMBQVVfeXFMT2ZMXzhSZXdzd1hKazVRam1PN01SclpGWXlyTXpnUlRzaW5Zbk5OekhqRU5nYWtDZWlBcms4NXl1anlQOE9JTlUwaEN1QWlWdWdWanQzdVUwSE5BcWJLNGJNLUI5NERZam55amhQYUp4dUZjMFBYc3Z5Z2R0RUlPZDJrNmh4WjBzNnRtT2hiWVNKVG9n?oc=5",
+          "published_date": "2026-12-29"
+        }
+      ]
+    },
+    {
       "id": "south-korea-data-breach-2026-12",
       "organization": "South Korea data breach",
       "aliases": [],
@@ -626,7 +707,7 @@
         "active": true,
         "first_seen": "2026-12-29",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed report: Single-source report naming South Korea data breach without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -682,6 +763,13 @@
           "title": "South Korea data breach exposes personal information of nearly 4 lakh foreign nationals - The Times of India",
           "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzQzS0VJUzZZN0xhY1hEQXNpNnNyN0ZSaG5hSmVpTnVQRHhPUWZWc0NXYkpRTXNRRlh0U2FacHVHeUhWSjNIYmZfb1JWOHBFVGVlQ1JpT3dmbkdfTnFHS0RveUFNRjNNX09GdHF2WXQ3RXAtNE4zNnV3SG5adEFxVXA4SDhIMFU1V3NKdDFmN0RQNF8yRXJhbmw4TTFJbGdkbEhDY1gwUVluRGo4YmwtVGRWaWxtc3lnYXVWYVJlekV2Q0VfOFcyWWRIMmczeDhfenphSUVMTVNIUGV4OVhwUW9NWWhhazVoV203N3JyR19YQmQ0c1EwbDFyX2ExZ9IBgwJBVV95cUxPR1lObWNEZTF4aDBoQXNpemJ5bks0Uy1IWFptOEVHX2pwS1djSVpFSFRLMzVZRGJ3T0l6S2owRDJoSXRYclJRQlNQWFYxMkJ1SXhVcnRYbnlDb3gxTFJEclV2ZTB6SUI0ajY5YUEzMHNucDM4dFgwOGhlT095RVk1d1J1eHMwSmttY0RfMzFlNXdoVjV1cWpqMUtWTWlxRzdxZXQ1ZDhOSzRiQ1EtZDJsUUhrUlRTYXdla29JbllKZ0FBYjFwaXlGc1RDNnNvaFNjMWV1N2xnU1JTUnhYYW5jM3Q3OXdyNGZSSDJCQkRCQ2ZsS08tT2xRb2J0ZVNZRWk5dk9V?oc=5",
           "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "South Korea power firm data breach leaks multiple confidential military documents - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT1ROd0czSTI0eFhzY1BvUDlzM0xWMFg1UFJiUVg5X3lKbHZRRFFzNmFEVnBCRFAzUkNkNGN1cUF3YkNZbUlWamY1X0pFR0JLeWhqUzZJZV8za1hSQ3pCaGVWbnJqMGFZLW1aZmJBQUZpaXBFR2x2UkE2d0xjLXR0MVBBREhXM2IzZzR6aFRoZXdmMXJPQUJEbjR6Tm1pRnktX2R3anE2V0l3LTBvZ2hIamhDdXNFejExOXU5UHNzNlBqaGYzNkhmV2pjaU9NS1oxUzRDR2RVSXNDSDVraldPV0xFSzg0U1JXNjFvV3ZkanVhYTg5RnfSAfsBQVVfeXFMUDlsX1hNbjZBaGxmbFlZQjNlc1d5eUJwZUJhSUFUcXhQbjk4YWRveW9fTWY3R3pSX1h2U2JmVWpGeVhoTXB3RGl0bDlxU0FLVENxcW0yUzc3MXMzWmw2Zmt3UUNHSTNweU14NlNET0pDOEIzektrWmFGazBndkJNOUloUTVhU2NVcEdBUmxVYlFPeHU2ZHdHTnJ5R01rZUYxY1BnRjkzalFsRWVfdVNtVm0tbkZLUnZmQmFsc0FKZnMzV2I2MU1LdzNnblhZMWEtM1owalpUdjMwTHNHVkNHSGxNLS1oS3FVVm85NzhQOWFFbG5Lc0JCcnBxNFE?oc=5",
+          "published_date": "2026-12-24"
         }
       ]
     },
@@ -707,7 +795,7 @@
         "active": true,
         "first_seen": "2026-12-29",
         "last_checked": "2027-01-01",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed report: Single-source report naming Amazon India without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -837,7 +925,7 @@
       "recommended_actions": [
         "Monitor official advisories from CreditAccess Grameen, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
       ],
-      "last_verified": "2026-12-31",
+      "last_verified": "2027-01-01",
       "sources": [
         {
           "tier": "news",
@@ -852,6 +940,13 @@
           "title": "CreditAccess Grameen reports cyber security incident, says no financial impact on company or customers - Goa Chronicle",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEZYRnB5RkJtZ0RVT0VRcmtYa3UzR3pqZzM1YUhVRVlSRHNqc0ZVa0kyVmQxV2NTdV9GS0VBVGRjRjVqeFluUEVWSURKc1NCMmVvVEJ2RWdBeUdndnV0T3BvYWlzSnBMREFrTjFVU1hrN3VHbmhJWm13aFVSeDBOMy1NM1VWcmVwYlFTd0RJdkJ3NlVUQ2dxV3BOY2hUY0tjTDFQRUJKNk5KSXljR1gydks2a3l3NV8tVTJuV0xMSExGemxQSFE?oc=5",
           "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Business Today",
+          "title": "Info Edge, Bandhan Bank, CreditAccess Grameen shares in focus after cybersecurity incidents - Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU0IyMXh1enkwbHlEaE1MTWR3cXJNbk5mQTlLMEZ4dU1BaWUwbGxxNzlxc2h1YmJFY0k4WEFqM0ZiV3BBaHJsMmdOcVhRZ2k2QUZMMzZsMGxHbm5COV80NlNvMGNGVzdNel93YmR2X0tTR0VCRFYyRTRvVnctcGVPRWRvU2ROWVY2Yjh3bS1EYzVzVXNqZF9JX2t2WEtjbkJNWVBONUcxZ2VWa3NyWDB1c0NHMjJOWmF1OUxWMGt3N1JIWFhWSGZYLVh2QnB2c0FKSjFGcFZsUWVyNExhaS1pcDc4TXpzdXZNWTJWREZ5ZTNBSlHSAfMBQVVfeXFMT1NCMjF4dXp5MGx5RGhNTE1kd3FyTW5OZkE5SzBGeHVNQWllMGxscTc5cXNodWJiRWNJOFhBajNGYldwQWhybDJnTnFYUWdpNkFGTDM2bDBsR25uQjlfNDZTbzBjRlc3TXpfd2Jkdl9LU0dFQkRWMkU0b1Z3LXBlT0Vkb1NkTllWNmI4d20tRGM1c1VzamRfSV9rdlhLY25CTVlQTjVHMWdlVmtzclgwdXNDRzIyTlphdTlMVjBrdzdSSFhYVkhmWC1YdkJwdnNBSkoxRnBWbFFlcjRMYWktaXA3OE16c3V2TVkyVkRGeWUzQUpR?oc=5",
+          "published_date": "2026-12-29"
         }
       ]
     },
@@ -1004,6 +1099,13 @@
           "title": "Suspected cyberattack knocks out over 100 Rajasthan govt websites - The New Indian Express",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDhVbkw1OTVmX2hhWm8tc0F3VnVVaWtZWXJGNXpCa3JaTnN5YVpVcUJOVkxDR1NubF8wb1lTMzJ1MVNfVlR1UXZXbG1wTG1SQTBnWDBQUXo1TU9XQjdaZDlmekFnQTU1WmpHRG5PemRvbGk3Q3BwUVBqdnRKY0s2SWxKZmtIMWhVRUJBX0tsWmE3REt2bmJseUtBU3gzRlJxQUQ2ejJOZ2kwUUJGNHJrZHBxZWRScjVKdXJia1ptN0d5ZWhIWGfSAdMBQVVfeXFMTmZ0RDE4TmhzcE1seDhDM1pKMXQtUEdGTVFqczY5aTNGTUh0cktkRnRMbkMyLThWeHVZX21UQVlPcEVaX1REalFzSWhUcTdRclktNGI4T0VnaXRjT2REXzdYWlVjV0piVmZKZWZ4VWY4dExWdnZuVzhrZ2hFeGk0RWlFTlNuby10dXBWaGVhZHZYRUlnQ1FLa2F1NjQzcG5wcFRmVDhGWl9GNFlGeC0wUF9tajJ4YmpONlZpdE4zeWVxZl93REM1Y05MSXExU2o1ckFFRQ?oc=5",
           "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "The New Indian Express",
+          "title": "SBI data breach: Maharashtra Cyber arrests MP student - The New Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTWsySGNEQkRyNHFDcl9FdURQR2dNZnB1Q0NYUWw3QWV4d2ZGRG9kMW9OTkZCSjAzdDhxaEZyd0c2SE1VZmlxaHN2azU2YldaVW9YMDRQNkZsZWFSYVByVHZNcnBqbktfY2ZFRlROSEhHWmhIRjQ3LU5GOVdTTEZ1S2JzNV9palVLSmtQVHh3Z2t6TU5pUjNObmJ4dEl6MzRHX2JLMDBta01MdW1OTEd0akJGekxNaU3SAcQBQVVfeXFMTk43bjZxS0I3bklUdlByY3BFbENIY0Z1ckVFTHYzVDJMb09yRUtuUWV0Xy1HOUpIRTNELW9BRk90Unh6NXFkZE1WMldSaEZaRWttODh3SldJRjJiRkFyNm5NN3o0Q1FLZkcxbE8wMEhBSVFZaHZKVnpySjREamk5MEQzTTFXOGdBV0JPZjRhVFBlbFlYY3JuY3RYWG52X1hGbjlkRi1FRkh2LVUtSjQwUmhYa29pSUtyYlIxd1pCUDFlV05aTQ?oc=5",
+          "published_date": "2027-01-01"
         }
       ]
     },
@@ -1029,7 +1131,7 @@
         "active": true,
         "first_seen": "2026-12-28",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Wasp on a leak site without official confirmation from Krka Pharma India or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -1253,7 +1355,7 @@
         "Jeevansathi and Zwayam users should rotate reused passwords and stay alert for matrimonial or recruitment phishing messages.",
         "Do not share OTPs or transfer money to contacts claiming urgency on matrimonial or job-interview portals."
       ],
-      "last_verified": "2026-12-31",
+      "last_verified": "2027-01-01",
       "sources": [
         {
           "tier": "news",
@@ -1309,6 +1411,20 @@
           "publisher": "The Economic Times",
           "title": "Attack after attack! Info Edge shares in focus after firm becomes latest to report cyberattack - The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQN0VRcHUzTzZMdDkycFA0STRvbi1PTVpIVHdzUlhKWDVqY1BabEItcFZmcUdOeHYxc0QtbEpTdlRuREVCNGJfeW5IYWs2S2o0VjNBQ2ZXdjZUYXlZNTZhZE9tQl9BekwzbzV5dnNsWXJTSW9WN2JrbDhJbVVfbk5xbmZQWE1HVGRpVTdPeHNYVHc0UmFZbzZsLXF5bDF6dmhTX0JQOXZPcHllRTRBWHJZTHZMZnRMRG84WUF3a3BxSUw2cG9IYjAwQm1FWU9kT2pfOG44c2NsT21DQXU2TjZsNmo0LXJ5NWdSbUVhQ2g5Y05IaHhnRHZpN2JxY9IBgAJBVV95cUxPM1BMdGZFcFBNTi1kdUxYY04tcGZ0Q1VWQ0duWVE5S3p0YVNFa3JySi11ZzBZWnVPTVBydEI0aEE3VUIxZTFIN1VzektZeXpxSkp6OXkxaEFNSkdtNks5ZVdiVnV1c1RGcm5FVkdiZkE2SGYxVlZrV1hYS0FiOUdvUDllVi1uQ3BMWTBjWTh6ZElyRmJaR0wyaU1hUGZTQ29YOERWMnk4ektRclR6bkR5QTc1R3hqTVZMZTdFQUk1ZkU4cTR2MFFiZW0zaU12dFExQmY0dXc1NkFrSXFma3RVVnNRS3F1eFlHOTY1OWZKLWF1NDVOeUVKZG1hSl9jcWR2?oc=5",
+          "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "Info Edge flags cybersecurity incidents at Jeevansathi, Zwayam; Naukri unaffected - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOclVIeUY2NzZqc1pyVngzQ2ppcnZqOHBWaDhuY2t5OUZCQ191Y3lCSXlmRFYzZ0ZIYXQzV0YxdVpud2dZV3c2YmRlOWxGSWdHcEQyNnFiTDM5bGgtSW1uQ3FmV1BTLVNIQnI2N19OX3RHdFlDZmNSV2gxLXRCXzUyWHc0OHlONGJuWS1sbGJNMm80Ml95ZFp4N1dyWW9ialpydGl5aWV1UC0tVURzSnlxSGdXb2Zsa0ZDTTQwd3dXSUh4Q3hlR2lWLWtQVS00dE03bi1weVh0TXZmbkJJY24xREp3ONIB6AFBVV95cUxQM3FGNy05SkxnQjg5SnhjZWdTWXBuWi0tQTJDRWg2ajh3Uzc5YXRESllQaFFUVkJhSk5hT1o2QzdjU0FsSWFfY1M5aUlrRzQzTDljZFhIcWFqV2U2SGdmeG9PRkdZdnJmWUZQZ09hWGNQVVcyUWtiS2ktU213MzFEaF9rZ2JtcFRSdnlOQnNpT3ZDbmstSENNR1VVMUU1MzRDNkk2SlJQVFRvSlJ2XzJNWU8zV09VM2QwUlRHR2ZvYTJYSG9NZzNOc3Nqel9WMVJ3MVdRbXVZYzJnMjItdkRwTjJhUXhIN3Zk?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Hans India",
+          "title": "Jeevansathi Hit By Cyberattack, Info Edge Confirms Data Breach - The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSWprNXIzNktGdzAwTTQyRWlfcTJGNXVBQnpnVlBDaFdkVVktUXZ5SWNNeWtCdXpndlZJUGs1NVRxRlM0VllNMFdxRjdJMWFDRmpJV1o1NmVGb0d1dmhwZmlMamZwdFFsRlNMSmhhR0VYWk1QVllPdFYweGh6Z1FlajNBc0RNQ0xpWTZ6enBDdkRTVVczdzVOMkV5aTUyc0VBS2N5V3lB0gGrAUFVX3lxTFAzaFR2bWc3eEZDMkx4aWVVVUp1LUlzUWpENjRMNUl0OUt4SzZsWTA4MTBYMkd1Wi1sOUZHdG80RVdnUUVfbGxJZndPZ2Vucm9RVzBRTFRRb1dGbTlRc18xSjNoWExiQlRsSXo2ajllTEVtbHhxdkFsTnM4WEpCTmxhemNsNktiOGx0aHc3ZjFpbTY3QlV2YUtsc2I3ckR3QnN0MktEUjNvX0hOUQ?oc=5",
           "published_date": "2026-12-29"
         }
       ]
@@ -1490,6 +1606,97 @@
           "title": "Bandhan Bank reports cyber security incident, says banking services unaffected - Goa Chronicle",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXl3Y01XQ2RMSWMyWWl5cmMyeUZxbDRJVVYzRXZLUkpFOFZGLWU2MG9KdkdBQk9MUnNVLVI2SnFYOUkxc05jV3FSdzVya3pSbFU0OEZGUGdWclIxWkxRU05Wak9EV2lQLU53VDB6YXA3Yk1IT3JYXzNwUDRGaEV1WFowdUN5ZVRsZF95VkZMVXdXOWdWR1RaTkY0WHZVaHg5UXM1Q0p3?oc=5",
           "published_date": "2026-12-29"
+        },
+        {
+          "tier": "news",
+          "publisher": "Rediff.com",
+          "title": "Bandhan Bank Cybersecurity Incident: Lenders Face Rising Cyber Attacks In 2026 - Rediff.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEswLUdiX0VsbkFxMmdYX01fcUZmeUJGUkVTYkhUb3pyX0V6a0ZDRG5pVzEwd0ppenRJald2UDhQV0ZnbDluR2s1N2ZpNjRJaHhBQnVWUXhGc1pFVDBvbGI0ZmVvTU51WGJOMlExUm13V0d4dlB5ZUo4MmhBN0pZOHl4a1ozb0RqRWpydkkybzMyTV9oUjNQNDh3ZHU2STRZYlZINkNVNU9TTGh6SVdkTS1odUJiV1R0S09Bczh1MlJkdE5ubHNkTg?oc=5",
+          "published_date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "tiger-analytics-2026-12",
+      "organization": "Tiger Analytics",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Retail & E-Commerce",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-27",
+        "end": "2026-12-27",
+        "display": "2026-12-27 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-12-27",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-27",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by Mimori on a leak site without official confirmation from Tiger Analytics or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Identity / KYC",
+        "Contact Info",
+        "Health / Medical",
+        "Employment / HR"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed (Tiger Analytics specializes in AI and advanced analytics solutions tailored for enterprises, addressing complex challenges with clarity and )"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "Mimori",
+      "summary": "Mimori listed Tiger Analytics on an extortion leak site on 2026-12-27. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-27",
+          "label": "Leak-Site Claim Observed",
+          "detail": "Tiger Analytics listed on Mimori extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until Tiger Analytics or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Tiger Analytics listed on Mimori extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/Mimori",
+          "published_date": "2026-12-27"
         }
       ]
     },
@@ -1515,7 +1722,7 @@
         "active": true,
         "first_seen": "2026-12-27",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by gunra on a leak site without official confirmation from AMBASSADOR TOURS & TRAVELS or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -1599,7 +1806,7 @@
         "active": true,
         "first_seen": "2026-12-27",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Ammit on a leak site without official confirmation from SEBI or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -1930,6 +2137,13 @@
           "title": "Axis Bank Detects Cybersecurity Incident, Says Digital Banking Services Remain Unaffected - The Logical Indian",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ydGFuTmNMREt0eUdlLXVYUm1ZdjFwdW5BTTd0MUNoN2pLQ2FoTDQ1aVJDRHMtX3Jpc3RwOG93SzBadzkwdEFTZFZiUURyLVBDQTREZjEwNlJENVVIaDFSUVJON1JKaWx5MlEtRUtUOVlvQXMwWk5ONw?oc=5",
           "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Tribune",
+          "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected - The Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQkF2NjdtRm42b1k3aE9IVFV1SjdkMDlzMjl6RnpTV0QySVJrN3o5bDNTOUZuWmduLU5LZHh4MDlncHctOGpiMlZMZXdVb2k3ek9neUJIaTB6YlN4NEFVZ2UzYm13WjNBcTNBdWxPUklCWlVXTHYzSG4zRjcwLUNkc1otdXZxRmtkSFB5UVdjMGJ2VGwxanNLR1pET0xzak5aR0ZRQVhnQXpvUTFUVmZoQ3ByVDFBWmR4blFNc2Z6NUxuZ9IBxgFBVV95cUxOaG1aajhWcTV5dlBVTmFueFBLZGs1MWNUYUFCSlhYWElSTmJwOHFpMlI2Q2VlQ0JYcVFwVzJNVzMteUFrNTBwczBRWnViUmxJMUI0dnZUdDJndFhTRGUxaUwwbldEMGdkTkdxM0YxSElmejUzU1pKbVgtZDJlb0plcldNUjB6QVVHTGxNVjBmV0hfWmxfQmhmOGdBTVliTEtFek5GUHJqc2lDT2szMjJzcHRHOGZFeTRJenRIVHNjRkk0U1BOQ2c?oc=5",
+          "published_date": "2026-12-28"
         }
       ]
     },
@@ -1955,7 +2169,7 @@
         "active": true,
         "first_seen": "2026-12-26",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by blackout on a leak site without official confirmation from arkade.in or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -2414,7 +2628,7 @@
         "active": true,
         "first_seen": "2026-12-24",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed report: Single-source report naming Cyberattack on UK Nuclear Agency without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -2495,7 +2709,7 @@
         "active": true,
         "first_seen": "2026-12-24",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed report: Single-source report naming South Korea power firm data breach without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -3223,6 +3437,41 @@
           "title": "Bank of India Suspends Digital Banking Services After Suspected Cyberattack: Fund Transfers, QR Payments Affected - theopenpress.in",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM1BITnVSeFNPdWpTenlOSWktbW80WXAxdlBKMERFeG9KaEtLN2gzR0RzbEYzQ0tqdHNfWW05cFNBOUhXLUxLZENTS2NrQkd6ODlZVkRXMURzWjk3RDhyVUF0OWx0eGVmTnBXTkdJUVVyT3NJWF9BZ2RmTGl5QjlOTFBzX1VZOUJ0dlk1SGsyd3VPckpIMHRF?oc=5",
           "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV Profit",
+          "title": "SBI Data Breach: Maharashtra Cyber Police Arrests 20-Year-Old Student, Telegram Link Under Probe - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUkFBTU81Qy1KTnQyTnpmR3RCdU4zZDZEOGxtWXJhRlBLVHM1ckR6aFBvdzFQMGRnbkUxM0RVREJORTBVVTBwT0VPU0JXWVBPY2RaT1dMNkt5Zm9BdTRXQ3l2bUQzOHl6cUh5SW1sTUVrdlFfM3RkRkxsODJVdmk3MWd2MEtGeGZPMEtsb1N5djJURGQzZG1MUjh0REdYbVNvNFJxWjFyWFFlWHlzNHYzdTBxaTJWbGw2aUsxR0laTk1jLVRZWFdTQ1c2bDltcjd1Qnc?oc=5",
+          "published_date": "2027-01-01"
+        },
+        {
+          "tier": "news",
+          "publisher": "India Today",
+          "title": "SBI Data Leak: 20-Year-Old from Madhya Pradesh held, Telegram links under scanner - India Today",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQmdBZW1ORTZLTERVNnNKSnlsSDg2OHVOYkVEejdoZ2NpZ29kaHM5M3kzaWs4WUZtT3JveTllSnRCMDZrTDdTVTVwejR6azVyUmNMM1JuTE1CT3lJbHpzS1V0amg1dW5acmhTNTNrTjQ2N21SckI1dURKcGJuNkdOT0ctQUw3V2FsSEt6ekNPVDVmN3RmQkRYUmNfdWlMX0VMQks2ckU4bnFMMHJNX0lqU3RORG9SYTJzWnFkWkxMVDJBd9IBxwFBVV95cUxQQ2p4TTBoaUZ0NzhMd0EtZ2lCZjZjem5mM1hqTVZnTDhpQ21EdHNPb1YtdG9Wb3N5ZW11eGNER0lROTVhSVlkZGVWdFFzTzAxU3d2YlVrblZkNjRncGU1ZzhWajRJWlhzUlFQSEpOSGk3UVpBbHpyTXNCTmUxbS01NDc3bTAteExuRHBQWUl6QlI2RGRVTjZ6SUhsdnVWRW9vWUxhZEh5cmc0NWtRMkNnLV9SbkR6MkxlMDh6c05NNU8zNEllY0pJ?oc=5",
+          "published_date": "2027-01-01"
+        },
+        {
+          "tier": "news",
+          "publisher": "Nagpur Today",
+          "title": "Bank of India Suspends Digital Banking After Cyberattack Alert - Nagpur Today",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3d6LUhYam95b1hnLU9ZTVdGUm5qRGMtbENwclZkMnUwOVNobFJudzhDMjlPRkVEQ2dHRklWaUVJY0RqX0J1VkFOdzV1MlZkSWZqa2FyaTNuSVdJZ1RvdlpVb01FelRtXzd0WTd2YXhmakhfQVJJNmFhdkZ3LTNsZ1g4MmZPcUxWLW81dEJ4VXFwb05YUmx6NTJxWllkZTRuaUdCeUZFbW1sdFFmLXNLMHR3?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Inshorts",
+          "title": "Bank of India hit by cyberattack | Detailed assessment of incident underway | Inshorts - Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHp1N1hId2piTWxiVWNERmZadjUxYjJSTk0zU043cEpPZGpaLXFJN0l6YllHYWRDQ3o3MnMtb3lnVEhOelJNblJlM0ZvNFQzT1U2MGwta3N5d2Q4Uml1S0RET0FOSldhU1lydWRHSlJHWnhuRjdkWXl3OFhNaDBvYtIBhgFBVV95cUxOcmZOWVkwS2FHdXAxRGxTcjVqVHZpbHZrWEJRSTR3ZEp4c3g3R3RqSmpCNFJza3JaampMelljVm5hdzlTVVZtbW5rWXJpVTNPQjhNUmd0ckN0SE9XcWFISFNjVzc2VkZRVGw3ZFZjankwS3Q1SHMyQ0pqSUxDWG44OVgzQndMdw?oc=5",
+          "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "BW Businessworld",
+          "title": "Bank Of Baroda Denies Fresh Data Leak, Says Reports Refer To July Incident - BW Businessworld",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX25uV21yTUJpd0xqUnBweFMwTmRZMFFSeFA4Nkh1R18wSmlhQlMwbXhPclJBWnVQalNIMkJhMDctRlpOSjdNbXBhSFVPRkhjYUVyWlBwWENNNmxTYXU2YmliSDZsaW5yUFlxLUQ3ZVY4OU9pSWRTRVZpTEZfOUtZMGVYYlpGSmR3X2JYOUllY3N5TnYybHlEdkk0amZMNUJTa0huX25oOVAxZ0NRaFNPdk5OSThKLUFB?oc=5",
+          "published_date": "2026-12-26"
         }
       ]
     },
@@ -3561,6 +3810,196 @@
           "title": "Jio Payments Bank cyberattack exposes vendor-risk gap amid alleged ₹3.63 crore fraud - CEO Economy",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1JPTHk1YjNRaFlyNUtINllVeWRXOGhXTk81VDJYWVFVejJsbU9qU1JNSFVUeTVnQnRwSGw3a2pNRXVtWDVIMmdnNHg3OTFDdU0xaVhPYzktVEdsSXZlclNkcXRqbTZjTU5iMFZjanhTZDNJYWpzcHZlX000akg3UWp1dlpLVEJPRXczTGZycEdGa2FuVWsyeWxzaDJ2S0lLTnBr?oc=5",
           "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Economic Times",
+          "title": "DCB Bank detects cyber security incident, says no financial impact on customer accounts - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUmQ2WDA2Z282ZEhpeUpDVEEwY0tIRnhfdU9PaWJZYXBaY0JGREdmUk0xQVJ2bUFMYVZtZFVuVDlXcHNDalctaFhLb2d1OWJGU2NjdmdsTjh4dTdWNmxCeTJHV0RkTDNCVXk0dV9jcEpRUlVfN1VqM1l1eW5HVk1OX29NbUtlVTVVRXpsSTdHTFR1OTFDOWZkVFF2dTBYXzVrcGZkQTI2UHozOUg2NnlFZHZTcHU5OF93MGlVYUNMUEhhMWtwa0xYUW04aDJnc3lPT2IweXktdVhqSWpqYV9ucmNfekprN3ZHeE1WdNIB8gFBVV95cUxQdzdpVm5LTTdzRzAyRUJGQlRwSXNGZHh5c25FVW5qSExINlh5d2o2VXVlS1BsV0I5ekhVWDBodFUtVDVOVThLYURTLVNlcWU3TEgyZENiaWNFaGFDTUpDbmxlRXJLNlF6U2hYMzl3WXdJUnFkTnhhcjBvT0NLR2tOTzZ0QjdjQkgyMGdFZURlQVBoUnBJdXpYUllXVWxMM0xqWDhnWG93Wkw5WGpSX0gwYTJMT1lrYUxScTMycWl5WC1MYXBCODZnbXFFQUkxb0xiN1REZ2tqTTVFYk5nckZWQ2otMDdNWEJWel9TTnhlU1R6Zw?oc=5",
+          "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "NDTV",
+          "title": "Should You Keep Over Rs 5 Lakh In Bank Amid Spate Of Cyberattacks? - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ0JUdndsRTVtOUd4UUs1TVpsZmVaX1FRS1NiZ2RQcHFGUTVGX0t0cTd4SktmUkMwYk45NlBTTXUxSGVaNXJ2Q0pQcFhwRjQzeE9zZHpfZnNhS0phUTdzd0FuR2djWVJkd3hSeWlRSFB4MEhvU3lyTGNNQ2lKOG9hZW9MOXVBNlJSeUgwSXJiZE9NUW1nYnZjbGFBVFJNTC0tb0dncHhoWld2TXR6YXE3U25Ya3ZmZ212WW9sczdPV1Z0alV2NU9UQ3BmbUtIbnBMdktPVW1aRlMtb0htemFWUjFKUU1ELWZS?oc=5",
+          "published_date": "2027-01-01"
+        },
+        {
+          "tier": "news",
+          "publisher": "Kotak Neo",
+          "title": "DCB Bank Reports Cybersecurity Incident Amid Bank Cyberattack Concerns, No Financial Impact on Customers - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQm5mZUxhWWN3VG5hMTBNUzZoYXMybDFwUk55ZzhfSENLRE0za0s2UThwSHFUQVJTTGI0NFhhYjViYmtFMzNKSEN2dUtvYzRCU2x1blY5V0lFNU9lbGZtTlcySDBZY25xRDV4dzcydW9FUTB6RF9OWlc5NzBWM2RySXJWNGdScHIzZ2h1M2x0VXFVbHdTRXFILXVpUi0ySEZNb2UzRUZmNEJPeU1tWUgxOS14TVZkdkRmdUZWN3B2Rm1PdlJXajRpdm5tZUtqb2hUVzQzbXhnTHM?oc=5",
+          "published_date": "2027-01-01"
+        },
+        {
+          "tier": "news",
+          "publisher": "TechGig",
+          "title": "Indian banks and NBFCs reported ₹419 crore in cyberattack losses for 2026 - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGIxN1l0d21wQXRUbDFmZEVOUjhNOTA5T3laeUx3bG1xM1hLREVYMloyX3M3SmYxM3Q1TzRRSEY4RUVmM0RaUmtnZXJNcFREblpyN3dkdlktV3RZZXNGZ0tBNWF2RXZxVWNfbVdsZzJRYWNPRkIyNzUzLVhoR1lROUVXR1B6TjE5S2dTOEVBNTdJTnBkbllWTzJ3V2hGZFFGZEI5WWRGZFhvN3VoNmlidUswZ0p4Ym5qc1pqWmx4T1ZsT1XSAcgBQVVfeXFMT3VDRTBldlRncU1DdWYtY085a21zX1BIRnZpdUFWVTFfaHA1QXVWWTRuN25TSl93MDQ1c0pTUVRyZHVwX2R5bzJ5QUZDMExJLVE1emZYMUdUWHRwM0NGdHlqbW5NeUE4ZGdkTFV6MF9XTmpyTV9NM1hCOVlscW9jZ3JBdjhWS093aHVxUXl0aW1YV2k5VUpCT0ZmUFhab3d2cHNxeHlXdmNNeXBMUHdCbGZEckhwQVhWbV9sTC1FckJzaDk4dEVRc2c?oc=5",
+          "published_date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "its-infocom-2026-12",
+      "organization": "ITS InfoCom",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-22",
+        "end": "2026-12-22",
+        "display": "2026-12-22 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-12-22",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-22",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by qilin on a leak site without official confirmation from ITS InfoCom or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed (N/A)"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "qilin",
+      "summary": "qilin listed ITS InfoCom on an extortion leak site on 2026-12-22. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "Leak-Site Claim Observed",
+          "detail": "ITS InfoCom listed on qilin extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until ITS InfoCom or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "ITS InfoCom listed on qilin extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/qilin",
+          "published_date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "usha-fire-2026-12",
+      "organization": "Usha Fire",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-22",
+        "end": "2026-12-22",
+        "display": "2026-12-22 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-12-22",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-22",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by netrunner on a leak site without official confirmation from Usha Fire or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed (Usha Fire Safety Equipment provides fire and safety products, including portable extinguishers, fixed fire-protection systems, accessories a)"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "netrunner",
+      "summary": "netrunner listed Usha Fire on an extortion leak site on 2026-12-22. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "Leak-Site Claim Observed",
+          "detail": "Usha Fire listed on netrunner extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until Usha Fire or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Usha Fire listed on netrunner extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/netrunner",
+          "published_date": "2026-12-22"
         }
       ]
     },
@@ -3586,7 +4025,7 @@
         "active": true,
         "first_seen": "2026-12-22",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Redwire on a leak site without official confirmation from Aster DM Healthcare or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -3668,7 +4107,7 @@
         "active": true,
         "first_seen": "2026-12-22",
         "last_checked": "2027-01-01",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed report: Single-source report naming Shree Renuka Sugars without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -3834,6 +4273,13 @@
           "publisher": "The Hans India",
           "title": "IMD website facing cyberattacks since past week - The Hans India",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY1VYdzc0WUY3NDRoSkZETjVib0lTOWY3dnFyYV8tWVBMaUFWY0hsTFV3NExraWJWU205OENES0ZfZzdDeUVwa2hReVBIV1N0Rmp3dV8tWUNFLWIwZjdodE9aekQxcWtiZ2VsaFl2QTlGRlYxcjhGTUJBR3FzdDZwMnh0UG8tcVlNMV9MdVNiX1FnRmV6bGdNY1MzaXZ1TzlsRGJqck9VdWo5UQ?oc=5",
+          "published_date": "2026-12-22"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Times of India",
+          "title": "Weather cold, Mausam hacked: IMD website restored after week of cyberattack - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVzFxM2tGMWpJNThyaW45aHBtSnVUbTVZcTNCanM1U2Q3YThaSEMySGplR2daTVJTTVdVM3gyYUtyVFFod0hhYmpHYl9UZm1UYlZ1OVh0Z2ZDMGZKcWJFVDNTQTRHOUIyalk2YVFBQnFnOHFiVjZPelpiREp3LUVxM25lbFpVTWhManQtZFhBTlNtbnQ3Nkl4alJncFhQd2V5a2tWSUFNS0NIQmhESVFoZ1ZkOWNVNkZPRWwyTnFialNXMHVIUjZBZjFrbXMzM05iZGZWc1ZEMEw4aHMyRVhV0gHkAUFVX3lxTFBOSVRGTWxvUXA4ZHdldmljRHpWOU1VUkVEOUNMelBvYVIwLTRMNzV3OUFxajBSUXk5Ni14SDV4R2dINWlEaS1hSWtwN1l4LTE1NHZ4YzlwR1EtR3lCWGdQdnNtblp4TUlIbkF2SjhkX3BGeElPWC1CLUxyVnlkQ3MxVVRDZFZfY1VYbE1nLTJSbTNqYmZSUXpTcDZUOEIzRjJBYmRNZnVfVGEwbHlBMnJRYjVGdExnS0JCSDNkSVlvX0R2Qi1nTnNwN0toVk5xUzFRbmpaNHR1WjJLNDJ3ZVhOOG1PZQ?oc=5",
           "published_date": "2026-12-22"
         }
       ]
@@ -4103,6 +4549,87 @@
       ]
     },
     {
+      "id": "punjab-milk-foods-2026-12",
+      "organization": "Punjab Milk Foods",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-21",
+        "end": "2026-12-21",
+        "display": "2026-12-21 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-12-21",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-21",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by moneymessage on a leak site without official confirmation from Punjab Milk Foods or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Identity / KYC"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed ([AI generated] N/A\n\nI don't have reliable, verified information about a specific company named \"Punjab Milk Foods.\" While this name suggests)"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "moneymessage",
+      "summary": "moneymessage listed Punjab Milk Foods on an extortion leak site on 2026-12-21. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "label": "Leak-Site Claim Observed",
+          "detail": "Punjab Milk Foods listed on moneymessage extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until Punjab Milk Foods or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Punjab Milk Foods listed on moneymessage extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/moneymessage",
+          "published_date": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "satya-nadella-2026-12",
       "organization": "Satya Nadella",
       "aliases": [],
@@ -4124,7 +4651,7 @@
         "active": true,
         "first_seen": "2026-12-21",
         "last_checked": "2027-01-01",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed report: Single-source report naming Satya Nadella without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -4562,6 +5089,88 @@
       ]
     },
     {
+      "id": "hyderabad-lender-vivifi-india-finance-2026-12",
+      "organization": "Hyderabad Lender Vivifi India Finance",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-14",
+        "end": "2026-12-14",
+        "display": "2026-12-14",
+        "precision": "day"
+      },
+      "discovered_date": "2026-12-14",
+      "reported_date": "2026-12-14",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-14",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed report: Single-source report naming Hyderabad Lender Vivifi India Finance without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
+      },
+      "data_categories": [
+        "Financial / Banking",
+        "Employment / HR"
+      ],
+      "data_fields_exposed": [
+        "₹3.34 Crore in 87 Minutes: Cyberattack Hits Hyderabad Lender Vivifi India Finance &nbsp;&nbsp; Goa Chronicle"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Under investigation",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": 33400000,
+      "service_disruption": false,
+      "breach_vector": "Unauthorized Access / Intrusion",
+      "threat_actor": null,
+      "summary": "₹3.34 Crore in 87 Minutes: Cyberattack Hits Hyderabad Lender Vivifi India Finance - Goa Chronicle. Documented from Goa Chronicle on 2026-12-14.",
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "label": "Publicly Disclosed",
+          "detail": "₹3.34 Crore in 87 Minutes: Cyberattack Hits Hyderabad Lender Vivifi India Finance - Goa Chronicle"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "None Reported",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": null
+      },
+      "recommended_actions": [
+        "Monitor official advisories from Hyderabad Lender Vivifi India Finance, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "news",
+          "publisher": "Goa Chronicle",
+          "title": "₹3.34 Crore in 87 Minutes: Cyberattack Hits Hyderabad Lender Vivifi India Finance - Goa Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTBnUk04NndGenJQNzdIa0VRTDNSSHRLTXhHTlhic3kwbVhCUnRPVTVUUDdiMnh4STlxeVhzalo0V2lhbk9meUh5aGVTbnRmVkZ1akkwQWxrQ1dFdnpjYzh3R1U5cUNOR29jOGNyNGdabDduWEtlLU9wTFZEU2d0dEVXZlhjTTVQOHl3LUdYM0dUOEJKS2hpLTByLVJ2UWM0VTgxcEZZLV9PSWVYaFpoVnFPZDA?oc=5",
+          "published_date": "2026-12-14"
+        }
+      ]
+    },
+    {
       "id": "kotak-mahindra-bank-cloud-activity-2026-12",
       "organization": "Kotak Mahindra Bank",
       "aliases": [
@@ -4841,6 +5450,90 @@
       ]
     },
     {
+      "id": "flipkart-2026-12",
+      "organization": "Flipkart",
+      "aliases": [
+        "flipkart",
+        "myntra"
+      ],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Retail & E-Commerce",
+      "state_ut": "Karnataka",
+      "breach_date": {
+        "start": "2026-12-10",
+        "end": "2026-12-10",
+        "display": "2026-12-10 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-12-10",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-10",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by HYFLOCK on a leak site without official confirmation from Flipkart or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Identity / KYC"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed (Kompanero (kompanero.in) is an established Indian handcrafted leather goods brand operated by ASG Kompanero Limited, based in Kolkata. Found)"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "HYFLOCK",
+      "summary": "HYFLOCK listed Flipkart on an extortion leak site on 2026-12-10. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "label": "Leak-Site Claim Observed",
+          "detail": "Kompanero Data Breach listed on HYFLOCK extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until Flipkart or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Kompanero Data Breach listed on HYFLOCK extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/HYFLOCK",
+          "published_date": "2026-12-10"
+        }
+      ]
+    },
+    {
       "id": "dynamatic-technologies-ransomware-2026-12",
       "organization": "Dynamatic Technologies",
       "aliases": [
@@ -4926,6 +5619,249 @@
           "title": "Dynamatic Technologies Limited listed on Orova extortion site (Unconfirmed Claim)",
           "url": "https://www.ransomware.live/group/Orova",
           "published_date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "bauer-engineering-india-private-2026-12",
+      "organization": "Bauer Engineering India Private",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-04",
+        "end": "2026-12-04",
+        "display": "2026-12-04 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-12-04",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-04",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by Global Secret Group on a leak site without official confirmation from Bauer Engineering India Private or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Employment / HR"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed (Country: Millenium Plaza Tower B 403,404 Gurgaon, India |\nWebsite: www.bauer-india.com |\nRevenue: $17.9 Million |\nIndustry: Civil Engineerin)"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "Global Secret Group",
+      "summary": "Global Secret Group listed Bauer Engineering India Private on an extortion leak site on 2026-12-04. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "label": "Leak-Site Claim Observed",
+          "detail": "Bauer Engineering India Private listed on Global Secret Group extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until Bauer Engineering India Private or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Bauer Engineering India Private listed on Global Secret Group extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/Global%20Secret%20Group",
+          "published_date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "newcon-builders-2026-12",
+      "organization": "Newcon Builders",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-03",
+        "end": "2026-12-03",
+        "display": "2026-12-03 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-12-03",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-03",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by qilin on a leak site without official confirmation from Newcon Builders or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed (N/A)"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "qilin",
+      "summary": "qilin listed Newcon Builders on an extortion leak site on 2026-12-03. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "label": "Leak-Site Claim Observed",
+          "detail": "Newcon Builders listed on qilin extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until Newcon Builders or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "Newcon Builders listed on qilin extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/qilin",
+          "published_date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "tanya-collections-2026-12",
+      "organization": "TANYA COLLECTIONS",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "Other",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-03",
+        "end": "2026-12-03",
+        "display": "2026-12-03 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-12-03",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-03",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by lamashtu on a leak site without official confirmation from TANYA COLLECTIONS or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Under Investigation"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed (Tanya Collections Ltd. is a Thailand-based fine jewelry manufacturer specializing in diamond-set gold and precious metal jewelry. Founded in)"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "lamashtu",
+      "summary": "lamashtu listed TANYA COLLECTIONS on an extortion leak site on 2026-12-03. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "label": "Leak-Site Claim Observed",
+          "detail": "TANYA COLLECTIONS listed on lamashtu extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until TANYA COLLECTIONS or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "TANYA COLLECTIONS listed on lamashtu extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/lamashtu",
+          "published_date": "2026-12-03"
         }
       ]
     },
@@ -5017,6 +5953,173 @@
           "title": "Razorpay discloses security incidents involving ₹76.9 Cr ahead of IPO - TechGig",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYy1vWmNWdXBSSTViZWg1TGtIdTRYekVIdXBDSVgtaDVlb3RxTkJ0VDdIeVd4MU9MUHlCRXNKYlhiUUtieTdNQUxVeHNsd1RFVmRkWF9BR2JhMHF5cGdLSXIwWU5kc05IY1B5Nm50QkFVV0lpdl9Uc3pmS0U2bE9NNHgtRDZJeU9odFlfbkFJTVVFMzkzNEl6Q2M3STNTYmZLb3RIakszU3FsaHZLcnVQaDNYZjBmZjU10gG-AUFVX3lxTFBZRjAyU0tSOG1ySEZ4dnBsNlR1VFJ6SjJ3ZjNXekhINVFENGdmSHBkanB4amg4VEdDa0s0c3o0MlNQQThZdFlmWUNCbFJtSnkzUkFYM1ZNQ3VIUFczRm96VnMtWG1QZGJPcWo4OXU5RXV5UWNDLWpHeS1xQlFGQmZpZEFxcEo4MzBVemRtaUxvaTVCbUJvY0QtM3RRNGM4RWxrVTlZS1pYa1FzZFlZd3pYMTF2eUdiNElOeHM4VGc?oc=5",
           "published_date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "angleritech-2026-12",
+      "organization": "angleritech",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Private Enterprise",
+      "sector": "IT, Telecom & Media",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-12-01",
+        "end": "2026-12-01",
+        "display": "2026-12-01 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-12-01",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-12-01",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by incransom on a leak site without official confirmation from angleritech or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Identity / KYC",
+        "Contact Info"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed (ANGLER Technologies is an international IT company specializing in software development, web and mobile application development, IT consulti)"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "unknown",
+        "pan": "unknown",
+        "financial_upi_card": "unknown",
+        "credentials": "unknown"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "incransom",
+      "summary": "incransom listed angleritech on an extortion leak site on 2026-12-01. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "label": "Leak-Site Claim Observed",
+          "detail": "angleritech listed on incransom extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until angleritech or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "angleritech listed on incransom extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/incransom",
+          "published_date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "vc-erp-consulting-pvt-ltd-2026-11",
+      "organization": "VC ERP Consulting Pvt. Ltd.",
+      "aliases": [],
+      "listed_ticker": null,
+      "vendor_involved": null,
+      "org_type": "Bank / NBFC",
+      "sector": "Banking & Finance",
+      "state_ut": "Pan-India",
+      "breach_date": {
+        "start": "2026-11-27",
+        "end": "2026-11-27",
+        "display": "2026-11-27 (Claimed)",
+        "precision": "day"
+      },
+      "discovered_date": null,
+      "reported_date": "2026-11-27",
+      "verification_status": "Unconfirmed — Claimed",
+      "claim_monitoring": {
+        "active": true,
+        "first_seen": "2026-11-27",
+        "last_checked": "2027-01-01",
+        "checks_performed": 1,
+        "disclaimer": "Unconfirmed threat-actor claim: Listed by rhysida on a leak site without official confirmation from VC ERP Consulting Pvt. Ltd. or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
+      },
+      "data_categories": [
+        "Identity / KYC",
+        "Contact Info",
+        "Financial / Banking",
+        "Credentials / Auth",
+        "Employment / HR"
+      ],
+      "data_fields_exposed": [
+        "Unverified claim reported on threat feed (VC ERP Consulting Pvt. Ltd. VC ERP Consulting Pvt. Ltd.408.51 GBClient databases (SAP Business One)9,915 business partners, prices, discount)"
+      ],
+      "data_confirmed_unaffected": [],
+      "sensitive_ids_exposed": {
+        "aadhaar": "yes",
+        "pan": "unknown",
+        "financial_upi_card": "yes",
+        "credentials": "yes"
+      },
+      "records_affected": {
+        "count": null,
+        "claimed_count": null,
+        "data_volume_gb": null,
+        "display": "Unverified claim",
+        "unit": "records",
+        "is_estimate": true
+      },
+      "financial_loss_inr": null,
+      "service_disruption": false,
+      "breach_vector": "Ransomware / Extortion",
+      "threat_actor": "rhysida",
+      "summary": "rhysida listed VC ERP Consulting Pvt. Ltd. on an extortion leak site on 2026-11-27. No official confirmation or regulatory filing has corroborated this claim yet; automated monitoring is active.",
+      "timeline": [
+        {
+          "date": "2026-11-27",
+          "label": "Leak-Site Claim Observed",
+          "detail": "VC ERP Consulting Pvt. Ltd. listed on rhysida extortion site (Unconfirmed Claim)"
+        }
+      ],
+      "regulator_action": {
+        "cert_in_notified": "unknown",
+        "sebi_lodr_disclosed": "None Reported",
+        "authorities": [],
+        "status": "Under Monitoring",
+        "fine_inr": null,
+        "case_ref": null,
+        "notes": "Automatically added from threat feed; excluded from confirmed KPI totals pending verification."
+      },
+      "recommended_actions": [
+        "Treat this listing as an unconfirmed claim until VC ERP Consulting Pvt. Ltd. or an authoritative newsroom issues a verified statement."
+      ],
+      "last_verified": "2027-01-01",
+      "sources": [
+        {
+          "tier": "threat_feed",
+          "publisher": "ransomware.live (India Feed)",
+          "title": "VC ERP Consulting Pvt. Ltd. listed on rhysida extortion site (Unconfirmed Claim)",
+          "url": "https://www.ransomware.live/group/rhysida",
+          "published_date": "2026-11-27"
         }
       ]
     },
@@ -5623,7 +6726,7 @@
         "active": true,
         "first_seen": "2026-10-20",
         "last_checked": "2027-01-01",
-        "checks_performed": 20,
+        "checks_performed": 21,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by extortion group n0n without official confirmation from Amagi Media Labs or a regulator. Our automated monitor checks official filings and reputable newsrooms daily; this entry will be promoted to Confirmed if verified or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -5712,7 +6815,7 @@
         "active": true,
         "first_seen": "2026-10-18",
         "last_checked": "2027-01-01",
-        "checks_performed": 23,
+        "checks_performed": 24,
         "disclaimer": "Unconfirmed threat-actor claim: Crypto24 listed Kamalnayan Bajaj Hospital on its leak site without public confirmation from the hospital. Automated monitoring is active; if the hospital refutes the claim or it proves false, this listing will be automatically removed."
       },
       "data_categories": [
@@ -5881,7 +6984,7 @@
         "active": true,
         "first_seen": "2026-09-28",
         "last_checked": "2027-01-01",
-        "checks_performed": 26,
+        "checks_performed": 27,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by extortion group Doommageddon without company confirmation. Actively monitored for confirmation or formal refutation/removal."
       },
       "data_categories": [
@@ -6077,7 +7180,7 @@
         "active": true,
         "first_seen": "2026-07-27",
         "last_checked": "2027-01-01",
-        "checks_performed": 33,
+        "checks_performed": 34,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Orion ransomware group without confirmation from Nitrex Chemicals India. Actively monitored and will be removed if proven false or refuted."
       },
       "data_categories": [
@@ -6284,7 +7387,7 @@
         "active": true,
         "first_seen": "2026-07-14",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by dragonforce on a leak site without official confirmation from Omax Autos or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6732,7 +7835,7 @@
         "active": true,
         "first_seen": "2026-03-20",
         "last_checked": "2027-01-01",
-        "checks_performed": 44,
+        "checks_performed": 45,
         "disclaimer": "Unconfirmed ransomware claim: Logged from threat-intelligence monitoring without official confirmation from Rajagiri Hospital. Actively monitored for confirmation or retraction."
       },
       "data_categories": [
@@ -6823,7 +7926,7 @@
         "active": true,
         "first_seen": "2026-02-18",
         "last_checked": "2027-01-01",
-        "checks_performed": 48,
+        "checks_performed": 49,
         "disclaimer": "Unconfirmed ransomware claim: Logged in external threat trackers with no corroborating NSE/BSE Reg 30 filing or official company confirmation. Actively monitored and subject to removal if refuted."
       },
       "data_categories": [
@@ -6987,7 +8090,7 @@
         "active": true,
         "first_seen": "2026-01-20",
         "last_checked": "2027-01-01",
-        "checks_performed": 52,
+        "checks_performed": 53,
         "disclaimer": "Unconfirmed ransomware claim: Logged from threat-intelligence feeds without public confirmation from Continental Controls Ltd. Actively monitored and automatically removed if refuted."
       },
       "data_categories": [
@@ -7145,7 +8248,7 @@
         "active": true,
         "first_seen": "2026-01-08",
         "last_checked": "2027-01-01",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by blackshrantac on a leak site without official confirmation from SCHNEIDER PROTOTYPING INDIA PVT. LTD or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
