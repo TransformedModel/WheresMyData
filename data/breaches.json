@@ -2,7 +2,7 @@
   "metadata": {
     "version": "1.0.0",
     "last_updated": "2027-01-02",
-    "last_pipeline_run": "2027-01-02T11:00:06.444Z",
+    "last_pipeline_run": "2027-01-02T17:45:15.022Z",
     "coverage_start": "2026-01-01",
     "notes": "Publicly documented Indian cybersecurity breaches and actively monitored unconfirmed claims from 1 January 2026 onward. Confirmed KPIs exclude unconfirmed claims."
   },
@@ -29,7 +29,7 @@
         "active": true,
         "first_seen": "2027-01-01",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by BlueWhale on a leak site without official confirmation from Population Foundation of India (PFI) nrhmcommunityaction.org or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -110,7 +110,7 @@
         "active": true,
         "first_seen": "2027-01-01",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Eclipse on a leak site without official confirmation from Rishabh Instruments Pvt or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -270,7 +270,7 @@
         "active": true,
         "first_seen": "2026-12-31",
         "last_checked": "2027-01-02",
-        "checks_performed": 6,
+        "checks_performed": 7,
         "disclaimer": "Unconfirmed cyberattack / DDoS disruption: Thousands of ICICI Bank customers reported iMobile app and net banking failures on 31 Dec 2026, with some users sharing login error screenshots displaying \"DDoS Attack Detected from Requestor\". ICICI Bank has not officially confirmed a cyberattack or data breach. Actively monitored every 4 hours via NSE/BSE filings and Google News RSS — will be promoted to Confirmed if verified or automatically removed if confirmed to be a non-security technical glitch."
       },
       "data_categories": [
@@ -777,6 +777,13 @@
           "title": "Zoho data breach: Social engineering attack compromises two employee accounts, customer records copied - Fortune India",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPb0ExdTVNbW9vSW04SFE2bHBhbGxGdFFJMlV0Qm1XLVBRem9vbXNnRFhRTUZmaEdkUjB6NVVlNjlyMUxRNDhULUF2ejJ5QnF2Q1daOFFxR1JhdTBrYmgtbkVfU0hKRkRVcFB2bHNIR3RzNE9EdG83Z3NMOHMtdjY2N0s5NWpDZm5vVlRweEtlTzRVUFhYbGRhZUFGSmx4OTVXUEljVk90cGl0LUhUYjRxWjVKRTA3Uk0xazhsY1FFY0UzeDJpdk9nbV9HOVY0bm42T0kzYk90c0hGbU5mdlpLaW15Z2s2d1VCdmE0R0N6eXUzdnhFZUE?oc=5",
           "published_date": "2026-12-31"
+        },
+        {
+          "tier": "news",
+          "publisher": "eSecurity Planet",
+          "title": "Zoho Confirms Data Breach After Social Engineering Attack - eSecurity Planet",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWERBdUJmZl9obGQ2S3dCSFZRZk5XUm5pY2FuQjFMcW80czVaOW1sdmw4MGNoV0lHTUFOellqelRPb0pIa1BFU1RLMWJJSWZRUHJJVHl0R0FBM2dfM19WVTQxZ0xfV0ZRTVJjSjg3eG5mcHpZb0VWWXpfNnJGa0tLajdDWHdhU3M0VGN6aVRvSG5vUW8?oc=5",
+          "published_date": "2026-12-31"
         }
       ]
     },
@@ -802,7 +809,7 @@
         "active": true,
         "first_seen": "2026-12-29",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed report: Single-source report naming CDSL Data Breach without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -883,7 +890,7 @@
         "active": true,
         "first_seen": "2026-12-29",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed report: Single-source report naming South Korea data breach without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -971,7 +978,7 @@
         "active": true,
         "first_seen": "2026-12-29",
         "last_checked": "2027-01-02",
-        "checks_performed": 5,
+        "checks_performed": 6,
         "disclaimer": "Unconfirmed report: Single-source report naming Amazon India without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -1296,6 +1303,13 @@
           "title": "The Indian Express suffers data breach, readers' details exposed | Several banks, institutions hit by cyberattack | Inshorts - Inshorts",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVlZtRldnQTdTeWNHZ1dXMUVRdXk2dTlQeFRZaHVHMUhGSEczT1pqZF93SnBYT0tsOEJvejdSMGFtMzkxZnoyTl93QzZxMUJvRDhPaVUxUVdzN0NjSk1IUUdZN1ZzOXNHN1k3QzRIaHRnM2J5NGRMbmFGcXQxUUt4R0RBMk8yWGVHaGRJcGVxR2ZlVEoxRG5GYkllY25xY1JQY3RUV1lrclR6TnfSAbABQVVfeXFMUE9VU09ZUkZMdWc2dmhER0cybjBXZWNxaldpMXlVaUVKWExPWEZSNDhINGlLTi1aNEhmTWxPQ1FQTnRFYTdkdzFSOGpOTnNIRGMxZVNubDV0Y3FnNjdJMWhtbHRQTklQa2ZsV0FvU0VkU2N4enFwRzFlVDdtbkduX0dvd1YzTHloR2hfWHlGblBHYWp6Y0drX1Q1S09EUld2dlNjVGRnWllMZl9QMDI2SS0?oc=5",
           "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Indian Express",
+          "title": "Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5",
+          "published_date": "2026-12-21"
         }
       ]
     },
@@ -1321,7 +1335,7 @@
         "active": true,
         "first_seen": "2026-12-28",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Wasp on a leak site without official confirmation from Krka Pharma India or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -1835,7 +1849,7 @@
         "active": true,
         "first_seen": "2026-12-27",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Mimori on a leak site without official confirmation from Tiger Analytics or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -1919,7 +1933,7 @@
         "active": true,
         "first_seen": "2026-12-27",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by gunra on a leak site without official confirmation from AMBASSADOR TOURS & TRAVELS or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -2003,7 +2017,7 @@
         "active": true,
         "first_seen": "2026-12-27",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Ammit on a leak site without official confirmation from SEBI or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -2380,7 +2394,7 @@
         "active": true,
         "first_seen": "2026-12-26",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by blackout on a leak site without official confirmation from arkade.in or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -2727,6 +2741,13 @@
           "title": "LockBit 3.0 ransomware attack cripples BESCOM’s solar rooftop application and website - The Hindu",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQmxtS3hTYXNoaHFveW9EaG1TRFdBRUFtZU5vcUlIeGY0TkZGZjhWZ2lUOXdnS1IxYk1uSDMxb1lzSTN2Q3ZUS3kzbzNnX1RYV1ZJRWxWVGkzVEg5ZnhZNVlvWF9yT1c0TkhwRkIxU00zWlZ1bHpsb283aUx3elZSZUZSdDg2UXZ4TDVOX0NVOUZDUGFfdi00c0lwcVlmZDgxbUxmUHpJUGlLWE9rQmhfSHRJYU81SUZrcExJNk5MeG91VlcyMTdRMVVrempIWDdEY0w4TlF6WXJjWThySE5YeGNFTmvSAesBQVVfeXFMTlg1eUtkSmY5OE9hcTFWSW5fdjZsZzdkN1FsXzl0WTM4Um1zMDkxb0NMYWZVd3ZFblhqM2NRcm91Z0dLLV8zdTlCTkd1ZEVqYkxMMGczNDMxbHRNWkZTZUpWZ1hNcUo5SHo4cHlQOXFkQXRGdnFDbjJoTXRlNmlnMGZWTWhYY2FuSEpfYm9WVkl6QU95VV9QWDVfMUJvN2V0UFhvZWJWZ0dJNXlpTlI0dWJDSFBCczlGVUd4dzh3a1ZpemZYTTY2c3kxUEJkNG9oWm9hc0Z2YzFpZUdURUJMdUE4b3BISEszRmtXcw?oc=5",
           "published_date": "2026-12-26"
+        },
+        {
+          "tier": "news",
+          "publisher": "Rediff.com",
+          "title": "BESCOM Server Targeted In LockBit Ransomware Attack - Rediff.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTA5UFZDblhwNEpEUDkwMXJzdjAxd0prbWNHQ2JBNjk5UlFGcktMU045UzNsYW9aNDZvUnoyeWcwWC1LaWgwMjR3bTRoemt5blBZRUxJNTZrcTVubnZPSUEtS0FFRzhGNzRoRmN6c0lYWWZZUnBVZlB5S0p0c0VSWHRqNmtGYjE3UkxyTGNZMWxFdTd3RzlIUHNvYnRpM2M2emIxTUxCTGdSRVZKWmk40gGyAUFVX3lxTFBmQjgxT3k5R09IYnRYdEhnYlRJR3hia19ZNVViNkI3R29Id0VmTTlPQ09ZcWEwLVBpNHQ4XzdGQ2pmOWJKSGxzRWphNkE3NkdzMGdTNnB1Vk1ibzFpc09QclR1Y1haVlJ1VFc2S0UyQXBBM0Rvc19BaS1MRzV2ck5TWmVuVVAxbjJ1djNsa1RsQW5HVFd2SUdHbWJ5dDlRcWZVaHhKT0gwb01jUjFNTHBpQkE?oc=5",
+          "published_date": "2026-12-26"
         }
       ]
     },
@@ -2846,7 +2867,7 @@
         "active": true,
         "first_seen": "2026-12-24",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed report: Single-source report naming Cyberattack on UK Nuclear Agency without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -2927,7 +2948,7 @@
         "active": true,
         "first_seen": "2026-12-24",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed report: Single-source report naming South Korea power firm data breach without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -3732,6 +3753,34 @@
           "title": "Bank of India suffers suspected cyberattack, halts fund transfers - Latest news from Azerbaijan",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGVZNlRJbnducUhRSXlEZ0p5dzhBRnpmdHBwRC1NZVhLazQ4RlFWTjFxNkhlcVQyRnd0aXctaGR4NjBfNWk1V0ZYVlVlTS1rRThwa19PV0s0NkFxT19yUHJHbE9ZeWhuN0JncVh5NkY0SkNXdE5fS2oyYjhISDlvWjN0Rm9uOFBMQXlZVFRR?oc=5",
           "published_date": "2026-12-25"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWkVMVUpoY3cxdkZvemNmWElvVUNreWsyalBDa2NHSFRYQjk3eEZVd2RxM3AtekR4bVNRanh5Y0hrVFEzd2xlMmJGcV9Ec1dDOTg4a2RkcDVnOU9WN1NtdURRcm83MmxkeFBXN3M4Vl9QeW9sNGNlcG1fSzBTVmxyRG5wLWtkcGdFMWhfWnRLUTNxQ3dRZlJDaVZia2F6WWJMa0xVbjBiN3BjZy1DVWppdlh6S1VvLXZmTnVCaDQ1UVFKMU14djhBV1BLTmNfU2Zwc3N2N0pDdEgtR293T1AtZzhQWmZaSkRPR19FWHJCS2Y1ajY4am5lN2daQkxvVGFna0xYNQ?oc=5",
+          "published_date": "2026-12-28"
+        },
+        {
+          "tier": "news",
+          "publisher": "Livemint",
+          "title": "SBI data breach: Maharashtra Cyber arrests second suspect as investigation into leaked customer data widens - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZVJrYTIzWlA2WXhEU3luOVAyck8zcnYzbFE4RlFLVmM5WllGcF9zNlN1LS1yOU5CRmQ1RFpNRW9nWlplTFhILUJ2d21FUEVmcU5OVkFCeG9ydjVvbmdQRXVER1RNMGZTVU9HZWFUZUdBUS1ic1BucjVYbTc4c0drdmVhMDVZVEdGSkRFcjRzdG5ldjZiUnhsS0E2ZmdVV1YyQUNQaDU2dFplYVRnSllyR1k5TWRfcnNqa2hvQXphOVdYVV94T0tqdk9HLVZPZVRfVTBYZHdpdE03VF9EQy1zTXJDTXVhVWoza1dULTJ3Q0ZSY3Q20gH6AUFVX3lxTFAyN215TTZtRVZOVmMxQ0ZqWmF3Ung2SHZNUmtIbi1DaG5mdHdpZldlV3d0UkJxRG04LUpKNkJnZFdtMnJwTUJUc3Zfd3BGQmdiLVhobXdDWGhEeHE3ZUM1cjZFcDZHMnBPOHVVSWt2azl5cnBSOFFmd2t5QU5TeXY3SExkdTd4SzRoNHUzUzhJQmRlS0FYYXNQUGpYQXlJalVCWC04WHBXQ2dvTnlJd0VaTEZ6aE5wQ2Y3TWhmVFZ5VVd3dDNrbjFwYk9Kbjh3RUt5Q2JtZWMxZ2RXZ1o2UjhkanVpUWxCbHJsbVV0TC1aZG1ZbWRWOVNhRUE?oc=5",
+          "published_date": "2027-01-02"
+        },
+        {
+          "tier": "news",
+          "publisher": "Rediff.com",
+          "title": "SBI data theft: 20-year-old polytechnic student arrested - Rediff.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYkVhSUtNQ3ZiZHhXMlpCdU04RE1RY3B6cGJuM3BxZHNxLTJ6T0NyQzdaNDF0WjB5SktwUS1Ud0RzbnV1UnJSWS1OR3dybEprQllKNlNxVF8zRVlxTnFVel9wa1JzelNQNkl0UDhhR0YzNHN4ZW1vTk44bi00djRMNDRmWjhmNnNiSVRMSk05VEJzeXEtYkRqTGJET3lORngzWjY1V1VYVnXSAasBQVVfeXFMUHVTOUhqWUpIUllxQ1RoazUza1JkMTVOUHVOLW4xWTFwMVZoUzN6ZnYxUUg4YmtQdlc4ZFpYUU80aVhrSmhLU2JBalBfRlpYZFNrOWdPMVhISDRUMWdMMkNELVFwcVhuMzJJQXZSS1ozS0dNMkNEZkJSYktoSUN2OURDSS1hSDNEdmVxY1lhdjA3MXA0MlZ4OHFtU2VCS2JYeG9pb3dNNUFCeWVB?oc=5",
+          "published_date": "2027-01-01"
+        },
+        {
+          "tier": "news",
+          "publisher": "Inshorts",
+          "title": "Govt reveals scale of SBI data leak | 'CERT-In had detected the leak, alerted bank' | Inshorts - Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWG9QaUFrMTdKbnF4OE1WQnhfMGRlOUpZUlZDaURUaTFWaXRvcjg3SXRsX2w1UDY0ckVtUmVSVHg4LWsxcE14dHBhS1B6SEdQOE9ZVC1DekY0QVRQOXd0NXVBWlc4TnlhZVYwRldXbGU5a2gxZHVMNUZtVlRmeC1kLXJLSWfSAYoBQVVfeXFMTzR1SHM5Z1JjcEZxeHJOYkkyQTYtY2FYYnA3RzdlbzNma3pSME1pR1Ftc2FCOXVyYWtwSFNVRjVGX1FWRnVXa1pZeEVGeVBvMVRUa1A4VGtqU0M1dnRUcWVDWUUtWFI2UFVrTWFQcGM2dDQ4RVVKbU5LVk9DWlV5RVc4VGl1dDQ1bHRB?oc=5",
+          "published_date": "2026-12-29"
         }
       ]
     },
@@ -4133,6 +4182,34 @@
           "title": "Indian banks and NBFCs reported ₹419 crore in cyberattack losses for 2026 - TechGig",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGIxN1l0d21wQXRUbDFmZEVOUjhNOTA5T3laeUx3bG1xM1hLREVYMloyX3M3SmYxM3Q1TzRRSEY4RUVmM0RaUmtnZXJNcFREblpyN3dkdlktV3RZZXNGZ0tBNWF2RXZxVWNfbVdsZzJRYWNPRkIyNzUzLVhoR1lROUVXR1B6TjE5S2dTOEVBNTdJTnBkbllWTzJ3V2hGZFFGZEI5WWRGZFhvN3VoNmlidUswZ0p4Ym5qc1pqWmx4T1ZsT1U?oc=5",
           "published_date": "2027-01-01"
+        },
+        {
+          "tier": "news",
+          "publisher": "TechGig",
+          "title": "Ten Indian banks report outages and security breaches within fourteen days - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3pnbzVuaWl3TWE0LXZua29KQzBOQmdISHRKcGkzZC1mVEVFVEZmVm1vd1dNZk9laTJyMFlBUTVGSERRSWtXTDAtRVdFaXI0TXVrWkxxdlRxU0owY0FBbFJtVjF2NmZTWjBOblhEaUwxODZOeV83TUFMZTBQQ2JWTW1ya1VpNVVOak4yYWp6ZFhzSXBJclVTRUtWUFpsQXFOQk5TNlpERHZYT0MyTUVzdm5DU3BkT3VMM2RNZFg5X3LSAcYBQVVfeXFMUHJtY050S0IxWmFYQk9CRmcxZV8xM1VqaGJFbU54ak8zb0tVTUIxOFpxc2xkc3RhdHlCVDdWSzhUUm5QOU5zV0hZbFBNY1BfemZmWXZRLU9tVUMwWmwwQURBZGdabXh0Q09HZjhmZWRZMk9weVU1VldNNzJRbWk3V2dfSHp4SENORktQcGxKOE1lS0xCVzRJWnRaVTVCeHotVFBkYnJneGdDZHJqLWgwYUJOcUNGdzk5emJnN2tzRVlPb3BnQ2Zn?oc=5",
+          "published_date": "2026-12-30"
+        },
+        {
+          "tier": "news",
+          "publisher": "Hacked.com",
+          "title": "Suryoday suspends web banking after a security incident in India - Hacked.com",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3NHpCT29fR1MwOUNHc2F2QTdQYTdDZk0ta1Y5QnlPNUgxeHdKdjVzaG9FZmpWMzVyempQYTNJdXozWHpkZUEtOElkZEhyLXJMdnQ5Ty00amRtQmVCeTVYUDU2bW51b3VkMHJiNWxPZFM2eWcxeDk1Zw?oc=5",
+          "published_date": "2027-01-02"
+        },
+        {
+          "tier": "news",
+          "publisher": "ETV Bharat",
+          "title": "Suryoday Small Finance Bank Suspends Internet Banking After Cybersecurity Incident - ETV Bharat",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU05CX2lfYWZUa3lZaTN1X21xM1ljNXJDbVBpY1l2OFZORHZLV2U2Uk9HLXFKRzk5Z2VvaUZmUl9MTlBMZ2VIcXkwMUZydlJtYTc0RkNEMmFzQm8tdUdDYV9WNVkzN1gwMHJVYzlxM2VxSzdwcnRtaDVYdjBzYll4blNjZVdBakNKUVFDWkRMUUhuMHBpbTZucmVpT0duMWtuajNObVQ2NG9Fcm5Wak0tTWd6N21UX1d2c0NiYVhWeXF1RGhXX0t1NE9lY0V3VW9i0gHWAUFVX3lxTE02S2Y1UThNVXlQdUJ6S080Y2JPZ2NFTFZmQW9aeDQtUFhhNF8zQzc1bU9ldnVZdzc1YUVrWl9iN2NCT2pINEdpdWRZWGZNb0FPN0pLVHpabVV6OTd0bmx2Qml4aXlSeldJR2xabzZDckJGc2xJQ1lyZEFFR2cybU44b1dsbkhKZ1pLNnlEM1hNUEZLY1FpZk9xTlRrSFotdmdpdVFLX1JrVjVINjRlRlhDZ20ybEN2YURQS1J0aGVsVm0tRUJZdzNpeF9aX0d5REY2MnVweGc?oc=5",
+          "published_date": "2027-01-02"
+        },
+        {
+          "tier": "news",
+          "publisher": "The Tribune",
+          "title": "Suryoday Small Finance Bank suspends internet banking after cybersecurity incident - The Tribune",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWFVBWGw3dmE4NkwwZk9kMURSTVRXSEMtM2VNR0t0MVlSSTVwN21PVUd6QUJvQ3pCUTRyanNOMXNwRVFHc1VEXzM0Y1BVOXpIdkkxNHRBcnZHNjlEdllnN0R1enkxb2J0NDRRVkE4ZjZNejBIV0RZMUJVeEx4SUFSVnFMaWUzVFRBdmwwTktFT2J5TEU5U3RSXzYxNm5EMlBVaE5ab2lrakdJY0lWNHVTN3FTZ0dOZ19Rc3J6aTFQUVJEOE5p0gHIAUFVX3lxTE9SZVRoVjJYY1dLN3djVy0xOTJiNWRNc0NkdmpMa3ZOWnhGRG5CX2VDbk9ULTl5eVFXOUVMNVRlXzVaR1YyLUw0Tm1ZeTVkRWd6UDJYMXZRSWlEUkttOGcwejBRUFhoNDh3YTNvcjhBMVh6ZU8zX1JlQzBfZ1ZHMUNnQnpSTXJJTFhpMlpMemRkUTdjaWhZTkVYTWN5eEVZX0M3Y29xdWtmN3JUVF9vdldoUVdyTDVzSVdEUXlWWnFpX2lqZng0N0d1?oc=5",
+          "published_date": "2027-01-02"
         }
       ]
     },
@@ -4158,7 +4235,7 @@
         "active": true,
         "first_seen": "2026-12-22",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by qilin on a leak site without official confirmation from ITS InfoCom or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -4246,7 +4323,7 @@
         "active": true,
         "first_seen": "2026-12-22",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by netrunner on a leak site without official confirmation from Usha Fire or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -4327,7 +4404,7 @@
         "active": true,
         "first_seen": "2026-12-22",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Redwire on a leak site without official confirmation from Aster DM Healthcare or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -4409,7 +4486,7 @@
         "active": true,
         "first_seen": "2026-12-22",
         "last_checked": "2027-01-02",
-        "checks_performed": 5,
+        "checks_performed": 6,
         "disclaimer": "Unconfirmed report: Single-source report naming Shree Renuka Sugars without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -4458,7 +4535,7 @@
       "recommended_actions": [
         "Monitor official advisories from Shree Renuka Sugars, stay alert for targeted phishing calls/messages, and report unauthorized financial activity to 1930 / cybercrime.gov.in."
       ],
-      "last_verified": "2026-12-31",
+      "last_verified": "2027-01-02",
       "sources": [
         {
           "tier": "news",
@@ -4466,6 +4543,13 @@
           "title": "Shree Renuka Sugars reports ransomware attack, initiates measures to address cyber incident - ETLegalWorld",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSDFSdUc1SVlaWDhhd19MRkpXVUdLNktoSnVtaHRxNjFOOU01U0dXWEhhX2dLTUFydGJPM2s0Z1gxSGMwakdra0NIWVpKNDJTcFFRNU9aZUU4QVM1STNueXFoNllKN0xEV1N6M25SZVV0a0h6NVNtRVM2UlUzNzBEOHM0NzE2aDhFNGpHa0F3Nk1qeVg3T0R0c09uaUhNbXNSR1pTOVpwSnFkek5lSkk2VTdSWDdNSTYybTJ3c3psVXBIYnVDNGFaeVZYS0E1MERqeFRmYldJd0JpZFNJLTBpWFdEa3BwS2hWcHZUelN4R1ZLQ3hienVGeFpWd9IBgAJBVV95cUxNNmNVN0F5UVlOM1NJZWFoNlh5dk9qd21uOGMxY3l0bW01ZE43eGJVNXZuNTdPSHdCX1VtX3FkQnZ4N0pnMU1MTG9wY0dfRGRDUjV6X0pJLUNGVFNGQWRuZ3hzS3ZlYV9hR1lsWHhHQUs3Y1JjZjI1THlScmVGa0ZsNmtiMUtDSmRrTnBXQWJCdkNNeWluX0RITF9OWTFadmxhT0tMbWkyUmhUMUd4TEV3ZUdsTXVvS1ZmUVh3Vkh1RUVBTV9OYzZWdWE0ZGxxWG1CaG1Wc09tUmk0MG5JVzJHekRYcEFhWG16TU9TTm0xd2ZBQjl3RTRKZXBYUXZHOEI4?oc=5",
           "published_date": "2026-12-22"
+        },
+        {
+          "tier": "news",
+          "publisher": "Rediff Money",
+          "title": "Shree Renuka Sugars Hit by Ransomware Attack - Rediff Money",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV0RuQVVtWFFubGk4X3hscXNIZy10b1oyTk9uUldJSWZERTE3TlBtc3JtWUpUbURCVWdtaVB5ZlVvbWhBUndoNXNrcjVfazNYWVJpRzA0ZGk0T2ZKWVZPeTJOSDMzYUg3b3pXQnVQSHlOLVdQOTdYSXVGalVnLXBPWjlKVUpHZjQ0bElxUG84Skc2aC1XU0xaQnlHNlPSAaIBQVVfeXFMUFJ3OUljM0JPT2xvYk5pTEhLSU5RbWRLSGp0R3RrcFBvaHB3cGNZaWh6U1kzNW8tMHFqVDNiazBEVlgyaHI3N042OGJORWdJRnljUFZNaG1NTTRyWjdUTmRrUVM1OUxyXzZrLUJzWHJPcVFDMWtXMUs3eWk5c1hjWllzaUREX00xR21pc0Y1R21qRnV3UGxYaXVHMzdzWndldjZn?oc=5",
+          "published_date": "2026-12-21"
         }
       ]
     },
@@ -4872,7 +4956,7 @@
         "active": true,
         "first_seen": "2026-12-21",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by moneymessage on a leak site without official confirmation from Punjab Milk Foods or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -4953,7 +5037,7 @@
         "active": true,
         "first_seen": "2026-12-21",
         "last_checked": "2027-01-02",
-        "checks_performed": 5,
+        "checks_performed": 6,
         "disclaimer": "Unconfirmed report: Single-source report naming Satya Nadella without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -5412,7 +5496,7 @@
         "active": true,
         "first_seen": "2026-12-14",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed report: Single-source report naming Hyderabad Lender Vivifi India Finance without official confirmation or multi-newsroom corroboration yet. Actively monitored every 4 hours — will be promoted if verified or removed automatically if proven false."
       },
       "data_categories": [
@@ -5776,7 +5860,7 @@
         "active": true,
         "first_seen": "2026-12-10",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by HYFLOCK on a leak site without official confirmation from Flipkart or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -5946,7 +6030,7 @@
         "active": true,
         "first_seen": "2026-12-04",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Global Secret Group on a leak site without official confirmation from Bauer Engineering India Private or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6027,7 +6111,7 @@
         "active": true,
         "first_seen": "2026-12-03",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by qilin on a leak site without official confirmation from Newcon Builders or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6108,7 +6192,7 @@
         "active": true,
         "first_seen": "2026-12-03",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by lamashtu on a leak site without official confirmation from TANYA COLLECTIONS or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6280,7 +6364,7 @@
         "active": true,
         "first_seen": "2026-12-01",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by incransom on a leak site without official confirmation from angleritech or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6362,7 +6446,7 @@
         "active": true,
         "first_seen": "2026-11-27",
         "last_checked": "2027-01-02",
-        "checks_performed": 3,
+        "checks_performed": 4,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by rhysida on a leak site without official confirmation from VC ERP Consulting Pvt. Ltd. or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6447,7 +6531,7 @@
         "active": true,
         "first_seen": "2026-11-24",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by PixelLeaks on a leak site without official confirmation from NKN Delhi PoP (National Knowledge Network / NIC / MeitY, India) or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6529,7 +6613,7 @@
         "active": true,
         "first_seen": "2026-11-24",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by PixelLeaks on a leak site without official confirmation from IIM Raipur perimeter (Indian Institute of Management) or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6610,7 +6694,7 @@
         "active": true,
         "first_seen": "2026-11-24",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by PixelLeaks on a leak site without official confirmation from Copperstone Clothing Company (Indian garment manufacturer/exporter, SQL Server ERP estate) or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6692,7 +6776,7 @@
         "active": true,
         "first_seen": "2026-11-22",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by PixelLeaks on a leak site without official confirmation from Indian railway Tatkal booking agency (licensed booking bot operator) or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6775,7 +6859,7 @@
         "active": true,
         "first_seen": "2026-11-20",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by everest on a leak site without official confirmation from Rays Power Infra or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -6932,7 +7016,7 @@
         "active": true,
         "first_seen": "2026-11-18",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by lockbit5 on a leak site without official confirmation from umraocashmere.com or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -7013,7 +7097,7 @@
         "active": true,
         "first_seen": "2026-11-17",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Climax Inc on a leak site without official confirmation from Peerless Hospital or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -7094,7 +7178,7 @@
         "active": true,
         "first_seen": "2026-11-16",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by ransomhouse on a leak site without official confirmation from Indiabulls Housing Finance or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -7175,7 +7259,7 @@
         "active": true,
         "first_seen": "2026-11-15",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by PixelLeaks on a leak site without official confirmation from Godrej & Boyce Mfg Co Ltd (Vikhroli campus systems, godrej.com) or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -7257,7 +7341,7 @@
         "active": true,
         "first_seen": "2026-11-15",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by PixelLeaks on a leak site without official confirmation from Connectwell Industries Pvt Ltd (connectwell.com) or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -7338,7 +7422,7 @@
         "active": true,
         "first_seen": "2026-11-15",
         "last_checked": "2027-01-02",
-        "checks_performed": 2,
+        "checks_performed": 3,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by PixelLeaks on a leak site without official confirmation from PlasmaGen Biosciences Pvt Ltd (plasmagen.co.in) or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -7419,7 +7503,7 @@
         "active": true,
         "first_seen": "2026-11-10",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Climax Inc on a leak site without official confirmation from Texmo Group or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -7500,7 +7584,7 @@
         "active": true,
         "first_seen": "2026-11-10",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Climax Inc on a leak site without official confirmation from Mayur Group or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -8087,7 +8171,7 @@
         "active": true,
         "first_seen": "2026-10-20",
         "last_checked": "2027-01-02",
-        "checks_performed": 23,
+        "checks_performed": 24,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by extortion group n0n without official confirmation from Amagi Media Labs or a regulator. Our automated monitor checks official filings and reputable newsrooms daily; this entry will be promoted to Confirmed if verified or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -8176,7 +8260,7 @@
         "active": true,
         "first_seen": "2026-10-18",
         "last_checked": "2027-01-02",
-        "checks_performed": 26,
+        "checks_performed": 27,
         "disclaimer": "Unconfirmed threat-actor claim: Crypto24 listed Kamalnayan Bajaj Hospital on its leak site without public confirmation from the hospital. Automated monitoring is active; if the hospital refutes the claim or it proves false, this listing will be automatically removed."
       },
       "data_categories": [
@@ -8263,7 +8347,7 @@
         "active": true,
         "first_seen": "2026-10-15",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Vexy Ransomware on a leak site without official confirmation from Enchanted Fine Jewellery or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -8344,7 +8428,7 @@
         "active": true,
         "first_seen": "2026-10-12",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by N0n on a leak site without official confirmation from NCT Kandla (container terminal operations) or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -8425,7 +8509,7 @@
         "active": true,
         "first_seen": "2026-10-08",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by UmBra on a leak site without official confirmation from IIT Roorkee or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -8506,7 +8590,7 @@
         "active": true,
         "first_seen": "2026-10-08",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by UmBra on a leak site without official confirmation from Manipal Academy of Higher Edu or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -8667,7 +8751,7 @@
         "active": true,
         "first_seen": "2026-10-02",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by krybit on a leak site without official confirmation from sai.org.in or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -8748,7 +8832,7 @@
         "active": true,
         "first_seen": "2026-10-02",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by krybit on a leak site without official confirmation from www.raajratna.com or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -8831,7 +8915,7 @@
         "active": true,
         "first_seen": "2026-09-28",
         "last_checked": "2027-01-02",
-        "checks_performed": 29,
+        "checks_performed": 30,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by extortion group Doommageddon without company confirmation. Actively monitored for confirmation or formal refutation/removal."
       },
       "data_categories": [
@@ -8920,7 +9004,7 @@
         "active": true,
         "first_seen": "2026-09-22",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by AuditTeam on a leak site without official confirmation from vit.ac.in or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -9001,7 +9085,7 @@
         "active": true,
         "first_seen": "2026-09-13",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by AuditTeam on a leak site without official confirmation from vi***in or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -9082,7 +9166,7 @@
         "active": true,
         "first_seen": "2026-09-12",
         "last_checked": "2027-01-02",
-        "checks_performed": 1,
+        "checks_performed": 2,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by krybit on a leak site without official confirmation from swadeshicipl.com or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -9270,7 +9354,7 @@
         "active": true,
         "first_seen": "2026-07-27",
         "last_checked": "2027-01-02",
-        "checks_performed": 36,
+        "checks_performed": 37,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by Orion ransomware group without confirmation from Nitrex Chemicals India. Actively monitored and will be removed if proven false or refuted."
       },
       "data_categories": [
@@ -9477,7 +9561,7 @@
         "active": true,
         "first_seen": "2026-07-14",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by dragonforce on a leak site without official confirmation from Omax Autos or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
@@ -9925,7 +10009,7 @@
         "active": true,
         "first_seen": "2026-03-20",
         "last_checked": "2027-01-02",
-        "checks_performed": 47,
+        "checks_performed": 48,
         "disclaimer": "Unconfirmed ransomware claim: Logged from threat-intelligence monitoring without official confirmation from Rajagiri Hospital. Actively monitored for confirmation or retraction."
       },
       "data_categories": [
@@ -10016,7 +10100,7 @@
         "active": true,
         "first_seen": "2026-02-18",
         "last_checked": "2027-01-02",
-        "checks_performed": 51,
+        "checks_performed": 52,
         "disclaimer": "Unconfirmed ransomware claim: Logged in external threat trackers with no corroborating NSE/BSE Reg 30 filing or official company confirmation. Actively monitored and subject to removal if refuted."
       },
       "data_categories": [
@@ -10180,7 +10264,7 @@
         "active": true,
         "first_seen": "2026-01-20",
         "last_checked": "2027-01-02",
-        "checks_performed": 55,
+        "checks_performed": 56,
         "disclaimer": "Unconfirmed ransomware claim: Logged from threat-intelligence feeds without public confirmation from Continental Controls Ltd. Actively monitored and automatically removed if refuted."
       },
       "data_categories": [
@@ -10338,7 +10422,7 @@
         "active": true,
         "first_seen": "2026-01-08",
         "last_checked": "2027-01-02",
-        "checks_performed": 4,
+        "checks_performed": 5,
         "disclaimer": "Unconfirmed threat-actor claim: Listed by blackshrantac on a leak site without official confirmation from SCHNEIDER PROTOTYPING INDIA PVT. LTD or an Indian regulator. Our automated monitor checks official filings and reputable newsrooms every 4 hours; this listing will be promoted if corroborated or removed immediately if formally refuted."
       },
       "data_categories": [
